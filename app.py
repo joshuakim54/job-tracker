@@ -12,6 +12,7 @@ PIPELINE_STATUSES = ["New", "Saved", "Applied", "Interview", "Rejected"]
 PIPELINE_FILE = os.getenv("JOB_PIPELINE_FILE", os.path.join(os.path.dirname(__file__), "job_pipeline.json"))
 
 from job_categories import RESUME_CATEGORY_OPTIONS, get_resume_category
+from job_sorting import SORT_OPTIONS, sort_jobs
 
 EXPERIENCE_LEVEL_TERMS = {
     "Internships": [
@@ -440,9 +441,10 @@ with st.sidebar:
         value=(
             "embedded software engineer, firmware engineer, networking engineer, "
             "software engineer, software engineering, backend software engineer, python developer, "
-            "machine learning intern, ai engineering intern, ai/ml, mlops intern, data engineering intern"
+            "machine learning intern, ai engineering intern, ai/ml, mlops intern, data engineering intern, "
+            "physician assistant, physician associate"
         ),
-        help="Separate alternatives with commas. These defaults cover the roles in your resume categories.",
+        help="Separate alternatives with commas. Defaults include your existing targets and physician assistant roles.",
     )
     selected_companies = st.multiselect(
         "Companies",
@@ -484,6 +486,7 @@ with st.sidebar:
         help="Optional terms that must not appear in company, title, or location.",
     )
     pipeline_filter = st.selectbox("Pipeline status", ["All statuses"] + PIPELINE_STATUSES)
+    sort_by = st.selectbox("Sort by", SORT_OPTIONS)
     jobs_per_page = st.selectbox("Jobs per page", [25, 50, 100], index=0, help="Fewer jobs per page renders significantly faster.")
     search_button = st.button("Search jobs", type="primary", use_container_width=True)
 
@@ -499,6 +502,7 @@ current_search_params = (
     include_terms,
     exclude_terms,
     pipeline_filter,
+    sort_by,
     jobs_per_page,
 )
 
@@ -554,6 +558,7 @@ if "results" in st.session_state:
         active_results = [job for job in base_results if get_job_status(pipeline, job) == pipeline_filter]
     else:
         active_results = base_results
+    active_results = sort_jobs(active_results, sort_by)
 
     total_items = len(active_results)
     total_pages = max(1, (total_items + jobs_per_page - 1) // jobs_per_page)

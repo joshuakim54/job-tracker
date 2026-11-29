@@ -54,7 +54,7 @@ Traditional job aggregator platforms (LinkedIn, Indeed, ZipRecruiter) introduce 
   - Unmatched titles remain under *Uncategorized*, and categories can be filtered in the sidebar.
 - **Geographic & Keyword Filtering:** Normalizes locations across all 50 US states, major tech hubs, and remote positions while filtering out non-US regions.
 - **Real-Time Discord Alerts:** Sends rich embeds to Discord channels the moment a role matching your target criteria appears, complete with automatic HTTP 429 rate-limit backoff.
-- **Interactive Streamlit Web Dashboard:** A fast, responsive UI featuring real-time multi-criteria filtering, role badges, and dark-mode styling.
+- **Interactive Streamlit Web Dashboard:** A fast, responsive UI featuring real-time multi-criteria filtering, sorting by newest, oldest, company, or title, role badges, and dark-mode styling. Default role keywords include physician assistant and physician associate positions.
 - **Built-in Application Kanban Tracker:** Track your personal application funnel directly in the UI (`New` ➔ `Saved` ➔ `Applied` ➔ `Interview` ➔ `Rejected`) with per-job notes persisted locally in `job_pipeline.json`.
 - **Zero-Cost Serverless Automation:** Leverages GitHub Actions on a 4-hour cron schedule with a "Git-as-a-database" architecture to persist state and cache without external database hosting fees.
 
