@@ -5,7 +5,7 @@ import re
 import shutil
 import argparse
 from html import unescape
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, urlencode
 import requests
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -503,6 +503,167 @@ def fetch_eightfold_jobs(company_key, config):
         return []
 
 
+def _get_adp_string_field(item, field_name):
+    custom_fields = item.get("customFieldGroup", {})
+    if not isinstance(custom_fields, dict):
+        return ""
+
+    string_fields = custom_fields.get("stringFields", [])
+    if not isinstance(string_fields, list):
+        return ""
+
+    for field in string_fields:
+        if not isinstance(field, dict):
+            continue
+        name_code = field.get("nameCode", {})
+        if isinstance(name_code, dict) and name_code.get("codeValue") == field_name:
+            return str(field.get("stringValue") or "")
+    return ""
+
+
+def _get_adp_location(item):
+    locations = item.get("requisitionLocations", [])
+    if not isinstance(locations, list):
+        return "Remote/Unspecified"
+
+    formatted_locations = []
+    for location in locations:
+        if not isinstance(location, dict):
+            continue
+
+        name_code = location.get("nameCode", {})
+        short_name = name_code.get("shortName") if isinstance(name_code, dict) else None
+        if short_name:
+            formatted_locations.append(" ".join(str(short_name).split()))
+            continue
+
+        address = location.get("address", {})
+        if not isinstance(address, dict):
+            continue
+        subdivision = address.get("countrySubdivisionLevel1", {})
+        region = subdivision.get("codeValue") if isinstance(subdivision, dict) else None
+        parts = [address.get("cityName"), region]
+        formatted = ", ".join(str(part).strip() for part in parts if part)
+        if formatted:
+            formatted_locations.append(formatted)
+
+    unique_locations = list(dict.fromkeys(formatted_locations))
+    return "; ".join(unique_locations) or "Remote/Unspecified"
+
+
+def fetch_adp_jobs(company_key, config):
+    """Fetch public job postings from an ADP Workforce Now career center."""
+    display_name = config.get("display_name", company_key.capitalize())
+    base_url = config.get("base_url", "https://workforcenow.adp.com").rstrip("/")
+    cid = str(config["cid"])
+    cc_id = str(config["cc_id"])
+    locale = config.get("locale", "en_US")
+    page_size = config.get("page_size", 20)
+    if not isinstance(page_size, int) or not 1 <= page_size <= 20:
+        raise ValueError(f"[{display_name}] ADP page_size must be between 1 and 20")
+
+    api_url = (
+        f"{base_url}/mascsr/default/careercenter/public/events/staffing/"
+        "v1/job-requisitions"
+    )
+    recruitment_url = (
+        f"{base_url}/mascsr/default/mdf/recruitment/recruitment.html"
+    )
+    search_text = config.get("search_text", "")
+    headers = {
+        "Accept": "application/json",
+        "User-Agent": "Mozilla/5.0",
+    }
+
+    jobs = []
+    skip = 0
+    while True:
+        params = {
+            "cid": cid,
+            "ccId": cc_id,
+            "locale": locale,
+            "lang": locale,
+            "$top": page_size,
+            "$skip": skip,
+        }
+        if search_text:
+            params["userQuery"] = search_text
+
+        try:
+            response = requests.get(api_url, params=params, headers=headers, timeout=10)
+        except requests.RequestException as error:
+            print(f"[{display_name}] ADP request failed: {error}")
+            return []
+
+        if response.status_code != 200:
+            print(f"[{display_name}] ADP error: status {response.status_code}")
+            return []
+
+        try:
+            data = response.json()
+        except ValueError as error:
+            print(f"[{display_name}] ADP returned invalid JSON: {error}")
+            return []
+
+        records = data.get("jobRequisitions") if isinstance(data, dict) else None
+        if not isinstance(records, list):
+            print(f"[{display_name}] ADP response did not contain jobRequisitions")
+            return []
+
+        for item in records:
+            if not isinstance(item, dict):
+                continue
+
+            external_job_id = _get_adp_string_field(item, "ExternalJobID")
+            stable_job_id = (
+                item.get("clientRequisitionID")
+                or item.get("itemID")
+                or external_job_id
+            )
+            if not stable_job_id:
+                print(f"[{display_name}] Skipping ADP posting without a job ID")
+                continue
+
+            page_params = {
+                "cid": cid,
+                "ccId": cc_id,
+                "type": "JS",
+                "lang": locale,
+                "selectedMenuKey": "CurrentOpenings",
+            }
+            if external_job_id:
+                page_params["jobId"] = external_job_id
+
+            jobs.append({
+                "id": f"adp_{cid}_{stable_job_id}",
+                "company": display_name,
+                "title": item.get("requisitionTitle", "Unknown Title"),
+                "location": _get_adp_location(item),
+                "url": f"{recruitment_url}?{urlencode(page_params)}",
+            })
+
+        if not records:
+            break
+
+        skip += page_size
+        meta = data.get("meta", {})
+        total_records = meta.get("totalNumber") if isinstance(meta, dict) else None
+        if (
+            (search_text and len(records) < page_size)
+            or (
+                isinstance(total_records, int)
+                and skip >= total_records
+            )
+            or (
+                not isinstance(total_records, int)
+                and len(records) < page_size
+            )
+        ):
+            break
+
+    return jobs
+
+
 # ==========================================
 # DISCORD NOTIFIER
 # ==========================================
@@ -670,6 +831,8 @@ def _fetch_company_jobs(company_key, config):
         jobs = fetch_workday_jobs(company_key, config)
     elif board_type == "eightfold":
         jobs = fetch_eightfold_jobs(company_key, config)
+    elif board_type == "adp":
+        jobs = fetch_adp_jobs(company_key, config)
     else:
         return company_key, display_name, []
 

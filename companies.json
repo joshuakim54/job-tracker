@@ -326,5 +326,14 @@
     "type": "ashby",
     "slug": "whoop",
     "display_name": "WHOOP"
+  },
+  "hudsonregionalhealth": {
+    "type": "adp",
+    "base_url": "https://workforcenow.adp.com",
+    "cid": "bb661c48-7edc-400c-adfb-40f8f7743374",
+    "cc_id": "19000101_000001",
+    "locale": "en_US",
+    "page_size": 20,
+    "display_name": "Hudson Regional Health"
   }
 }
