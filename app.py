@@ -301,9 +301,17 @@ def contains_term(searchable_text, term):
     return False
 
 
-@st.cache_data(show_spinner=False)
-def load_jobs_cache():
-    cache_file = os.getenv("JOBS_CACHE_FILE", os.path.join(os.path.dirname(__file__), "jobs_cache.json"))
+def get_jobs_cache_version(cache_file):
+    try:
+        cache_stat = os.stat(cache_file)
+    except FileNotFoundError:
+        return None
+    return cache_stat.st_mtime_ns, cache_stat.st_size
+
+
+@st.cache_data(show_spinner=False, max_entries=2)
+def load_jobs_cache(cache_file, cache_version):
+    # Include the file version in Streamlit's cache key so new cache commits reload.
     try:
         with open(cache_file, "r", encoding="utf-8") as file:
             data = json.load(file)
@@ -423,8 +431,13 @@ def matches(
     return True
 
 
-# Load data efficiently (cached)
-all_jobs = load_jobs_cache()
+# Load data efficiently (cached by file version)
+jobs_cache_file = os.getenv(
+    "JOBS_CACHE_FILE",
+    os.path.join(os.path.dirname(__file__), "jobs_cache.json"),
+)
+jobs_cache_version = get_jobs_cache_version(jobs_cache_file)
+all_jobs = load_jobs_cache(jobs_cache_file, jobs_cache_version)
 available_companies = get_available_companies(all_jobs)
 pipeline = load_pipeline()
 new_jobs_today = get_new_jobs_today(all_jobs)
@@ -493,6 +506,8 @@ with st.sidebar:
 
 # Build a signature of current search parameters to detect live filter changes
 current_search_params = (
+    jobs_cache_file,
+    jobs_cache_version,
     role_terms,
     tuple(selected_companies),
     tuple(experience_levels),
