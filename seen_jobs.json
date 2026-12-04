@@ -3103,6 +3103,14 @@
     "title": "Senior Software Engineer, Developer Infrastructure",
     "url": "https://www.coinbase.com/careers/positions/7964398?gh_jid=7964398"
   },
+  "gh_7964406": {
+    "cached_at": 1796363306.5740623,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Test Infrastructure",
+    "url": "https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406"
+  },
   "gh_7964410": {
     "company": "Coinbase",
     "location": "Remote - USA",
@@ -8295,6 +8303,22 @@
     "title": "Staff Software Engineer, Service Tools",
     "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720"
   },
+  "gh_8431792": {
+    "cached_at": 1796363307.284762,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792"
+  },
+  "gh_8431811": {
+    "cached_at": 1796363308.0188606,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Security Platform",
+    "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
+  },
   "gh_8432223": {
     "cached_at": 1796184514.9280233,
     "company": "Bandwidth (Raleigh)",
@@ -8318,6 +8342,22 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer II - Ads Quality",
     "url": "https://instacart.careers/job/?gh_jid=8439830"
+  },
+  "gh_8440097": {
+    "cached_at": 1796363308.8728702,
+    "company": "Okta",
+    "location": "Bellevue, WA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, OIN",
+    "url": "https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097"
+  },
+  "gh_8444149": {
+    "cached_at": 1796363310.714613,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
+    "url": "https://instacart.careers/job/?gh_jid=8444149"
   },
   "gh_8448283002": {
     "company": "GitLab",
@@ -11209,6 +11249,14 @@
     "source": "workday",
     "title": "Software Engineer, New College Grad - 2027 Foster City, CA",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer--New-College-Grad---2027-Foster-City--CA_REF088543W-1"
+  },
+  "wd_visa__job_US---Foster-City-CA_Software-Engineer-Junior-Level-_REF090648W": {
+    "cached_at": 1796363309.5843735,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Software Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer-Junior-Level-_REF090648W"
   },
   "wd_visa__job_US---Foster-City-CA_Software-Engineer_REF069691W-1": {
     "cached_at": 1788301658.2197237,
