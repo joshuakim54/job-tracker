@@ -5289,6 +5289,14 @@
     "title": "Senior Software Engineer II, Marketing Enablement & Technology",
     "url": "https://instacart.careers/job/?gh_jid=8141535"
   },
+  "gh_8141959": {
+    "cached_at": 1796884692.9461117,
+    "company": "Samsara",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Data Platform",
+    "url": "https://www.samsara.com/company/careers/roles/8141959?gh_jid=8141959"
+  },
   "gh_8142712": {
     "cached_at": 1788548610.4609404,
     "company": "Roblox",
@@ -6796,6 +6804,14 @@
     "title": "Software Engineer, Engine Harmony",
     "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631"
   },
+  "gh_8243697": {
+    "cached_at": 1796884687.5348775,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Data Platform",
+    "url": "https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697"
+  },
   "gh_8243997": {
     "cached_at": 1794957836.3525858,
     "company": "Okta",
@@ -7998,6 +8014,14 @@
     "title": "Senior Software Engineer Guest & Host",
     "url": "https://careers.airbnb.com/positions/8393912?gh_jid=8393912"
   },
+  "gh_8394812": {
+    "cached_at": 1796884694.3841438,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Notifications",
+    "url": "https://careers.roblox.com/jobs/8394812?gh_jid=8394812"
+  },
   "gh_8395051": {
     "cached_at": 1795488470.279632,
     "company": "Roblox",
@@ -8061,6 +8085,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer - UGC Marketplace",
     "url": "https://careers.roblox.com/jobs/8397795?gh_jid=8397795"
+  },
+  "gh_8397870": {
+    "cached_at": 1796884693.6448977,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Security Software Engineer, Enterprise IAM",
+    "url": "https://careers.roblox.com/jobs/8397870?gh_jid=8397870"
   },
   "gh_8399551002": {
     "company": "Databricks",
@@ -8423,6 +8455,14 @@
     "title": "Software Engineer Intern, AI Enablement (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
   },
+  "gh_8443107": {
+    "cached_at": 1796884689.7650917,
+    "company": "Dropbox",
+    "location": "Remote - US: All locations",
+    "source": "greenhouse",
+    "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+    "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107"
+  },
   "gh_8443733": {
     "cached_at": 1796423034.9023542,
     "company": "Coinbase",
@@ -8512,6 +8552,22 @@
     "source": "greenhouse",
     "title": "Staff Backend Software Engineer",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002"
+  },
+  "gh_8469714": {
+    "cached_at": 1796884690.6340916,
+    "company": "Dropbox",
+    "location": "Remote - US: All locations",
+    "source": "greenhouse",
+    "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+    "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714"
+  },
+  "gh_8469722": {
+    "cached_at": 1796884691.4337769,
+    "company": "Dropbox",
+    "location": "Remote - US: All locations",
+    "source": "greenhouse",
+    "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+    "url": "https://jobs.dropbox.com/listing/8469722?gh_jid=8469722"
   },
   "gh_8472633002": {
     "company": "Brex",
@@ -9784,6 +9840,14 @@
     "title": "Staff Software Engineer, Safety Platform",
     "url": "https://job-boards.greenhouse.io/discord/jobs/8948573002"
   },
+  "gh_8954542002": {
+    "cached_at": 1796884692.1892865,
+    "company": "Chime",
+    "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Developer Foundations",
+    "url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002"
+  },
   "gh_8958889002": {
     "cached_at": 1795700345.604296,
     "company": "Discord",
@@ -9799,6 +9863,14 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer",
     "url": "https://job-boards.greenhouse.io/pendo/jobs/8960338002"
+  },
+  "gh_8965449002": {
+    "cached_at": 1796884688.3035097,
+    "company": "GitLab",
+    "location": "Remote, United States",
+    "source": "greenhouse",
+    "title": "Staff Backend Engineer, Unified Search and Query API",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
   },
   "icims_sas_42184": {
     "cached_at": 1791918140.6977627,
@@ -10837,6 +10909,14 @@
     "source": "workday",
     "title": "Software Development Engineer- Product Reliability Engineering",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Development-Engineer--Product-Reliability-Engineering_REF081637W"
+  },
+  "wd_visa__job_US---Austin-TX_Software-Engineer---Sr-Consultant-Level_REF090616W-1": {
+    "cached_at": 1796884689.0156085,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Software Engineer - Sr. Consultant Level",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Engineer---Sr-Consultant-Level_REF090616W-1"
   },
   "wd_visa__job_US---Austin-TX_Software-Engineer---Sr-Consultant-level-1_REF083066W": {
     "company": "Visa",
