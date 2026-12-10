@@ -6222,6 +6222,14 @@
     "title": "Senior Software Engineer",
     "url": "https://job-boards.greenhouse.io/mozilla/jobs/8209734"
   },
+  "gh_8210784": {
+    "cached_at": 1796946674.5446715,
+    "company": "Okta",
+    "location": "Maryland Remote",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer (TS/SCI)",
+    "url": "https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784"
+  },
   "gh_8211271": {
     "cached_at": 1790117300.9210935,
     "company": "Roblox",
@@ -6436,6 +6444,14 @@
     "source": "greenhouse",
     "title": "Software Engineer, Engine Scalability",
     "url": "https://careers.roblox.com/jobs/8226958?gh_jid=8226958"
+  },
+  "gh_8227060": {
+    "cached_at": 1796946675.9770813,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060"
   },
   "gh_8227344": {
     "cached_at": 1791249133.1136167,
@@ -9840,6 +9856,14 @@
     "title": "Staff Software Engineer, Safety Platform",
     "url": "https://job-boards.greenhouse.io/discord/jobs/8948573002"
   },
+  "gh_8952874002": {
+    "cached_at": 1796946675.2606914,
+    "company": "GitLab",
+    "location": "Remote, United States",
+    "source": "greenhouse",
+    "title": "Senior Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002"
+  },
   "gh_8954542002": {
     "cached_at": 1796884692.1892865,
     "company": "Chime",
@@ -11012,6 +11036,14 @@
     "source": "workday",
     "title": "Sr. SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Sr-SW-Engineer_REF091198W"
+  },
+  "wd_visa__job_US---Austin-TX_Sr-Staff-Software-Engineer--Sr-Consultant-_REF091231W": {
+    "cached_at": 1796946676.8216188,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Sr. Staff Software Engineer (Sr Consultant)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Sr-Staff-Software-Engineer--Sr-Consultant-_REF091231W"
   },
   "wd_visa__job_US---Austin-TX_Staff-SW-Engineer---NET-AI-Engineer_REF090087W": {
     "cached_at": 1794278167.9135296,
