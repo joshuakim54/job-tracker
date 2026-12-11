@@ -250,7 +250,7 @@ st.markdown(
 st.markdown(
     '<div class="hero"><div class="eyebrow">Jobby Finda</div>'
     "<h1>Find work worth opening.</h1>"
-    "<p>Search company career sites directly, including remote roles and internships.</p></div>",
+    "<p>Search U.S. company career sites directly, including remote roles and internships.</p></div>",
     unsafe_allow_html=True,
 )
 
@@ -368,7 +368,7 @@ def get_new_jobs_today(jobs):
     ]
 
 
-def matches(job, role_filters, company_filters, required_filters, excluded_filters, selected_levels, location_filters, us_only=False):
+def matches(job, role_filters, company_filters, required_filters, excluded_filters, selected_levels, location_filters):
     title = job.get("title", "")
     company = job.get("company", "")
     location = job.get("location", "")
@@ -395,10 +395,6 @@ def matches(job, role_filters, company_filters, required_filters, excluded_filte
         if get_experience_level(title) not in selected_levels:
             return False
 
-    # US Only checkbox filter (strictly verified US, excluding Canada and foreign)
-    if us_only and not is_us_location(location):
-        return False
-
     # Location keyword filters (matches if any location term is present)
     if location_filters and not any(contains_term(location, term) for term in location_filters):
         return False
@@ -406,8 +402,8 @@ def matches(job, role_filters, company_filters, required_filters, excluded_filte
     return True
 
 
-# Load data efficiently (cached)
-all_jobs = load_jobs_cache()
+# Load only verified U.S. jobs so summaries, company options, and results share the same scope.
+all_jobs = [job for job in load_jobs_cache() if is_us_location(job.get("location", ""))]
 available_companies = get_available_companies(all_jobs)
 pipeline = load_pipeline()
 new_jobs_today = get_new_jobs_today(all_jobs)
@@ -416,12 +412,21 @@ status_counts = get_pipeline_counts(pipeline, len(all_jobs))
 # Initialize session state for pagination
 if "current_page" not in st.session_state:
     st.session_state.current_page = 1
+if "role_terms_input" not in st.session_state:
+    st.session_state.role_terms_input = "software engineer"
 
 with st.sidebar:
     st.header("Search filters")
+    if st.button("Physician Associate", use_container_width=True, key="physician_associate_preset"):
+        st.session_state.role_terms_input = "physician associate, physician assistant, PA-C"
+    if st.button("All Software Engineer", use_container_width=True, key="software_engineer_preset"):
+        st.session_state.role_terms_input = (
+            "software engineer, software engineering, software development engineer, software developer, "
+            "backend, frontend, full stack, fullstack, SDE, SWE, platform engineer, infrastructure engineer, systems engineer"
+        )
     role_terms = st.text_input(
         "Role keywords",
-        value="software engineer",
+        key="role_terms_input",
         help="Separate alternatives with commas, such as software engineer, backend, python, or data.",
     )
     selected_companies = st.multiselect(
@@ -440,12 +445,7 @@ with st.sidebar:
         "Locations",
         value="",
         placeholder="e.g. remote, raleigh, boston, san francisco, new york",
-        help="Optional location keywords (comma-separated). Leave blank to see all locations.",
-    )
-    us_only_checkbox = st.checkbox(
-        "US locations only",
-        value=False,
-        help="Restrict results strictly to verified US cities and remote US roles.",
+        help="Optional U.S. location keywords (comma-separated). Leave blank to see all U.S. locations.",
     )
     include_terms = st.text_input(
         "Must include",
@@ -468,7 +468,6 @@ current_search_params = (
     tuple(selected_companies),
     tuple(experience_levels),
     location_terms,
-    us_only_checkbox,
     include_terms,
     exclude_terms,
 )
@@ -497,7 +496,6 @@ if (
             excluded_filters,
             experience_levels,
             location_filters,
-            us_only=us_only_checkbox,
         )
     ]
 
@@ -509,7 +507,7 @@ if (
         "roles": role_terms or "All Roles",
         "companies": selected_companies or ["All Companies"],
         "experience_levels": experience_levels,
-        "locations": location_terms or ("US Only" if us_only_checkbox else "All Locations"),
+        "locations": location_terms or "All U.S. Locations",
         "include": include_terms,
         "exclude": exclude_terms,
     }
