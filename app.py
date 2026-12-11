@@ -11,6 +11,9 @@ import streamlit as st
 PIPELINE_STATUSES = ["New", "Saved", "Applied", "Interview", "Rejected"]
 PIPELINE_FILE = os.getenv("JOB_PIPELINE_FILE", os.path.join(os.path.dirname(__file__), "job_pipeline.json"))
 
+from job_categories import RESUME_CATEGORY_OPTIONS, get_resume_category
+from job_sorting import SORT_OPTIONS, sort_jobs
+
 EXPERIENCE_LEVEL_TERMS = {
     "Internships": [
         "intern",
@@ -298,9 +301,17 @@ def contains_term(searchable_text, term):
     return False
 
 
-@st.cache_data(show_spinner=False)
-def load_jobs_cache():
-    cache_file = os.getenv("JOBS_CACHE_FILE", os.path.join(os.path.dirname(__file__), "jobs_cache.json"))
+def get_jobs_cache_version(cache_file):
+    try:
+        cache_stat = os.stat(cache_file)
+    except FileNotFoundError:
+        return None
+    return cache_stat.st_mtime_ns, cache_stat.st_size
+
+
+@st.cache_data(show_spinner=False, max_entries=2)
+def load_jobs_cache(cache_file, cache_version):
+    # Include the file version in Streamlit's cache key so new cache commits reload.
     try:
         with open(cache_file, "r", encoding="utf-8") as file:
             data = json.load(file)
@@ -368,7 +379,16 @@ def get_new_jobs_today(jobs):
     ]
 
 
-def matches(job, role_filters, company_filters, required_filters, excluded_filters, selected_levels, location_filters):
+def matches(
+    job,
+    role_filters,
+    company_filters,
+    required_filters,
+    excluded_filters,
+    selected_levels,
+    location_filters,
+    selected_resume_categories=None,
+):
     title = job.get("title", "")
     company = job.get("company", "")
     location = job.get("location", "")
@@ -395,6 +415,10 @@ def matches(job, role_filters, company_filters, required_filters, excluded_filte
         if get_experience_level(title) not in selected_levels:
             return False
 
+    resume_category = get_resume_category(title) or "Uncategorized"
+    if selected_resume_categories and resume_category not in selected_resume_categories:
+        return False
+
     # Location keyword filters (matches if any location term is present)
     if location_filters and not any(contains_term(location, term) for term in location_filters):
         return False
@@ -402,8 +426,17 @@ def matches(job, role_filters, company_filters, required_filters, excluded_filte
     return True
 
 
-# Load only verified U.S. jobs so summaries, company options, and results share the same scope.
-all_jobs = [job for job in load_jobs_cache() if is_us_location(job.get("location", ""))]
+# Load data efficiently (cached by file version)
+jobs_cache_file = os.getenv(
+    "JOBS_CACHE_FILE",
+    os.path.join(os.path.dirname(__file__), "jobs_cache.json"),
+)
+jobs_cache_version = get_jobs_cache_version(jobs_cache_file)
+all_jobs = [
+    job
+    for job in load_jobs_cache(jobs_cache_file, jobs_cache_version)
+    if is_us_location(job.get("location", ""))
+]
 available_companies = get_available_companies(all_jobs)
 pipeline = load_pipeline()
 new_jobs_today = get_new_jobs_today(all_jobs)
@@ -413,7 +446,12 @@ status_counts = get_pipeline_counts(pipeline, len(all_jobs))
 if "current_page" not in st.session_state:
     st.session_state.current_page = 1
 if "role_terms_input" not in st.session_state:
-    st.session_state.role_terms_input = "software engineer"
+    st.session_state.role_terms_input = (
+        "embedded software engineer, firmware engineer, networking engineer, "
+        "software engineer, software engineering, backend software engineer, python developer, "
+        "machine learning intern, ai engineering intern, ai/ml, mlops intern, data engineering intern, "
+        "physician assistant, physician associate"
+    )
 
 with st.sidebar:
     st.header("Search filters")
@@ -427,7 +465,7 @@ with st.sidebar:
     role_terms = st.text_input(
         "Role keywords",
         key="role_terms_input",
-        help="Separate alternatives with commas, such as software engineer, backend, python, or data.",
+        help="Separate alternatives with commas. Defaults include your existing targets and physician assistant roles.",
     )
     selected_companies = st.multiselect(
         "Companies",
@@ -440,6 +478,12 @@ with st.sidebar:
         options=["Internships", "New grads", "Experienced", "Seniors"],
         default=["Internships", "New grads", "Experienced", "Seniors"],
         help="Filter by role seniority level.",
+    )
+    resume_categories = st.multiselect(
+        "Resume category",
+        options=RESUME_CATEGORY_OPTIONS,
+        default=list(RESUME_CATEGORY_OPTIONS),
+        help="Group jobs by the resume that best fits. Unmatched titles stay visible as Uncategorized.",
     )
     location_terms = st.text_input(
         "Locations",
@@ -458,18 +502,25 @@ with st.sidebar:
         help="Optional terms that must not appear in company, title, or location.",
     )
     pipeline_filter = st.selectbox("Pipeline status", ["All statuses"] + PIPELINE_STATUSES)
+    sort_by = st.selectbox("Sort by", SORT_OPTIONS)
     jobs_per_page = st.selectbox("Jobs per page", [25, 50, 100], index=0, help="Fewer jobs per page renders significantly faster.")
     search_button = st.button("Search jobs", type="primary", use_container_width=True)
 
 
 # Build a signature of current search parameters to detect live filter changes
 current_search_params = (
+    jobs_cache_file,
+    jobs_cache_version,
     role_terms,
     tuple(selected_companies),
     tuple(experience_levels),
+    tuple(resume_categories),
     location_terms,
     include_terms,
     exclude_terms,
+    pipeline_filter,
+    sort_by,
+    jobs_per_page,
 )
 
 # Execute search on button press, initial load, OR when any search filter changes
@@ -496,6 +547,7 @@ if (
             excluded_filters,
             experience_levels,
             location_filters,
+            selected_resume_categories=resume_categories,
         )
     ]
 
@@ -507,6 +559,7 @@ if (
         "roles": role_terms or "All Roles",
         "companies": selected_companies or ["All Companies"],
         "experience_levels": experience_levels,
+        "resume_categories": resume_categories,
         "locations": location_terms or "All U.S. Locations",
         "include": include_terms,
         "exclude": exclude_terms,
@@ -521,6 +574,14 @@ if "results" in st.session_state:
         active_results = [job for job in base_results if get_job_status(pipeline, job) == pipeline_filter]
     else:
         active_results = base_results
+    active_results = sort_jobs(active_results, sort_by)
+
+    total_items = len(active_results)
+    total_pages = max(1, (total_items + jobs_per_page - 1) // jobs_per_page)
+    current_page = min(max(st.session_state.current_page, 1), total_pages)
+    st.session_state.current_page = current_page
+    page_start = (current_page - 1) * jobs_per_page
+    page_results = active_results[page_start : page_start + jobs_per_page]
 
     st.markdown(
         f'<div class="digest"><strong>{len(new_jobs_today):,} new jobs today</strong> · '
@@ -548,6 +609,8 @@ if "results" in st.session_state:
                 if criteria["experience_levels"]:
                     st.write(f"**Experience Levels:** {', '.join(criteria['experience_levels'])}")
             with col2:
+                if criteria.get("resume_categories"):
+                    st.write(f"**Resume Categories:** {', '.join(criteria['resume_categories'])}")
                 st.write(f"**Locations:** {criteria['locations']}")
                 if criteria["include"]:
                     st.write(f"**Must Include:** {criteria['include']}")
@@ -557,43 +620,6 @@ if "results" in st.session_state:
     if not active_results:
         st.info("No matching roles found. Try broadening keywords, selecting more experience levels, or clearing specific location filters.")
     else:
-        # Pagination calculations
-        total_items = len(active_results)
-        total_pages = max(1, (total_items + jobs_per_page - 1) // jobs_per_page)
-        st.session_state.current_page = min(max(1, st.session_state.current_page), total_pages)
-        current_page = st.session_state.current_page
-
-        start_idx = (current_page - 1) * jobs_per_page
-        end_idx = min(start_idx + jobs_per_page, total_items)
-        page_results = active_results[start_idx:end_idx]
-
-        # Top Pagination Toolbar
-        if total_pages > 1:
-            p_info, p_prev, p_num, p_next = st.columns([3, 1, 2, 1])
-            with p_info:
-                st.markdown(
-                    f'<div class="page-info">Showing <strong>{start_idx + 1}–{end_idx}</strong> of <strong>{total_items:,}</strong> roles</div>',
-                    unsafe_allow_html=True,
-                )
-            with p_prev:
-                if st.button("◀ Prev", disabled=(current_page <= 1), use_container_width=True, key="top_prev"):
-                    st.session_state.current_page -= 1
-                    st.rerun()
-            with p_num:
-                st.markdown(
-                    f'<div class="page-indicator">Page {current_page} of {total_pages}</div>',
-                    unsafe_allow_html=True,
-                )
-            with p_next:
-                if st.button("Next ▶", disabled=(current_page >= total_pages), use_container_width=True, key="top_next"):
-                    st.session_state.current_page += 1
-                    st.rerun()
-        else:
-            st.markdown(
-                f'<div class="page-info" style="margin-bottom: 0.8rem;">Showing all <strong>{total_items:,}</strong> roles</div>',
-                unsafe_allow_html=True,
-            )
-
         # Render only jobs on the current page (Fast DOM rendering!)
         for job in page_results:
             current_status = get_job_status(pipeline, job)
@@ -604,12 +630,14 @@ if "results" in st.session_state:
                 "Seniors": "badge-senior",
                 "Experienced": "badge-mid",
             }.get(exp_level, "")
+            resume_category = get_resume_category(job.get("title", "")) or "Uncategorized"
 
             st.markdown(
                 f'<div class="result">'
                 f'<h3><a href="{job["url"]}" target="_blank">{job["title"]}</a></h3>'
                 f'<div class="meta">'
                 f'<strong>{job["company"]}</strong> &nbsp;·&nbsp; <span>{job["location"]}</span>'
+                f'<span class="badge">{resume_category}</span>'
                 f'<span class="badge {badge_class}">{exp_level}</span>'
                 f'</div>'
                 f'</div>',

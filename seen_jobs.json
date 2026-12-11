@@ -39,6 +39,14 @@
     "title": "Software Engineer II (Fullstack, Business Systems)",
     "url": "https://jobs.ashbyhq.com/whoop/29931bc1-508f-4b41-ad6a-aab97e4d8958"
   },
+  "ashby_30c77fd3-616b-428a-8d8d-b3168285c4f8": {
+    "cached_at": 1793966092.2961287,
+    "company": "WHOOP",
+    "location": "Boston, MA",
+    "source": "ashby",
+    "title": "Senior Software Engineer (Quality, Health Records)",
+    "url": "https://jobs.ashbyhq.com/whoop/30c77fd3-616b-428a-8d8d-b3168285c4f8"
+  },
   "ashby_352e9ee9-b52a-4965-b00f-63aff54c2cbd": {
     "cached_at": 1788645497.1083856,
     "company": "WHOOP",
@@ -54,6 +62,14 @@
     "source": "ashby",
     "title": "Senior Battery Systems Engineer",
     "url": "https://jobs.ashbyhq.com/whoop/38ef5caf-56d6-4ef2-a0b8-a52138c2db60"
+  },
+  "ashby_652d1ff1-6aa4-4f4e-b28f-ae929a5adc39": {
+    "cached_at": 1793509347.2235825,
+    "company": "WHOOP",
+    "location": "Boston, MA",
+    "source": "ashby",
+    "title": "Staff Software Engineer (Backend, Business Systems)",
+    "url": "https://jobs.ashbyhq.com/whoop/652d1ff1-6aa4-4f4e-b28f-ae929a5adc39"
   },
   "ashby_6ff48096-d1bd-48cb-8100-4ebe078719f6": {
     "cached_at": 1788645514.2712119,
@@ -158,6 +174,14 @@
     "source": "ashby",
     "title": "Software Engineer II (Backend, Core)",
     "url": "https://jobs.ashbyhq.com/whoop/cdf31e5e-d62a-4a20-9e11-2675ce645d5d"
+  },
+  "ashby_d31312c2-236a-45f1-8da7-61a7ca8d1622": {
+    "cached_at": 1794278171.970253,
+    "company": "WHOOP",
+    "location": "Boston, MA",
+    "source": "ashby",
+    "title": "Software Engineer I (Backend, Growth)",
+    "url": "https://jobs.ashbyhq.com/whoop/d31312c2-236a-45f1-8da7-61a7ca8d1622"
   },
   "ashby_dc4606a5-b412-4943-acdb-7333b05c8ffe": {
     "cached_at": 1788645516.6986222,
@@ -1114,6 +1138,54 @@
     "title": "Staff+ Software Engineer, Research Systems Engineering",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447118008"
   },
+  "gh_5450479008": {
+    "cached_at": 1791918139.9083257,
+    "company": "Anthropic",
+    "location": "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",
+    "source": "greenhouse",
+    "title": "IT Systems Engineer, M&A",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450479008"
+  },
+  "gh_5456018008": {
+    "cached_at": 1792452383.3799503,
+    "company": "Anthropic",
+    "location": "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",
+    "source": "greenhouse",
+    "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008"
+  },
+  "gh_5456453008": {
+    "cached_at": 1792402968.5102813,
+    "company": "Anthropic",
+    "location": "New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Memory & Search",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008"
+  },
+  "gh_5466480008": {
+    "cached_at": 1793249787.700161,
+    "company": "Anthropic",
+    "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+    "source": "greenhouse",
+    "title": "Staff+ Software Engineer, Deployment",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466480008"
+  },
+  "gh_5481096008": {
+    "cached_at": 1794598282.2426631,
+    "company": "Anthropic",
+    "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Internal Products",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5481096008"
+  },
+  "gh_5484171008": {
+    "cached_at": 1794883767.2094371,
+    "company": "Anthropic",
+    "location": "Remote-Friendly, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Datacenter Server Lifecycle",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484171008"
+  },
   "gh_5551532004": {
     "company": "Figma",
     "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
@@ -1343,6 +1415,14 @@
     "title": "Senior Software Engineer - Treasury",
     "url": "https://job-boards.greenhouse.io/mercury/jobs/6212437004"
   },
+  "gh_6216870004": {
+    "cached_at": 1792167541.292708,
+    "company": "PagerDuty",
+    "location": "Remote (USA - New York City, NY)",
+    "source": "greenhouse",
+    "title": "Forward Deployed Engineer (SDEV)",
+    "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6216870004"
+  },
   "gh_6221407004": {
     "cached_at": 1791578378.2271173,
     "company": "Mercury",
@@ -1350,6 +1430,22 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer - Services Platform",
     "url": "https://job-boards.greenhouse.io/mercury/jobs/6221407004"
+  },
+  "gh_6231582004": {
+    "cached_at": 1793671467.8902733,
+    "company": "Figma",
+    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+    "source": "greenhouse",
+    "title": "Developer Advocate, Payload",
+    "url": "https://boards.greenhouse.io/figma/jobs/6231582004?gh_jid=6231582004"
+  },
+  "gh_6242561004": {
+    "cached_at": 1793991781.5017529,
+    "company": "Figma",
+    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Application Platform",
+    "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004"
   },
   "gh_6318503002": {
     "company": "Databricks",
@@ -2171,6 +2267,14 @@
     "title": "Security Software Engineer, Infrastructure Security (Staff or Senior)",
     "url": "https://www.mongodb.com/careers/job/?gh_jid=7727896"
   },
+  "gh_7727910": {
+    "cached_at": 1792190419.6596878,
+    "company": "MongoDB",
+    "location": "Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Deployments",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910"
+  },
   "gh_7731772": {
     "cached_at": 1788548252.424037,
     "company": "Reddit",
@@ -2269,6 +2373,14 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer, Core AI Platforms",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/7760341"
+  },
+  "gh_7763610": {
+    "cached_at": 1792526059.153369,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer,  Cloud Experience",
+    "url": "https://careers.airbnb.com/positions/7763610?gh_jid=7763610"
   },
   "gh_7764827": {
     "company": "Cloudflare",
@@ -2559,6 +2671,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer, Backend (Partner Merchant Interface)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/7832324003"
+  },
+  "gh_7832348": {
+    "cached_at": 1793392323.9725661,
+    "company": "Pinterest",
+    "location": "Seattle, WA, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Batch Processing Platform",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7832348"
   },
   "gh_7833950003": {
     "cached_at": 1788548408.603818,
@@ -2983,6 +3103,14 @@
     "title": "Senior Software Engineer, Developer Infrastructure",
     "url": "https://www.coinbase.com/careers/positions/7964398?gh_jid=7964398"
   },
+  "gh_7964406": {
+    "cached_at": 1796363306.5740623,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Test Infrastructure",
+    "url": "https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406"
+  },
   "gh_7964410": {
     "company": "Coinbase",
     "location": "Remote - USA",
@@ -3120,6 +3248,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer, Frontend (Auth Experiences)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/7984714003"
+  },
+  "gh_7985175": {
+    "cached_at": 1793752092.3097064,
+    "company": "Samsara",
+    "location": "Remote - Seattle",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer I",
+    "url": "https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175"
   },
   "gh_7985840": {
     "company": "Datadog",
@@ -3448,6 +3584,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer, Data Infrastructure",
     "url": "https://careers.roblox.com/jobs/8011273?gh_jid=8011273"
+  },
+  "gh_8011428": {
+    "cached_at": 1793793360.0254405,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Staff Backend Engineer, Moderation Enforcement",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8011428"
   },
   "gh_8011485": {
     "company": "Bandwidth (Raleigh)",
@@ -3779,6 +3923,14 @@
     "title": "Senior Software Engineer, Client Systems (C++)",
     "url": "https://careers.roblox.com/jobs/8036535?gh_jid=8036535"
   },
+  "gh_8036690": {
+    "cached_at": 1792008161.0853105,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Safety Foundation",
+    "url": "https://careers.roblox.com/jobs/8036690?gh_jid=8036690"
+  },
   "gh_8036724": {
     "cached_at": 1788548573.0530627,
     "company": "Roblox",
@@ -3803,6 +3955,22 @@
     "title": "Senior Software Engineer, Frontend (App Foundations)",
     "url": "https://careers.roblox.com/jobs/8036943?gh_jid=8036943"
   },
+  "gh_8037101": {
+    "cached_at": 1794278170.3644247,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Frontend Software Engineer, Ads Experience",
+    "url": "https://careers.roblox.com/jobs/8037101?gh_jid=8037101"
+  },
+  "gh_8039471003": {
+    "cached_at": 1792623854.574288,
+    "company": "Affirm",
+    "location": "New York, New York, United States; San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Analyst, Early Career (Full Stack)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003"
+  },
   "gh_8039516": {
     "company": "Gusto",
     "location": "San Francisco, CA",
@@ -3824,6 +3992,14 @@
     "title": "Senior Staff Software Engineer, Host Pricing & Settings",
     "url": "https://careers.airbnb.com/positions/8039723?gh_jid=8039723"
   },
+  "gh_8042578": {
+    "cached_at": 1792468974.2691712,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Data Infrastructure Compute",
+    "url": "https://careers.roblox.com/jobs/8042578?gh_jid=8042578"
+  },
   "gh_8044767": {
     "cached_at": 1788548245.5128398,
     "company": "Reddit",
@@ -3831,6 +4007,14 @@
     "source": "greenhouse",
     "title": "Senior Backend Engineer, IAM",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8044767"
+  },
+  "gh_8046838": {
+    "cached_at": 1793307370.4575663,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Service Configuration Deployments",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8046838"
   },
   "gh_8046860": {
     "cached_at": 1790800719.9730456,
@@ -4560,6 +4744,14 @@
     "title": "Senior Software Engineer, Runtime",
     "url": "https://careers.roblox.com/jobs/8097810?gh_jid=8097810"
   },
+  "gh_8097944": {
+    "cached_at": 1792190421.17246,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Core Reliability",
+    "url": "https://www.coinbase.com/careers/positions/8097944?gh_jid=8097944"
+  },
   "gh_8099226": {
     "cached_at": 1788365583.1493375,
     "company": "Elastic",
@@ -4662,6 +4854,14 @@
     "source": "greenhouse",
     "title": "Software Engineer, Sending",
     "url": "https://stripe.com/jobs/search?gh_jid=8107302"
+  },
+  "gh_8108689": {
+    "cached_at": 1792687854.8171225,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - IAM - Control Plane - Platform",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8108689&gh_jid=8108689"
   },
   "gh_8108712": {
     "company": "Bandwidth (Raleigh)",
@@ -5018,6 +5218,14 @@
     "title": "Developer Advocate - Service Management",
     "url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662"
   },
+  "gh_8139750": {
+    "cached_at": 1794248957.0592883,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Wallets, Liquidity and Bridging Team",
+    "url": "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750"
+  },
   "gh_8139781": {
     "cached_at": 1788548266.0898757,
     "company": "Reddit",
@@ -5080,6 +5288,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer II, Marketing Enablement & Technology",
     "url": "https://instacart.careers/job/?gh_jid=8141535"
+  },
+  "gh_8141959": {
+    "cached_at": 1796884692.9461117,
+    "company": "Samsara",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Data Platform",
+    "url": "https://www.samsara.com/company/careers/roles/8141959?gh_jid=8141959"
   },
   "gh_8142712": {
     "cached_at": 1788548610.4609404,
@@ -5356,6 +5572,14 @@
     "title": "Senior Staff Software Engineer, Finhub",
     "url": "https://www.coinbase.com/careers/positions/8162237?gh_jid=8162237"
   },
+  "gh_8162539": {
+    "cached_at": 1792434621.3421016,
+    "company": "Pinterest",
+    "location": "New York, NY, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Infrastructure Data Engineering   ",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8162539"
+  },
   "gh_8163203": {
     "cached_at": 1788548502.778055,
     "company": "Checkr",
@@ -5370,6 +5594,14 @@
     "source": "greenhouse",
     "title": "Senior Backend Software Engineer, Payments Platform",
     "url": "https://careers.airbnb.com/positions/8163319?gh_jid=8163319"
+  },
+  "gh_8164666": {
+    "cached_at": 1793249786.0643218,
+    "company": "Stripe",
+    "location": "San Francisco; Seattle; Remote",
+    "source": "greenhouse",
+    "title": "Technical Curriculum Developer, Technical Enablement",
+    "url": "https://stripe.com/jobs/search?gh_jid=8164666"
   },
   "gh_8164730": {
     "company": "Coinbase",
@@ -5648,6 +5880,14 @@
     "title": "Senior Software Engineer",
     "url": "https://www.samsara.com/company/careers/roles/8186992?gh_jid=8186992"
   },
+  "gh_8187190": {
+    "cached_at": 1794531407.3032942,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Staff Software Engineer, Tech Foundations",
+    "url": "https://careers.airbnb.com/positions/8187190?gh_jid=8187190"
+  },
   "gh_8187247": {
     "cached_at": 1789575940.7379792,
     "company": "Reddit",
@@ -5679,6 +5919,14 @@
     "source": "greenhouse",
     "title": "Contract Senior Software Engineer - WebGPU-Firefox/Gecko (Rust)",
     "url": "https://job-boards.greenhouse.io/mozilla/jobs/8189088"
+  },
+  "gh_8189170": {
+    "cached_at": 1792452381.7828789,
+    "company": "MongoDB",
+    "location": "Austin; Chicago; Dallas; Denver; Nashville; Palo Alto; Portland; San Francisco; Seattle; United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Atlas Clusters Security",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8189170"
   },
   "gh_8189317": {
     "cached_at": 1789078827.0867171,
@@ -5878,6 +6126,14 @@
     "title": "Senior Software Engineer, 3D Systems",
     "url": "https://careers.roblox.com/jobs/8204801?gh_jid=8204801"
   },
+  "gh_8204924": {
+    "cached_at": 1792623853.1627464,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Staff Backend Engineer, User Safety",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8204924"
+  },
   "gh_8205075": {
     "cached_at": 1790916284.358219,
     "company": "Gusto",
@@ -5966,6 +6222,14 @@
     "title": "Senior Software Engineer",
     "url": "https://job-boards.greenhouse.io/mozilla/jobs/8209734"
   },
+  "gh_8210784": {
+    "cached_at": 1796946674.5446715,
+    "company": "Okta",
+    "location": "Maryland Remote",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer (TS/SCI)",
+    "url": "https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784"
+  },
   "gh_8211271": {
     "cached_at": 1790117300.9210935,
     "company": "Roblox",
@@ -6017,6 +6281,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer, Model Serving",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8211648002"
+  },
+  "gh_8211787": {
+    "cached_at": 1793926417.4313297,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer- User Behavior",
+    "url": "https://careers.roblox.com/jobs/8211787?gh_jid=8211787"
   },
   "gh_8213903": {
     "cached_at": 1790366068.3128266,
@@ -6118,6 +6390,14 @@
     "title": "Senior Software Engineer, Creator Collaboration",
     "url": "https://careers.roblox.com/jobs/8223523?gh_jid=8223523"
   },
+  "gh_8223641": {
+    "cached_at": 1794678393.8187766,
+    "company": "Samsara",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Sr Software Engineer I/II, Operational AI",
+    "url": "https://www.samsara.com/company/careers/roles/8223641?gh_jid=8223641"
+  },
   "gh_8223645": {
     "cached_at": 1790972901.4436867,
     "company": "Samsara",
@@ -6165,6 +6445,14 @@
     "title": "Software Engineer, Engine Scalability",
     "url": "https://careers.roblox.com/jobs/8226958?gh_jid=8226958"
   },
+  "gh_8227060": {
+    "cached_at": 1796946675.9770813,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060"
+  },
   "gh_8227344": {
     "cached_at": 1791249133.1136167,
     "company": "Pinterest",
@@ -6205,6 +6493,14 @@
     "title": "Senior Software Engineer - Engineering Acceleration",
     "url": "https://careers.roblox.com/jobs/8229707?gh_jid=8229707"
   },
+  "gh_8230775": {
+    "cached_at": 1794346901.8702705,
+    "company": "Pinterest",
+    "location": "Seattle, WA, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Staff Security Software Engineer, Detection & Response",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230775"
+  },
   "gh_8230778": {
     "cached_at": 1790887964.1703339,
     "company": "Pinterest",
@@ -6228,6 +6524,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer (Backend/Product focus, AIaaS)",
     "url": "https://careers.roblox.com/jobs/8231343?gh_jid=8231343"
+  },
+  "gh_8233500": {
+    "cached_at": 1792526061.5178034,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Developer Infrastructure",
+    "url": "https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500"
   },
   "gh_8233716": {
     "cached_at": 1790366065.8962793,
@@ -6292,6 +6596,54 @@
     "title": "Senior Software Engineer II, DevEx",
     "url": "https://www.samsara.com/company/careers/roles/8237134?gh_jid=8237134"
   },
+  "gh_8237466": {
+    "cached_at": 1795566387.6184027,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Sr Application Developer - Xactly",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8237466&gh_jid=8237466"
+  },
+  "gh_8237493": {
+    "cached_at": 1794852359.0650735,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Core Reliability",
+    "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493"
+  },
+  "gh_8237636": {
+    "cached_at": 1792036131.3888035,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Android Design System",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636"
+  },
+  "gh_8237783": {
+    "cached_at": 1792082022.471232,
+    "company": "Elastic",
+    "location": "New York, United States",
+    "source": "greenhouse",
+    "title": "Senior Developer Advocate",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8237783&gh_jid=8237783"
+  },
+  "gh_8238465": {
+    "cached_at": 1793057900.4228988,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Runtime",
+    "url": "https://careers.roblox.com/jobs/8238465?gh_jid=8238465"
+  },
+  "gh_8238467": {
+    "cached_at": 1792623855.5047033,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Engine Harmony",
+    "url": "https://careers.roblox.com/jobs/8238467?gh_jid=8238467"
+  },
   "gh_8238527": {
     "cached_at": 1790916286.6539848,
     "company": "Instacart",
@@ -6324,6 +6676,14 @@
     "title": "Senior Software Engineer (Institutional, Settlements & Transfers)",
     "url": "https://www.coinbase.com/careers/positions/8238716?gh_jid=8238716"
   },
+  "gh_8239380": {
+    "cached_at": 1795052785.185315,
+    "company": "Okta",
+    "location": "Washington D.C.; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Data Platform",
+    "url": "https://www.okta.com/company/careers/opportunity/8239380?gh_jid=8239380"
+  },
   "gh_8239930": {
     "cached_at": 1790724755.8454814,
     "company": "Airbnb",
@@ -6347,6 +6707,14 @@
     "source": "greenhouse",
     "title": "Software Engineer, Passport & Commerce, iOS",
     "url": "https://careers.airbnb.com/positions/8239985?gh_jid=8239985"
+  },
+  "gh_8240350": {
+    "cached_at": 1793392324.697885,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Enterprise AI",
+    "url": "https://instacart.careers/job/?gh_jid=8240350"
   },
   "gh_8241522": {
     "cached_at": 1790724749.2701557,
@@ -6404,6 +6772,14 @@
     "title": "Senior Fullstack Engineer, Tech Foundations",
     "url": "https://careers.airbnb.com/positions/8241882?gh_jid=8241882"
   },
+  "gh_8242235": {
+    "cached_at": 1792502699.8486013,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Streaming Infrastructure ",
+    "url": "https://careers.airbnb.com/positions/8242235?gh_jid=8242235"
+  },
   "gh_8242248": {
     "cached_at": 1791578377.4734433,
     "company": "Airbnb",
@@ -6412,6 +6788,62 @@
     "title": "Staff Software Engineer, Data Authoring",
     "url": "https://careers.airbnb.com/positions/8242248?gh_jid=8242248"
   },
+  "gh_8243128": {
+    "cached_at": 1794957834.8640103,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, OIG",
+    "url": "https://www.okta.com/company/careers/opportunity/8243128?gh_jid=8243128"
+  },
+  "gh_8243429": {
+    "cached_at": 1791934726.1124535,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Development Engineer (Voice Network) ",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8243429"
+  },
+  "gh_8243520": {
+    "cached_at": 1791918138.3876362,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Backend (Retail DEX)",
+    "url": "https://www.coinbase.com/careers/positions/8243520?gh_jid=8243520"
+  },
+  "gh_8243631": {
+    "cached_at": 1793926418.3454463,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Engine Harmony",
+    "url": "https://careers.roblox.com/jobs/8243631?gh_jid=8243631"
+  },
+  "gh_8243697": {
+    "cached_at": 1796884687.5348775,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Data Platform",
+    "url": "https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697"
+  },
+  "gh_8243997": {
+    "cached_at": 1794957836.3525858,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://www.okta.com/company/careers/opportunity/8243997?gh_jid=8243997"
+  },
+  "gh_8244282": {
+    "cached_at": 1795488467.6279516,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Palo Alto, CA, US",
+    "source": "greenhouse",
+    "title": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282"
+  },
   "gh_8244474": {
     "cached_at": 1790972898.9825366,
     "company": "Bandwidth (Raleigh)",
@@ -6419,6 +6851,14 @@
     "source": "greenhouse",
     "title": "Sr. Software Engineer (Billing)",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8244474"
+  },
+  "gh_8244812": {
+    "cached_at": 1792623856.149532,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Test Frameworks & Tools",
+    "url": "https://careers.roblox.com/jobs/8244812?gh_jid=8244812"
   },
   "gh_8244914": {
     "cached_at": 1790887961.817901,
@@ -6444,6 +6884,14 @@
     "title": "Software Engineer, Passport & Commerce, Android",
     "url": "https://careers.airbnb.com/positions/8247303?gh_jid=8247303"
   },
+  "gh_8247320": {
+    "cached_at": 1791826302.6975505,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Network Transport",
+    "url": "https://careers.roblox.com/jobs/8247320?gh_jid=8247320"
+  },
   "gh_8247397": {
     "cached_at": 1790887957.85837,
     "company": "Coinbase",
@@ -6468,6 +6916,14 @@
     "title": "Senior Software Engineer - Incident Insights & Readiness",
     "url": "https://careers.datadoghq.com/detail/8247566/?gh_jid=8247566"
   },
+  "gh_8248303": {
+    "cached_at": 1792573960.4313047,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Compute ",
+    "url": "https://careers.roblox.com/jobs/8248303?gh_jid=8248303"
+  },
   "gh_8248766": {
     "cached_at": 1791001612.4714677,
     "company": "Coinbase",
@@ -6475,6 +6931,22 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer (Institutional, Financing)",
     "url": "https://www.coinbase.com/careers/positions/8248766?gh_jid=8248766"
+  },
+  "gh_8249252": {
+    "cached_at": 1792623852.4187274,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Platform Billing Experience",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8249252&gh_jid=8249252"
+  },
+  "gh_8249255": {
+    "cached_at": 1792623851.7403126,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Platform Billing Core",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8249255&gh_jid=8249255"
   },
   "gh_8249626": {
     "cached_at": 1790972896.9282622,
@@ -6516,6 +6988,14 @@
     "title": "Staff Software Engineer, Cloud Infrastructure ",
     "url": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909"
   },
+  "gh_8259453": {
+    "cached_at": 1793039202.9016578,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Frontend - Economy ",
+    "url": "https://careers.roblox.com/jobs/8259453?gh_jid=8259453"
+  },
   "gh_8259517": {
     "cached_at": 1791329955.3919978,
     "company": "Pinterest",
@@ -6531,6 +7011,46 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer, Payments (AirCover Insurance Platform)",
     "url": "https://careers.airbnb.com/positions/8259526?gh_jid=8259526"
+  },
+  "gh_8259606": {
+    "cached_at": 1792190423.9214275,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Foundation & Luau Platform",
+    "url": "https://careers.roblox.com/jobs/8259606?gh_jid=8259606"
+  },
+  "gh_8259968": {
+    "cached_at": 1796782914.409972,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, App Performance",
+    "url": "https://careers.roblox.com/jobs/8259968?gh_jid=8259968"
+  },
+  "gh_8259970": {
+    "cached_at": 1796782913.5980704,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, App Performance",
+    "url": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970"
+  },
+  "gh_8260221": {
+    "cached_at": 1792434623.2390828,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Service Management",
+    "url": "https://careers.roblox.com/jobs/8260221?gh_jid=8260221"
+  },
+  "gh_8261393": {
+    "cached_at": 1792796247.377599,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Notifications",
+    "url": "https://careers.roblox.com/jobs/8261393?gh_jid=8261393"
   },
   "gh_8262223": {
     "cached_at": 1791608384.3661792,
@@ -6556,6 +7076,46 @@
     "title": "Senior Software Engineer, iOS Platform",
     "url": "https://careers.airbnb.com/positions/8262812?gh_jid=8262812"
   },
+  "gh_8262940": {
+    "cached_at": 1794278167.1556845,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US; New York, NY, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940"
+  },
+  "gh_8263247": {
+    "cached_at": 1792710170.0433164,
+    "company": "MongoDB",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Replication",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8263247"
+  },
+  "gh_8263407": {
+    "cached_at": 1792104994.7820933,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Android Software Engineer, Consumer Engineering",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8263407"
+  },
+  "gh_8263467": {
+    "cached_at": 1792710171.0253327,
+    "company": "MongoDB",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Workload Resilience",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8263467"
+  },
+  "gh_8264682": {
+    "cached_at": 1791918139.1321647,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Sr. Netsuite Developer",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8264682"
+  },
   "gh_8265116": {
     "cached_at": 1791522896.2804792,
     "company": "Mozilla",
@@ -6563,6 +7123,22 @@
     "source": "greenhouse",
     "title": "Sr. Staff Software Engineer, Browser (New Products)",
     "url": "https://job-boards.greenhouse.io/mozilla/jobs/8265116"
+  },
+  "gh_8265736": {
+    "cached_at": 1791934729.7455862,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Video Rendering",
+    "url": "https://careers.roblox.com/jobs/8265736?gh_jid=8265736"
+  },
+  "gh_8265850": {
+    "cached_at": 1796273059.912749,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - IAM",
+    "url": "https://careers.roblox.com/jobs/8265850?gh_jid=8265850"
   },
   "gh_8267637": {
     "cached_at": 1791578381.7651217,
@@ -6572,6 +7148,22 @@
     "title": "Staff Software Engineer, Maps Services",
     "url": "https://www.samsara.com/company/careers/roles/8267637?gh_jid=8267637"
   },
+  "gh_8267764": {
+    "cached_at": 1791934728.994837,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8267764"
+  },
+  "gh_8268776": {
+    "cached_at": 1794883768.5874288,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer-ML Platform",
+    "url": "https://careers.roblox.com/jobs/8268776?gh_jid=8268776"
+  },
   "gh_8269081": {
     "cached_at": 1791608381.2757518,
     "company": "Coinbase",
@@ -6580,12 +7172,244 @@
     "title": "Senior Software Engineer, Certificate Management",
     "url": "https://www.coinbase.com/careers/positions/8269081?gh_jid=8269081"
   },
+  "gh_8274152": {
+    "cached_at": 1792623849.8701682,
+    "company": "Airbnb",
+    "location": "Remote, USA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Payments",
+    "url": "https://careers.airbnb.com/positions/8274152?gh_jid=8274152"
+  },
+  "gh_8274383": {
+    "cached_at": 1792641101.1988654,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Software Engineer II - Control Plane (Hosted Foundations / Applications)",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8274383&gh_jid=8274383"
+  },
+  "gh_8274387": {
+    "cached_at": 1796106927.5099988,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Palo Alto, CA, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Ads Formats ",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387"
+  },
+  "gh_8274523": {
+    "cached_at": 1795914306.1005642,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523"
+  },
+  "gh_8274765": {
+    "cached_at": 1792104993.9580734,
+    "company": "MongoDB",
+    "location": "Austin; New York City; United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (SRE), Infrastructure Security",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8274765"
+  },
+  "gh_8274802": {
+    "cached_at": 1791856415.5372493,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Payments Platform",
+    "url": "https://careers.airbnb.com/positions/8274802?gh_jid=8274802"
+  },
+  "gh_8275273": {
+    "cached_at": 1791856412.9962254,
+    "company": "Airbnb",
+    "location": "Remote, USA ",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Payments",
+    "url": "https://careers.airbnb.com/positions/8275273?gh_jid=8275273"
+  },
+  "gh_8275414": {
+    "cached_at": 1793671473.1030738,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Machine Learning) - Economy ML",
+    "url": "https://careers.roblox.com/jobs/8275414?gh_jid=8275414"
+  },
+  "gh_8275745": {
+    "cached_at": 1792381852.9697561,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Agent Optimization & Evaluation",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8275745"
+  },
+  "gh_8278276": {
+    "cached_at": 1791918137.6815257,
+    "company": "Datadog",
+    "location": "New York, New York, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Distributed Systems (Continuous Profiler)",
+    "url": "https://careers.datadoghq.com/detail/8278276/?gh_jid=8278276"
+  },
+  "gh_8278991": {
+    "cached_at": 1794278163.2389343,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer-1",
+    "url": "https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991"
+  },
+  "gh_8280093": {
+    "cached_at": 1792190423.22161,
+    "company": "Dropbox",
+    "location": "Remote - US: Select locations",
+    "source": "greenhouse",
+    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+    "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093"
+  },
+  "gh_8280222": {
+    "cached_at": 1792641100.4124203,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, DevAI",
+    "url": "https://careers.airbnb.com/positions/8280222?gh_jid=8280222"
+  },
+  "gh_8281751": {
+    "cached_at": 1792008158.0438585,
+    "company": "Datadog",
+    "location": "New York, New York, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Distributed Systems (Continuous Profiler)",
+    "url": "https://careers.datadoghq.com/detail/8281751/?gh_jid=8281751"
+  },
+  "gh_8281965": {
+    "cached_at": 1792008160.3791482,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II, Ads Data Solutions Engineering",
+    "url": "https://instacart.careers/job/?gh_jid=8281965"
+  },
+  "gh_8282837": {
+    "cached_at": 1793752093.0217855,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Machine Learning Infrastructure Engineer, Matchmaking",
+    "url": "https://careers.roblox.com/jobs/8282837?gh_jid=8282837"
+  },
+  "gh_8283641": {
+    "cached_at": 1793132977.7273939,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Creator Services Communication",
+    "url": "https://careers.roblox.com/jobs/8283641?gh_jid=8283641"
+  },
+  "gh_8283707": {
+    "cached_at": 1792796248.1045756,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Reliability ",
+    "url": "https://careers.roblox.com/jobs/8283707?gh_jid=8283707"
+  },
+  "gh_8283709": {
+    "cached_at": 1794531410.9854124,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Reliability",
+    "url": "https://careers.roblox.com/jobs/8283709?gh_jid=8283709"
+  },
+  "gh_8283770": {
+    "cached_at": 1792036130.6711369,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Machine Learning Systems Engineer, ML Platform",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8283770"
+  },
+  "gh_8285182": {
+    "cached_at": 1792190420.3429568,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Frontend Engineer, Portfolio",
+    "url": "https://www.coinbase.com/careers/positions/8285182?gh_jid=8285182"
+  },
+  "gh_8285465": {
+    "cached_at": 1792526062.313158,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Tech Lead, Web Development - Full Stack",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8285465&gh_jid=8285465"
+  },
   "gh_8285949002": {
     "company": "Databricks",
     "location": "Bellevue, Washington",
     "source": "greenhouse",
     "title": "Sr. Staff Software Engineer - Money Team",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8285949002"
+  },
+  "gh_8286487": {
+    "cached_at": 1794883766.4966824,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Infrastructure (Datastores)",
+    "url": "https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487"
+  },
+  "gh_8287466": {
+    "cached_at": 1793307369.7310836,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Frontend Engineer, Ads Formats",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8287466"
+  },
+  "gh_8287516": {
+    "cached_at": 1795129004.8250794,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Data Infrastructure Safety",
+    "url": "https://careers.roblox.com/jobs/8287516?gh_jid=8287516"
+  },
+  "gh_8287662": {
+    "cached_at": 1792140641.1793926,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Backend - FinHub (Transfers)",
+    "url": "https://www.coinbase.com/careers/positions/8287662?gh_jid=8287662"
+  },
+  "gh_8287853": {
+    "cached_at": 1792537259.2499948,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Realtime Analytics Platform",
+    "url": "https://careers.roblox.com/jobs/8287853?gh_jid=8287853"
+  },
+  "gh_8292620": {
+    "cached_at": 1792190418.9565666,
+    "company": "Datadog",
+    "location": "Boston, Massachusetts, USA; New York, New York, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Husky Storage",
+    "url": "https://careers.datadoghq.com/detail/8292620/?gh_jid=8292620"
+  },
+  "gh_8293644": {
+    "cached_at": 1794531406.405725,
+    "company": "Stripe",
+    "location": "San Francisco, Seattle, US-Remote",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Code Forge",
+    "url": "https://stripe.com/jobs/search?gh_jid=8293644"
   },
   "gh_8295792002": {
     "company": "Databricks",
@@ -6594,12 +7418,508 @@
     "title": "Staff Software Engineer, Search Quality",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8295792002"
   },
+  "gh_8300926": {
+    "cached_at": 1795223435.876947,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Data Software Engineer",
+    "url": "https://careers.airbnb.com/positions/8300926?gh_jid=8300926"
+  },
+  "gh_8301231": {
+    "cached_at": 1792434622.4496806,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8301231"
+  },
+  "gh_8301285": {
+    "cached_at": 1792434620.5097058,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Product Designer, Developer Foundations",
+    "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285"
+  },
+  "gh_8302189": {
+    "cached_at": 1792452382.6146266,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Enginer, Backend - Payments Platform",
+    "url": "https://www.coinbase.com/careers/positions/8302189?gh_jid=8302189"
+  },
   "gh_8303014002": {
     "company": "Databricks",
     "location": "Aarhus, Denmark",
     "source": "greenhouse",
     "title": "Senior Staff Software Engineer - Delta",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002"
+  },
+  "gh_8303798": {
+    "cached_at": 1792526064.0150998,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Web Platform",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8303798"
+  },
+  "gh_8303806": {
+    "cached_at": 1792554718.061693,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Software Engineer II (Networking) - Platform Infra",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8303806&gh_jid=8303806"
+  },
+  "gh_8304030": {
+    "cached_at": 1792526059.8715208,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Users Foundation",
+    "url": "https://careers.airbnb.com/positions/8304030?gh_jid=8304030"
+  },
+  "gh_8304034": {
+    "cached_at": 1792537257.342161,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034"
+  },
+  "gh_8304038": {
+    "cached_at": 1792526060.6958942,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer - Crypto Data Foundations",
+    "url": "https://www.coinbase.com/careers/positions/8304038?gh_jid=8304038"
+  },
+  "gh_8304107": {
+    "cached_at": 1792526058.3968363,
+    "company": "Datadog",
+    "location": "New York, New York, USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer - Watchdog Anomaly Detection",
+    "url": "https://careers.datadoghq.com/detail/8304107/?gh_jid=8304107"
+  },
+  "gh_8304210": {
+    "cached_at": 1793392326.3440077,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Discovery UX",
+    "url": "https://careers.roblox.com/jobs/8304210?gh_jid=8304210"
+  },
+  "gh_8304279": {
+    "cached_at": 1792537258.1602635,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II - Enterprise Foundations",
+    "url": "https://instacart.careers/job/?gh_jid=8304279"
+  },
+  "gh_8306340": {
+    "cached_at": 1792623850.7271266,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer (Voice)",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8306340"
+  },
+  "gh_8307226": {
+    "cached_at": 1793336155.4459658,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer AI, Platform",
+    "url": "https://careers.airbnb.com/positions/8307226?gh_jid=8307226"
+  },
+  "gh_8311209": {
+    "cached_at": 1792623853.835568,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, iOS Platform",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8311209"
+  },
+  "gh_8311454": {
+    "cached_at": 1793820944.089513,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Build Platform",
+    "url": "https://careers.roblox.com/jobs/8311454?gh_jid=8311454"
+  },
+  "gh_8315883": {
+    "cached_at": 1793392325.5796413,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "[2027] Senior Software Engineer - Data Acquisition PhD Early Career",
+    "url": "https://careers.roblox.com/jobs/8315883?gh_jid=8315883"
+  },
+  "gh_8315904": {
+    "cached_at": 1793926416.6193979,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Ads Measurement",
+    "url": "https://careers.roblox.com/jobs/8315904?gh_jid=8315904"
+  },
+  "gh_8318506": {
+    "cached_at": 1796782909.5924218,
+    "company": "Stripe",
+    "location": "US - San Francisco, Seattle, New York City",
+    "source": "greenhouse",
+    "title": "Software Engineer, Terminal Developer Productivity",
+    "url": "https://stripe.com/jobs/search?gh_jid=8318506"
+  },
+  "gh_8319274": {
+    "cached_at": 1794957835.5593522,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer, AI Platform & Infrastructure",
+    "url": "https://www.okta.com/company/careers/opportunity/8319274?gh_jid=8319274"
+  },
+  "gh_8319285": {
+    "cached_at": 1794957837.0619702,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, AI Platform & Infrastructure",
+    "url": "https://www.okta.com/company/careers/opportunity/8319285?gh_jid=8319285"
+  },
+  "gh_8319655": {
+    "cached_at": 1792867110.0574894,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Ad Signals",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8319655"
+  },
+  "gh_8324959": {
+    "cached_at": 1793039202.1962874,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8324959"
+  },
+  "gh_8325753": {
+    "cached_at": 1793057898.7567074,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, UI Tooling",
+    "url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753"
+  },
+  "gh_8325759": {
+    "cached_at": 1793752094.5033548,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Engine Productivity",
+    "url": "https://careers.roblox.com/jobs/8325759?gh_jid=8325759"
+  },
+  "gh_8325813": {
+    "cached_at": 1793132975.9932625,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, UI Tooling (Full Stack iOS)",
+    "url": "https://careers.airbnb.com/positions/8325813?gh_jid=8325813"
+  },
+  "gh_8326127": {
+    "cached_at": 1793132976.8149621,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Certificates Management",
+    "url": "https://www.coinbase.com/careers/positions/8326127?gh_jid=8326127"
+  },
+  "gh_8328868": {
+    "cached_at": 1793820943.3530402,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Ads Agent Infra",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8328868"
+  },
+  "gh_8331341": {
+    "cached_at": 1793249788.5392327,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Infrastructure Engineering",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8331341"
+  },
+  "gh_8332157": {
+    "cached_at": 1793220669.8318534,
+    "company": "Airbnb",
+    "location": "Remote, USA ",
+    "source": "greenhouse",
+    "title": "Software Engineer, Payments",
+    "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157"
+  },
+  "gh_8334372": {
+    "cached_at": 1793671469.495444,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Tech Foundations",
+    "url": "https://careers.airbnb.com/positions/8334372?gh_jid=8334372"
+  },
+  "gh_8334926": {
+    "cached_at": 1793307368.9510846,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Backend Engineer, Profile & Community",
+    "url": "https://careers.airbnb.com/positions/8334926?gh_jid=8334926"
+  },
+  "gh_8335547": {
+    "cached_at": 1793336156.178536,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Backend (Coinbase One)",
+    "url": "https://www.coinbase.com/careers/positions/8335547?gh_jid=8335547"
+  },
+  "gh_8335608": {
+    "cached_at": 1793839633.7055767,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Ledger",
+    "url": "https://careers.roblox.com/jobs/8335608?gh_jid=8335608"
+  },
+  "gh_8336944": {
+    "cached_at": 1794883767.9018643,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Product Infrastructure",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944"
+  },
+  "gh_8337444": {
+    "cached_at": 1793671471.9373755,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Infrastructure Engineering",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8337444"
+  },
+  "gh_8346849": {
+    "cached_at": 1794464589.9999917,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Engine Infrastructure",
+    "url": "https://careers.roblox.com/jobs/8346849?gh_jid=8346849"
+  },
+  "gh_8348197": {
+    "cached_at": 1793671468.630766,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, BizTech",
+    "url": "https://careers.airbnb.com/positions/8348197?gh_jid=8348197"
+  },
+  "gh_8350342": {
+    "cached_at": 1794278165.5334432,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer - IT Software Engineering",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342"
+  },
+  "gh_8350721": {
+    "cached_at": 1794278171.2175624,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer- Account Access & Controls",
+    "url": "https://careers.roblox.com/jobs/8350721?gh_jid=8350721"
+  },
+  "gh_8350723": {
+    "cached_at": 1794654976.9160326,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Roblox OS",
+    "url": "https://careers.roblox.com/jobs/8350723?gh_jid=8350723"
+  },
+  "gh_8350725": {
+    "cached_at": 1794346903.5245385,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Web Platform",
+    "url": "https://careers.roblox.com/jobs/8350725?gh_jid=8350725"
+  },
+  "gh_8350727": {
+    "cached_at": 1793752093.7906747,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Content Understanding",
+    "url": "https://careers.roblox.com/jobs/8350727?gh_jid=8350727"
+  },
+  "gh_8350749": {
+    "cached_at": 1793752090.5014338,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, GRC ",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8350749"
+  },
+  "gh_8351163": {
+    "cached_at": 1793752089.7502823,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Backend (Consumer - Risk)",
+    "url": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163"
+  },
+  "gh_8351381": {
+    "cached_at": 1793752091.3855007,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8351381"
+  },
+  "gh_8352433": {
+    "cached_at": 1793908250.131017,
+    "company": "MongoDB",
+    "location": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Database Integration & Observability",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433"
+  },
+  "gh_8354253": {
+    "cached_at": 1793966091.5700274,
+    "company": "Samsara",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II",
+    "url": "https://www.samsara.com/company/careers/roles/8354253?gh_jid=8354253"
+  },
+  "gh_8356764": {
+    "cached_at": 1794374346.4094691,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, ROS Open Platform & AI Enablement",
+    "url": "https://careers.roblox.com/jobs/8356764?gh_jid=8356764"
+  },
+  "gh_8356846": {
+    "cached_at": 1793991783.005012,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer - Backend (Consumer - Agentic Trading)",
+    "url": "https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846"
+  },
+  "gh_8356850": {
+    "cached_at": 1793991783.657984,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",
+    "url": "https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850"
+  },
+  "gh_8356941": {
+    "cached_at": 1794531410.2195625,
+    "company": "Dropbox",
+    "location": "Remote - US: Select locations",
+    "source": "greenhouse",
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
+  },
+  "gh_8357772": {
+    "cached_at": 1793991782.264778,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Institutional, USDC)",
+    "url": "https://www.coinbase.com/careers/positions/8357772?gh_jid=8357772"
+  },
+  "gh_8359577": {
+    "cached_at": 1796998592.1127777,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, People Data",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577"
+  },
+  "gh_8359871": {
+    "cached_at": 1795052786.0660627,
+    "company": "Okta",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer ",
+    "url": "https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871"
+  },
+  "gh_8359929": {
+    "cached_at": 1795566384.1173668,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Staff Observability Infrastructure Engineer",
+    "url": "https://www.okta.com/company/careers/opportunity/8359929?gh_jid=8359929"
+  },
+  "gh_8359934": {
+    "cached_at": 1796184514.3098357,
+    "company": "Okta",
+    "location": "Bellevue, WA, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934"
+  },
+  "gh_8359949": {
+    "cached_at": 1796106926.8644145,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer",
+    "url": "https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949"
+  },
+  "gh_8360497": {
+    "cached_at": 1794278164.749663,
+    "company": "Gusto",
+    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Seattle, WA - Remote",
+    "source": "greenhouse",
+    "title": "Software Engineer,  Financial Data & Payments",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8360497"
+  },
+  "gh_8360713": {
+    "cached_at": 1794278162.4240687,
+    "company": "MongoDB",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Atlas Agent Engine",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8360713"
+  },
+  "gh_8366842": {
+    "cached_at": 1794278163.9891021,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, AI Developer Productivity",
+    "url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842"
+  },
+  "gh_8366921": {
+    "cached_at": 1794617167.5554578,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Data Engineering",
+    "url": "https://careers.roblox.com/jobs/8366921?gh_jid=8366921"
   },
   "gh_8367019002": {
     "company": "Databricks",
@@ -6608,12 +7928,60 @@
     "title": "Staff Backend Software Engineer- (AI Platform)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8367019002"
   },
+  "gh_8368463": {
+    "cached_at": 1794852359.7732484,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, TRUST Network",
+    "url": "https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463"
+  },
+  "gh_8368472": {
+    "cached_at": 1794598281.3580992,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, TRUST Network ",
+    "url": "https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472"
+  },
+  "gh_8369174": {
+    "cached_at": 1794278169.5032656,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8369174"
+  },
+  "gh_8372846": {
+    "cached_at": 1794346902.8029373,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Ads Data Platform",
+    "url": "https://instacart.careers/job/?gh_jid=8372846"
+  },
+  "gh_8373834": {
+    "cached_at": 1795052786.8500183,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer - Okta Identity Governance",
+    "url": "https://www.okta.com/company/careers/opportunity/8373834?gh_jid=8373834"
+  },
   "gh_8379331002": {
     "company": "Databricks",
     "location": "New York City, New York",
     "source": "greenhouse",
     "title": "Sr. Software Engineer- Backend",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8379331002"
+  },
+  "gh_8384001": {
+    "cached_at": 1794957834.104994,
+    "company": "Okta",
+    "location": "Bellevue, WA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Data Platform",
+    "url": "https://www.okta.com/company/careers/opportunity/8384001?gh_jid=8384001"
   },
   "gh_8384241002": {
     "cached_at": 1788548422.6485722,
@@ -6630,12 +7998,324 @@
     "title": "Staff Software Engineer - Frontend (NYC)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8384595002"
   },
+  "gh_8386065": {
+    "cached_at": 1794598280.5437362,
+    "company": "Airbnb",
+    "location": "Remote, USA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Profile & Community, Web",
+    "url": "https://careers.airbnb.com/positions/8386065?gh_jid=8386065"
+  },
+  "gh_8386083": {
+    "cached_at": 1794598279.783982,
+    "company": "Airbnb",
+    "location": "Remote, USA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Profile & Community, Android",
+    "url": "https://careers.airbnb.com/positions/8386083?gh_jid=8386083"
+  },
+  "gh_8386848": {
+    "cached_at": 1794957838.5440862,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Communication Safety",
+    "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848"
+  },
+  "gh_8393424": {
+    "cached_at": 1794852361.129716,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8393424"
+  },
+  "gh_8393912": {
+    "cached_at": 1794883765.6449552,
+    "company": "Airbnb",
+    "location": "Remote, USA ",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer Guest & Host",
+    "url": "https://careers.airbnb.com/positions/8393912?gh_jid=8393912"
+  },
+  "gh_8394812": {
+    "cached_at": 1796884694.3841438,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Notifications",
+    "url": "https://careers.roblox.com/jobs/8394812?gh_jid=8394812"
+  },
+  "gh_8395051": {
+    "cached_at": 1795488470.279632,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Data Tooling",
+    "url": "https://careers.roblox.com/jobs/8395051?gh_jid=8395051"
+  },
+  "gh_8395582": {
+    "cached_at": 1794957833.396915,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Financial Integrity",
+    "url": "https://www.coinbase.com/careers/positions/8395582?gh_jid=8395582"
+  },
+  "gh_8395756": {
+    "cached_at": 1795129004.089297,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Lead IT Systems Engineer",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8395756&gh_jid=8395756"
+  },
+  "gh_8396676": {
+    "cached_at": 1794957837.8603392,
+    "company": "Okta",
+    "location": "Bellevue, WA, United States; New York, New York, United States; Washington D.C.",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer - Okta Identity Governance",
+    "url": "https://www.okta.com/company/careers/opportunity/8396676?gh_jid=8396676"
+  },
+  "gh_8396710": {
+    "cached_at": 1795223439.465079,
+    "company": "Okta",
+    "location": "San Francisco, CA, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer in Test",
+    "url": "https://www.okta.com/company/careers/opportunity/8396710?gh_jid=8396710"
+  },
+  "gh_8397699": {
+    "cached_at": 1795052783.553832,
+    "company": "MongoDB",
+    "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Cloud Payments",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699"
+  },
+  "gh_8397762": {
+    "cached_at": 1794957832.6666956,
+    "company": "Airbnb",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, DevAI ",
+    "url": "https://careers.airbnb.com/positions/8397762?gh_jid=8397762"
+  },
+  "gh_8397795": {
+    "cached_at": 1795155730.44115,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - UGC Marketplace",
+    "url": "https://careers.roblox.com/jobs/8397795?gh_jid=8397795"
+  },
+  "gh_8397870": {
+    "cached_at": 1796884693.6448977,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Security Software Engineer, Enterprise IAM",
+    "url": "https://careers.roblox.com/jobs/8397870?gh_jid=8397870"
+  },
   "gh_8399551002": {
     "company": "Databricks",
     "location": "Seattle, Washington",
     "source": "greenhouse",
     "title": "Staff Frontend Engineer - UI Platform - Seattle",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8399551002"
+  },
+  "gh_8400122": {
+    "cached_at": 1795566386.1289697,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer (Voice)",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8400122"
+  },
+  "gh_8400323": {
+    "cached_at": 1795052784.3715923,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8400323?gh_jid=8400323"
+  },
+  "gh_8402429": {
+    "cached_at": 1796782912.745213,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Remote, US",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer, Big Data, tvScientific",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429"
+  },
+  "gh_8406163": {
+    "cached_at": 1795223440.1918626,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163"
+  },
+  "gh_8406371": {
+    "cached_at": 1795223438.724009,
+    "company": "Airbnb",
+    "location": "Remote, USA ",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Partner Integrations ",
+    "url": "https://careers.airbnb.com/positions/8406371?gh_jid=8406371"
+  },
+  "gh_8406812": {
+    "cached_at": 1795223435.1156704,
+    "company": "MongoDB",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Software Engineer 3",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812"
+  },
+  "gh_8407122": {
+    "cached_at": 1795566386.8592706,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer (Voice)",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8407122"
+  },
+  "gh_8411613": {
+    "cached_at": 1795488466.8721707,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, AI & Science Platform",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8411613"
+  },
+  "gh_8412060": {
+    "cached_at": 1796050947.5468524,
+    "company": "Elastic",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Builder Experience - Platform Engineering Productivity",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060"
+  },
+  "gh_8412255": {
+    "cached_at": 1795488468.4005938,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II, Pricing & Incentives (Fulfillment)",
+    "url": "https://instacart.careers/job/?gh_jid=8412255"
+  },
+  "gh_8412514": {
+    "cached_at": 1795488469.0749927,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8412514"
+  },
+  "gh_8414426": {
+    "cached_at": 1795615175.3312345,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426"
+  },
+  "gh_8414430": {
+    "cached_at": 1795615174.5980575,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430"
+  },
+  "gh_8414436": {
+    "cached_at": 1795615173.821638,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436"
+  },
+  "gh_8414440": {
+    "cached_at": 1795615173.0519514,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440"
+  },
+  "gh_8414444": {
+    "cached_at": 1795615172.2042363,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444"
+  },
+  "gh_8414448": {
+    "cached_at": 1795615170.5144691,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448"
+  },
+  "gh_8414452": {
+    "cached_at": 1795615168.958626,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452"
+  },
+  "gh_8414771": {
+    "cached_at": 1796184516.337768,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Frontend Software Engineer - Marketplace",
+    "url": "https://careers.roblox.com/jobs/8414771?gh_jid=8414771"
+  },
+  "gh_8414791": {
+    "cached_at": 1796782910.3157606,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": " Senior Software Engineer (Institutional, Financing)",
+    "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791"
+  },
+  "gh_8415139": {
+    "cached_at": 1796273056.4369342,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Full-Stack Software Engineer, Signals",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+  },
+  "gh_8415368": {
+    "cached_at": 1796184515.6323118,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Salesforce Developer",
+    "url": "https://instacart.careers/job/?gh_jid=8415368"
+  },
+  "gh_8415766": {
+    "cached_at": 1795566383.3791175,
+    "company": "Okta",
+    "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Actions  (Auth0)",
+    "url": "https://www.okta.com/company/careers/opportunity/8415766?gh_jid=8415766"
+  },
+  "gh_8415777": {
+    "cached_at": 1795615176.1164641,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Staff Software Engineer, AI Productivity",
+    "url": "https://instacart.careers/job/?gh_jid=8415777"
   },
   "gh_8416951002": {
     "company": "Databricks",
@@ -6651,6 +8331,38 @@
     "title": "Staff Software Engineer \u2013 Customer Experience Intelligence (CXI)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8416959002"
   },
+  "gh_8417588": {
+    "cached_at": 1795651345.1333678,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Staff Software Engineer, Native Mobile",
+    "url": "https://www.coinbase.com/careers/positions/8417588?gh_jid=8417588"
+  },
+  "gh_8417596": {
+    "cached_at": 1795651345.8540547,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Native Mobile",
+    "url": "https://www.coinbase.com/careers/positions/8417596?gh_jid=8417596"
+  },
+  "gh_8417630": {
+    "cached_at": 1795651344.3899722,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Native Mobile",
+    "url": "https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630"
+  },
+  "gh_8418089": {
+    "cached_at": 1795651343.6597917,
+    "company": "Datadog",
+    "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
+    "source": "greenhouse",
+    "title": "Senior Developer Advocate, OpenTelemetry",
+    "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089"
+  },
   "gh_8422484002": {
     "company": "Databricks",
     "location": "Aarhus, Denmark",
@@ -6664,6 +8376,14 @@
     "source": "greenhouse",
     "title": "Sr. Developer Advocate - Neon",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8428818002"
+  },
+  "gh_8430025": {
+    "cached_at": 1796423035.579575,
+    "company": "Dropbox",
+    "location": "Remote - US: Select locations",
+    "source": "greenhouse",
+    "title": "Senior Developer Support Engineer, Object Storage",
+    "url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025"
   },
   "gh_8430182002": {
     "company": "Brex",
@@ -6679,6 +8399,142 @@
     "title": "Staff Software Engineer, Product Data Platform",
     "url": "https://www.brex.com/careers/8430197002?gh_jid=8430197002"
   },
+  "gh_8431720": {
+    "cached_at": 1796184513.560295,
+    "company": "Airbnb",
+    "location": "USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Service Tools",
+    "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720"
+  },
+  "gh_8431792": {
+    "cached_at": 1796363307.284762,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792"
+  },
+  "gh_8431811": {
+    "cached_at": 1796363308.0188606,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Security Platform",
+    "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
+  },
+  "gh_8432223": {
+    "cached_at": 1796184514.9280233,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Data Platform Engineer Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223"
+  },
+  "gh_8433712": {
+    "cached_at": 1796782911.9322062,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Cash & Stablecoin",
+    "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712"
+  },
+  "gh_8439829": {
+    "cached_at": 1796273058.332753,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II, Ads Data Solutions Engineering",
+    "url": "https://instacart.careers/job/?gh_jid=8439829"
+  },
+  "gh_8439830": {
+    "cached_at": 1796273059.1321518,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II - Ads Quality",
+    "url": "https://instacart.careers/job/?gh_jid=8439830"
+  },
+  "gh_8440097": {
+    "cached_at": 1796363308.8728702,
+    "company": "Okta",
+    "location": "Bellevue, WA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, OIN",
+    "url": "https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097"
+  },
+  "gh_8440682": {
+    "cached_at": 1796782915.1567316,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Compute Cells RKS",
+    "url": "https://careers.roblox.com/jobs/8440682?gh_jid=8440682"
+  },
+  "gh_8443043": {
+    "cached_at": 1796702761.1174772,
+    "company": "Pinterest",
+    "location": "San Francisco, CA, US; Seattle, WA, US",
+    "source": "greenhouse",
+    "title": "Software Engineer Intern, AI Enablement (USA)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
+  },
+  "gh_8443107": {
+    "cached_at": 1796884689.7650917,
+    "company": "Dropbox",
+    "location": "Remote - US: All locations",
+    "source": "greenhouse",
+    "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+    "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107"
+  },
+  "gh_8443733": {
+    "cached_at": 1796423034.9023542,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733"
+  },
+  "gh_8444149": {
+    "cached_at": 1796363310.714613,
+    "company": "Instacart",
+    "location": "United States - Remote",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
+    "url": "https://instacart.careers/job/?gh_jid=8444149"
+  },
+  "gh_8447898": {
+    "cached_at": 1796423037.9833353,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Compute",
+    "url": "https://careers.roblox.com/jobs/8447898?gh_jid=8447898"
+  },
+  "gh_8448132": {
+    "cached_at": 1796998589.5969462,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Sr. Data Platform Engineer ",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8448132"
+  },
+  "gh_8448189": {
+    "cached_at": 1796998590.559828,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer (Billing)",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8448189"
+  },
+  "gh_8448193": {
+    "cached_at": 1796998588.818249,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer (Developer Relations, SI Integrations)",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8448193"
+  },
   "gh_8448283002": {
     "company": "GitLab",
     "location": "Remote, United Kingdom",
@@ -6693,6 +8549,22 @@
     "source": "greenhouse",
     "title": "Senior Backend Engineer, Analytics Instrumentation (Golang)",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8451512002"
+  },
+  "gh_8457905": {
+    "cached_at": 1796702761.9595206,
+    "company": "Checkr",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Ruby/Rails), MVR",
+    "url": "https://job-boards.greenhouse.io/checkr/jobs/8457905"
+  },
+  "gh_8457950": {
+    "cached_at": 1796782911.0656686,
+    "company": "Coinbase",
+    "location": "Remote - USA",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950"
   },
   "gh_8459783002": {
     "company": "Brex",
@@ -6728,6 +8600,30 @@
     "source": "greenhouse",
     "title": "Staff Backend Software Engineer",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002"
+  },
+  "gh_8469669": {
+    "cached_at": 1796998591.331968,
+    "company": "Bandwidth (Raleigh)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer (Messaging)",
+    "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8469669"
+  },
+  "gh_8469714": {
+    "cached_at": 1796884690.6340916,
+    "company": "Dropbox",
+    "location": "Remote - US: All locations",
+    "source": "greenhouse",
+    "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+    "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714"
+  },
+  "gh_8469722": {
+    "cached_at": 1796884691.4337769,
+    "company": "Dropbox",
+    "location": "Remote - US: All locations",
+    "source": "greenhouse",
+    "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+    "url": "https://jobs.dropbox.com/listing/8469722?gh_jid=8469722"
   },
   "gh_8472633002": {
     "company": "Brex",
@@ -7066,12 +8962,28 @@
     "title": "Software Engineer, Support Foundations",
     "url": "https://boards.greenhouse.io/chime/jobs/8607195002?gh_jid=8607195002"
   },
+  "gh_8609159002": {
+    "cached_at": 1796423036.3081584,
+    "company": "Chime",
+    "location": "San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Cards",
+    "url": "https://boards.greenhouse.io/chime/jobs/8609159002?gh_jid=8609159002"
+  },
   "gh_8612473002": {
     "company": "Brex",
     "location": "San Francisco, California, United States",
     "source": "greenhouse",
     "title": "Staff Software Engineer, Banking",
     "url": "https://www.brex.com/careers/8612473002?gh_jid=8612473002"
+  },
+  "gh_8612865002": {
+    "cached_at": 1791856412.2139232,
+    "company": "Databricks",
+    "location": "Remote - California",
+    "source": "greenhouse",
+    "title": "Sr. Staff Security Software Engineer - Agentic Security Engineering",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002"
   },
   "gh_8614188002": {
     "cached_at": 1788548446.3999453,
@@ -7349,6 +9261,14 @@
     "title": "Software Engineer, Full Stack",
     "url": "https://job-boards.greenhouse.io/pendo/jobs/8675727002"
   },
+  "gh_8678619002": {
+    "cached_at": 1793752088.2477415,
+    "company": "Pendo (Raleigh HQ)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Software Engineer, Full Stack",
+    "url": "https://job-boards.greenhouse.io/pendo/jobs/8678619002"
+  },
   "gh_8681191002": {
     "cached_at": 1788548434.673407,
     "company": "Chime",
@@ -7371,6 +9291,14 @@
     "source": "greenhouse",
     "title": "Senior Backend Engineer (Ruby), Plan: Spec-Driven Development",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8682860002"
+  },
+  "gh_8687958002": {
+    "cached_at": 1794278166.242244,
+    "company": "GitLab",
+    "location": "Remote, United States",
+    "source": "greenhouse",
+    "title": "Senior Backend Engineer, Core DevOps: Artifact Central - PST",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002"
   },
   "gh_8689236002": {
     "cached_at": 1789747416.642829,
@@ -7424,6 +9352,14 @@
     "source": "greenhouse",
     "title": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002"
+  },
+  "gh_8700605002": {
+    "cached_at": 1791662006.298264,
+    "company": "Discord",
+    "location": "Remote (U.S.)",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Experimentation Platform",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8700605002"
   },
   "gh_8705017002": {
     "company": "GitLab",
@@ -7752,6 +9688,14 @@
     "title": "Software Engineer, Safety Processing",
     "url": "https://job-boards.greenhouse.io/discord/jobs/8823881002"
   },
+  "gh_8829039002": {
+    "cached_at": 1793249786.936425,
+    "company": "Databricks",
+    "location": "United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Infrastructure",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002"
+  },
   "gh_8829325002": {
     "cached_at": 1790640944.9733045,
     "company": "Brex",
@@ -7832,6 +9776,22 @@
     "title": "Senior Software Engineer - Identity & Access Management",
     "url": "https://www.brex.com/careers/8859394002?gh_jid=8859394002"
   },
+  "gh_8868948002": {
+    "cached_at": 1793421739.6641092,
+    "company": "Chime",
+    "location": "San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Jade - AI Financial Partner",
+    "url": "https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002"
+  },
+  "gh_8871406002": {
+    "cached_at": 1795223440.9505796,
+    "company": "GitLab",
+    "location": "Remote, United States",
+    "source": "greenhouse",
+    "title": "Senior CX Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8871406002"
+  },
   "gh_8875663002": {
     "cached_at": 1791407137.0049307,
     "company": "Chime",
@@ -7855,6 +9815,134 @@
     "source": "greenhouse",
     "title": "Senior Staff / Staff Software Engineer, Trust & Safety",
     "url": "https://boards.greenhouse.io/chime/jobs/8875914002?gh_jid=8875914002"
+  },
+  "gh_8900232002": {
+    "cached_at": 1793421738.9096417,
+    "company": "Chime",
+    "location": "San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Membership Experience",
+    "url": "https://boards.greenhouse.io/chime/jobs/8900232002?gh_jid=8900232002"
+  },
+  "gh_8922481002": {
+    "cached_at": 1793421740.3655565,
+    "company": "Chime",
+    "location": "San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Software Engineer, Membership Experience",
+    "url": "https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002"
+  },
+  "gh_8928935002": {
+    "cached_at": 1794531409.4665794,
+    "company": "Brex",
+    "location": "New York, New York, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer II, Frontend (Banking)",
+    "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002"
+  },
+  "gh_8929128002": {
+    "cached_at": 1793752089.0073388,
+    "company": "Pendo (Raleigh HQ)",
+    "location": "Raleigh, NC",
+    "source": "greenhouse",
+    "title": "Sr. Software Engineer, Backend",
+    "url": "https://job-boards.greenhouse.io/pendo/jobs/8929128002"
+  },
+  "gh_8936403002": {
+    "cached_at": 1794436531.6354487,
+    "company": "Brex",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Intern  (Summer 2027)",
+    "url": "https://www.brex.com/careers/8936403002?gh_jid=8936403002"
+  },
+  "gh_8939938002": {
+    "cached_at": 1794531408.7366455,
+    "company": "Brex",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer II, Frontend (Banking)",
+    "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002"
+  },
+  "gh_8939939002": {
+    "cached_at": 1794531408.004257,
+    "company": "Brex",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer II, Frontend (Banking)",
+    "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002"
+  },
+  "gh_8944925002": {
+    "cached_at": 1796423037.0304773,
+    "company": "Chime",
+    "location": "San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002"
+  },
+  "gh_8945979002": {
+    "cached_at": 1795052788.5483196,
+    "company": "Discord",
+    "location": "San Francisco Bay Area or Remote (U.S.)",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Safety Processing",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8945979002"
+  },
+  "gh_8948573002": {
+    "cached_at": 1795052787.6780548,
+    "company": "Discord",
+    "location": "San Francisco Bay Area or Remote (U.S.)",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Safety Platform",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8948573002"
+  },
+  "gh_8952874002": {
+    "cached_at": 1796946675.2606914,
+    "company": "GitLab",
+    "location": "Remote, United States",
+    "source": "greenhouse",
+    "title": "Senior Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002"
+  },
+  "gh_8954542002": {
+    "cached_at": 1796884692.1892865,
+    "company": "Chime",
+    "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Developer Foundations",
+    "url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002"
+  },
+  "gh_8958889002": {
+    "cached_at": 1795700345.604296,
+    "company": "Discord",
+    "location": "San Francisco Bay Area or Remote (West Coast)",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Enterprise Platform",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8958889002"
+  },
+  "gh_8960338002": {
+    "cached_at": 1795566382.516808,
+    "company": "Pendo (Raleigh HQ)",
+    "location": "Raleigh, North Carolina, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://job-boards.greenhouse.io/pendo/jobs/8960338002"
+  },
+  "gh_8965449002": {
+    "cached_at": 1796884688.3035097,
+    "company": "GitLab",
+    "location": "Remote, United States",
+    "source": "greenhouse",
+    "title": "Staff Backend Engineer, Unified Search and Query API",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
+  },
+  "icims_sas_42184": {
+    "cached_at": 1791918140.6977627,
+    "company": "SAS",
+    "location": "20070146, Information Technology, United States, North Carolina, Cary HQ",
+    "source": "icims",
+    "title": "SaaS Sr Software Developer",
+    "url": "https://careers-sas.icims.com/jobs/42184/saas-sr-software-developer/job?hub=9&in_iframe=1"
   },
   "icims_sas_42319": {
     "company": "SAS",
@@ -7885,6 +9973,14 @@
     "title": "Software Development Engineer in Test (Emerging Careers)",
     "url": "https://careers-sas.icims.com/jobs/42584/software-development-engineer-in-test-%28emerging-careers%29/job?hub=9&in_iframe=1"
   },
+  "icims_sas_42586": {
+    "cached_at": 1793110160.419797,
+    "company": "SAS",
+    "location": "20070844, Research and Development, United States, North Carolina, Cary HQ",
+    "source": "icims",
+    "title": "Sr Software Development Engineer in Test (SDET)",
+    "url": "https://careers-sas.icims.com/jobs/42586/sr-software-development-engineer-in-test-%28sdet%29/job?hub=9&in_iframe=1"
+  },
   "icims_sas_42661": {
     "cached_at": 1791249129.6823733,
     "company": "SAS",
@@ -7892,6 +9988,38 @@
     "source": "icims",
     "title": "Software Development Engineer in Test",
     "url": "https://careers-sas.icims.com/jobs/42661/software-development-engineer-in-test/job?hub=9&in_iframe=1"
+  },
+  "icims_sas_43066": {
+    "cached_at": 1793642334.0864656,
+    "company": "SAS",
+    "location": "20071384, Research and Development, United States, North Carolina, Cary HQ",
+    "source": "icims",
+    "title": "Software Development Engineer in Test (Emerging Careers)",
+    "url": "https://careers-sas.icims.com/jobs/43066/software-development-engineer-in-test-%28emerging-careers%29/job?hub=9&in_iframe=1"
+  },
+  "icims_sas_45123": {
+    "cached_at": 1792796246.5334501,
+    "company": "SAS",
+    "location": "20071980, JMP, United States, North Carolina, Cary HQ",
+    "source": "icims",
+    "title": "Systems Engineer (Remote/Hybrid Eastern time zone)",
+    "url": "https://jmp-sas.icims.com/jobs/45123/systems-engineer-%28remote-hybrid-eastern-time-zone%29/job?hub=9&in_iframe=1"
+  },
+  "icims_sas_45979": {
+    "cached_at": 1793671470.2778764,
+    "company": "SAS",
+    "location": "2026-45979, Information Technology, United States, North Carolina, Cary HQ",
+    "source": "icims",
+    "title": "Senior Associate Software Developer, Risk Engine",
+    "url": "https://careers-sas.icims.com/jobs/45979/senior-associate-software-developer%2c-risk-engine/job?hub=9&in_iframe=1"
+  },
+  "icims_sas_48016": {
+    "cached_at": 1795651346.5320153,
+    "company": "SAS",
+    "location": "20072376, Research and Development, United States, North Carolina, Cary HQ",
+    "source": "icims",
+    "title": "Software Development Engineer in Test",
+    "url": "https://careers-sas.icims.com/jobs/48016/software-development-engineer-in-test/job?hub=9&in_iframe=1"
   },
   "lever_09846827-b931-4a9f-bd64-c3bb8860187b": {
     "company": "Palantir",
@@ -8687,6 +10815,14 @@
     "title": "Software Engineer, Intern - 2027 Ashburn, VA",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Ashburn-VA/Software-Engineer--Intern---2027-Ashburn--VA_REF088577W-1"
   },
+  "wd_visa__job_US---Ashburn-VA_Software-Engineer--Intern---2027-Ashburn--VA_REF089879W-1": {
+    "cached_at": 1793110165.1894014,
+    "company": "Visa",
+    "location": "US - Ashburn, VA",
+    "source": "workday",
+    "title": "Software Engineer, Intern - 2027 Ashburn, VA",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Ashburn-VA/Software-Engineer--Intern---2027-Ashburn--VA_REF089879W-1"
+  },
   "wd_visa__job_US---Ashburn-VA_Software-Engineer-Sr-Consultant---Fullstack-GenAI-Engineering_REF080828W-1": {
     "cached_at": 1791219335.866642,
     "company": "Visa",
@@ -8727,6 +10863,14 @@
     "title": "2027 Sophomore Internship Program - Software Engineer Intern, Ashburn",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF088599W-1"
   },
+  "wd_visa__job_US---Ashburn-VA_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF089878W-1": {
+    "cached_at": 1793110161.255239,
+    "company": "Visa",
+    "location": "US - Ashburn, VA",
+    "source": "workday",
+    "title": "2027 Sophomore Internship Program - Software Engineer Intern, Ashburn",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Ashburn-VA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Ashburn_REF089878W-1"
+  },
   "wd_visa__job_US---Austin-TX_Chief-SW-Engineer_REF087202W": {
     "cached_at": 1790704295.8173144,
     "company": "Visa",
@@ -8734,6 +10878,30 @@
     "source": "workday",
     "title": "Chief Software Engineer (Hands-On AI Engineering Leader)",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Chief-SW-Engineer_REF087202W"
+  },
+  "wd_visa__job_US---Austin-TX_Chief-SW-Engineer_REF089194W": {
+    "cached_at": 1792008159.607757,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Chief SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Chief-SW-Engineer_REF089194W"
+  },
+  "wd_visa__job_US---Austin-TX_Lead-SW-Engineer_REF089196W": {
+    "cached_at": 1792008158.7896552,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Lead SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Lead-SW-Engineer_REF089196W"
+  },
+  "wd_visa__job_US---Austin-TX_SW-Engineer--Oracle-ERP_REF089448W": {
+    "cached_at": 1792710171.9720118,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "SW Engineer, Oracle ERP",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W"
   },
   "wd_visa__job_US---Austin-TX_SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W": {
     "cached_at": 1790640946.7134008,
@@ -8750,6 +10918,14 @@
     "source": "workday",
     "title": "SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/SW-Engineer_REF088588W"
+  },
+  "wd_visa__job_US---Austin-TX_SW-Engineer_REF089187W": {
+    "cached_at": 1791934728.2000382,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/SW-Engineer_REF089187W"
   },
   "wd_visa__job_US---Austin-TX_Senior-Software-Engineer---Corporate-GenAI_REF088314W": {
     "cached_at": 1789598641.3426375,
@@ -8798,6 +10974,14 @@
     "title": "Software Development Engineer- Product Reliability Engineering",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Development-Engineer--Product-Reliability-Engineering_REF081637W"
   },
+  "wd_visa__job_US---Austin-TX_Software-Engineer---Sr-Consultant-Level_REF090616W-1": {
+    "cached_at": 1796884689.0156085,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Software Engineer - Sr. Consultant Level",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Engineer---Sr-Consultant-Level_REF090616W-1"
+  },
   "wd_visa__job_US---Austin-TX_Software-Engineer---Sr-Consultant-level-1_REF083066W": {
     "company": "Visa",
     "location": "US - Austin, TX",
@@ -8829,6 +11013,14 @@
     "title": "Software Engineer, Intern - 2027 Austin, TX",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Engineer--Intern---2027-Austin--TX_REF088544W-1"
   },
+  "wd_visa__job_US---Austin-TX_Software-Engineer--Intern---2027-Austin--TX_REF089918W-1": {
+    "cached_at": 1793110166.757504,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Software Engineer, Intern - 2027 Austin, TX",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Engineer--Intern---2027-Austin--TX_REF089918W-1"
+  },
   "wd_visa__job_US---Austin-TX_Software-Engineer--New-College-Grad---2027--Austin--TX_REF088586W": {
     "cached_at": 1789650656.838875,
     "company": "Visa",
@@ -8853,6 +11045,14 @@
     "title": "Software Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Software-Engineer_REF088720W"
   },
+  "wd_visa__job_US---Austin-TX_Sr-SW-Engineer--Full-Stack-_REF089040W": {
+    "cached_at": 1792526063.0953007,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Sr. SW Engineer (Full Stack)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Sr-SW-Engineer--Full-Stack-_REF089040W"
+  },
   "wd_visa__job_US---Austin-TX_Sr-SW-Engineer--Software-Engineering---Analyst---Team-Lead_REF088770W": {
     "cached_at": 1790640947.5992582,
     "company": "Visa",
@@ -8869,6 +11069,38 @@
     "title": "Sr. SW Engineer - SDET",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Sr-SW-Engineer--Software-Engineering---Analyst---Team-Lead_REF088944W"
   },
+  "wd_visa__job_US---Austin-TX_Sr-SW-Engineer_REF091198W": {
+    "cached_at": 1796747009.7009406,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Sr. SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Sr-SW-Engineer_REF091198W"
+  },
+  "wd_visa__job_US---Austin-TX_Sr-Staff-Software-Engineer--Sr-Consultant-_REF091231W": {
+    "cached_at": 1796946676.8216188,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Sr. Staff Software Engineer (Sr Consultant)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Sr-Staff-Software-Engineer--Sr-Consultant-_REF091231W"
+  },
+  "wd_visa__job_US---Austin-TX_Staff-SW-Engineer---NET-AI-Engineer_REF090087W": {
+    "cached_at": 1794278167.9135296,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Staff SW Engineer - .NET AI Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-SW-Engineer---NET-AI-Engineer_REF090087W"
+  },
+  "wd_visa__job_US---Austin-TX_Staff-SW-Engineer---Performance-Engineering_REF089838W": {
+    "cached_at": 1793671471.15247,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Staff SW Engineer - Performance Engineering",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-SW-Engineer---Performance-Engineering_REF089838W"
+  },
   "wd_visa__job_US---Austin-TX_Staff-SW-Engineer--Software-Engineering--Consultant---Manager_REF088719W": {
     "cached_at": 1790887959.3786397,
     "company": "Visa",
@@ -8884,6 +11116,14 @@
     "title": "Staff SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-SW-Engineer_REF072113W"
   },
+  "wd_visa__job_US---Austin-TX_Staff-SW-Engineer_REF084658W": {
+    "cached_at": 1792190422.552086,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Staff SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-SW-Engineer_REF084658W"
+  },
   "wd_visa__job_US---Austin-TX_Staff-SW-Engineer_REF088495W": {
     "cached_at": 1790779450.2310212,
     "company": "Visa",
@@ -8891,6 +11131,14 @@
     "source": "workday",
     "title": "Staff SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-SW-Engineer_REF088495W"
+  },
+  "wd_visa__job_US---Austin-TX_Staff-SW-Engineer_REF089559W": {
+    "cached_at": 1793220670.5234587,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Staff SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-SW-Engineer_REF089559W"
   },
   "wd_visa__job_US---Austin-TX_Staff-Software-Engineer--Android---iOS-_REF088445W": {
     "cached_at": 1790203731.8326862,
@@ -8915,6 +11163,22 @@
     "source": "workday",
     "title": "Staff Software Engineer (.Net/C#)",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-Software-Engineer_REF082807W"
+  },
+  "wd_visa__job_US---Austin-TX_Staff-Software-Engineer_REF089743W": {
+    "cached_at": 1793642334.7458844,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "Staff Software Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/Staff-Software-Engineer_REF089743W"
+  },
+  "wd_visa__job_US---Austin-TX_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Austin--TX---2027_REF089882W-1": {
+    "cached_at": 1793110162.828845,
+    "company": "Visa",
+    "location": "US - Austin, TX",
+    "source": "workday",
+    "title": "2027 Sophomore Internship Program - Software Engineer Intern, Austin, TX - 2027",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Austin-TX/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Austin--TX---2027_REF089882W-1"
   },
   "wd_visa__job_US---Austin-TX_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Austin_REF088596W-1": {
     "cached_at": 1789650650.2676504,
@@ -9012,6 +11276,14 @@
     "title": "Sr. SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Bellevue-WA/Sr-SW-Engineer_REF084844W-2"
   },
+  "wd_visa__job_US---Bellevue-WA_Staff-SW-Engineer---Front-End---UI_REF089844W": {
+    "cached_at": 1794278168.630822,
+    "company": "Visa",
+    "location": "US - Bellevue, WA",
+    "source": "workday",
+    "title": "Staff SW Engineer - Front-End / UI",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Bellevue-WA/Staff-SW-Engineer---Front-End---UI_REF089844W"
+  },
   "wd_visa__job_US---Bellevue-WA_Staff-SW-Engineer_REF087911W": {
     "cached_at": 1788301657.4761567,
     "company": "Visa",
@@ -9044,6 +11316,14 @@
     "title": "2027 Sophomore Internship Program - Software Engineer Intern, Bellevue",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF088594W-1"
   },
+  "wd_visa__job_US---Bellevue-WA_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-2": {
+    "cached_at": 1793110163.5709357,
+    "company": "Visa",
+    "location": "US - Bellevue, WA",
+    "source": "workday",
+    "title": "2027 Sophomore Internship Program - Software Engineer Intern, Bellevue",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-2"
+  },
   "wd_visa__job_US---Denver-CO_Lead-Software-Engineer---IBM-z-OS---Connex-Advantage-Clearing-and-Settlement_REF082365W": {
     "cached_at": 1788290187.8005493,
     "company": "Visa",
@@ -9060,6 +11340,22 @@
     "title": "SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/SW-Engineer_REF081049W"
   },
+  "wd_visa__job_US---Denver-CO_Software-Development-Engineer--Product-Reliability-Engineering_REF089580W": {
+    "cached_at": 1792190421.8839383,
+    "company": "Visa",
+    "location": "US - Denver, CO",
+    "source": "workday",
+    "title": "Software Development Engineer- Product Reliability Engineering",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/Software-Development-Engineer--Product-Reliability-Engineering_REF089580W"
+  },
+  "wd_visa__job_US---Denver-CO_Software-Engineer--Agentic-Developer_REF090196W": {
+    "cached_at": 1795566388.3700397,
+    "company": "Visa",
+    "location": "US - Denver, CO",
+    "source": "workday",
+    "title": "Software Engineer, Agentic Developer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W"
+  },
   "wd_visa__job_US---Denver-CO_Software-Engineer--Intern--Highlands-Ranch--CO---2027_REF088583W": {
     "cached_at": 1789650652.4870815,
     "company": "Visa",
@@ -9067,6 +11363,30 @@
     "source": "workday",
     "title": "Software Engineer, Intern, Highlands Ranch, CO - 2027",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/Software-Engineer--Intern--Highlands-Ranch--CO---2027_REF088583W"
+  },
+  "wd_visa__job_US---Denver-CO_Software-Engineer_REF089009W": {
+    "cached_at": 1792082020.763828,
+    "company": "Visa",
+    "location": "US - Denver, CO",
+    "source": "workday",
+    "title": "Software Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/Software-Engineer_REF089009W"
+  },
+  "wd_visa__job_US---Denver-CO_Sr-SW-Engineer--Golden-Gate--Replication-_REF089478W": {
+    "cached_at": 1792687856.101349,
+    "company": "Visa",
+    "location": "US - Denver, CO",
+    "source": "workday",
+    "title": "Sr. SW Engineer (Golden Gate, Replication)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/Sr-SW-Engineer--Golden-Gate--Replication-_REF089478W"
+  },
+  "wd_visa__job_US---Denver-CO_Sr-SW-Engineer_REF088937W": {
+    "cached_at": 1792082021.5388706,
+    "company": "Visa",
+    "location": "US - Denver, CO",
+    "source": "workday",
+    "title": "Sr. SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/Sr-SW-Engineer_REF088937W"
   },
   "wd_visa__job_US---Denver-CO_Staff-SW-Engineer_REF076196W-1": {
     "cached_at": 1789416706.6009915,
@@ -9090,6 +11410,14 @@
     "source": "workday",
     "title": "2027 Sophomore Internship Program - Software Engineer Intern, Highlands Ranch",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Highlands-Ranch_REF088597W-1"
+  },
+  "wd_visa__job_US---Denver-CO_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Highlands-Ranch_REF089880W-1": {
+    "cached_at": 1793110162.0016294,
+    "company": "Visa",
+    "location": "US - Denver, CO",
+    "source": "workday",
+    "title": "2027 Sophomore Internship Program - Software Engineer Intern, Highlands Ranch",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Denver-CO/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Highlands-Ranch_REF089880W-1"
   },
   "wd_visa__job_US---Foster-City-CA_Chief-SW-Engineer_REF088811W": {
     "cached_at": 1790951629.2891495,
@@ -9129,6 +11457,22 @@
     "source": "workday",
     "title": "SW Engineer - Cyber (does not qualify for immigration support)",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/SW-Engineer---Cyber--does-not-qualify-for-immigration-support-_REF088621W"
+  },
+  "wd_visa__job_US---Foster-City-CA_SW-Engineer_REF089459W": {
+    "cached_at": 1793057899.4660242,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/SW-Engineer_REF089459W"
+  },
+  "wd_visa__job_US---Foster-City-CA_SW-Engineer_REF090223W": {
+    "cached_at": 1795155729.5225065,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/SW-Engineer_REF090223W"
   },
   "wd_visa__job_US---Foster-City-CA_Senior-Software-Engineer---Full-Stack_REF082660W-2": {
     "cached_at": 1789673818.093386,
@@ -9170,6 +11514,14 @@
     "title": "Software Engineer, Intern - Foster City 2027",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer--Intern---Foster-City-2027_REF088587W-1"
   },
+  "wd_visa__job_US---Foster-City-CA_Software-Engineer--Intern---Foster-City-2027_REF089875W-1": {
+    "cached_at": 1793110165.9278007,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Software Engineer, Intern - Foster City 2027",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer--Intern---Foster-City-2027_REF089875W-1"
+  },
   "wd_visa__job_US---Foster-City-CA_Software-Engineer--New-College-Grad---2027-Foster-City--CA_REF088543W-1": {
     "cached_at": 1789650656.0711417,
     "company": "Visa",
@@ -9177,6 +11529,14 @@
     "source": "workday",
     "title": "Software Engineer, New College Grad - 2027 Foster City, CA",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer--New-College-Grad---2027-Foster-City--CA_REF088543W-1"
+  },
+  "wd_visa__job_US---Foster-City-CA_Software-Engineer-Junior-Level-_REF090648W": {
+    "cached_at": 1796363309.5843735,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Software Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer-Junior-Level-_REF090648W"
   },
   "wd_visa__job_US---Foster-City-CA_Software-Engineer_REF069691W-1": {
     "cached_at": 1788301658.2197237,
@@ -9186,6 +11546,14 @@
     "title": "Software Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Software-Engineer_REF069691W-1"
   },
+  "wd_visa__job_US---Foster-City-CA_Sr-SW-Engineer-1_REF089231W": {
+    "cached_at": 1791934726.8578632,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Sr. SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Sr-SW-Engineer-1_REF089231W"
+  },
   "wd_visa__job_US---Foster-City-CA_Sr-SW-Engineer_REF084842W-2": {
     "cached_at": 1789500870.9411874,
     "company": "Visa",
@@ -9193,6 +11561,14 @@
     "source": "workday",
     "title": "Sr. SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Sr-SW-Engineer_REF084842W-2"
+  },
+  "wd_visa__job_US---Foster-City-CA_Staff-SW-Engineer-2_REF080665W": {
+    "cached_at": 1795155728.7494748,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Staff SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Staff-SW-Engineer-2_REF080665W"
   },
   "wd_visa__job_US---Foster-City-CA_Staff-SW-Engineer_REF085181W-1": {
     "cached_at": 1789747415.0435307,
@@ -9202,6 +11578,14 @@
     "title": "Staff SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Staff-SW-Engineer_REF085181W-1"
   },
+  "wd_visa__job_US---Foster-City-CA_Staff-SW-Engineer_REF089232W": {
+    "cached_at": 1791934727.5334466,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Staff SW Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Staff-SW-Engineer_REF089232W"
+  },
   "wd_visa__job_US---Foster-City-CA_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF088591W-1": {
     "cached_at": 1789650651.7700682,
     "company": "Visa",
@@ -9209,5 +11593,13 @@
     "source": "workday",
     "title": "2027 Sophomore Internship Program - Software Engineer Intern, Foster City",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF088591W-1"
+  },
+  "wd_visa__job_US---Foster-City-CA_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF089919W-1": {
+    "cached_at": 1793110164.3152122,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "2027 Sophomore Internship Program - Software Engineer Intern, Foster City",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF089919W-1"
   }
 }

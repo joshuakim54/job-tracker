@@ -34,22 +34,27 @@ Traditional job aggregator platforms (LinkedIn, Indeed, ZipRecruiter) introduce 
 - **Aggregation Latency:** Third-party aggregators index roles hours or days after they go live on official company career portals.
 - **Anti-Scraping Defenses & Paywalls:** Aggregators obfuscate source URLs, inject sponsored spam, and block automated scrapers.
 
-**Jobby Finda solves this at the root:** It queries the **Applicant Tracking System (ATS) APIs** used by companies directly. By interfacing with Greenhouse, Lever, Ashby, Workday, Eightfold, and iCIMS endpoints, it retrieves **100% active, verified roles the moment they are posted**.
+**Jobby Finda solves this at the root:** It queries the **Applicant Tracking System (ATS) APIs** used by companies directly. By interfacing with Greenhouse, Lever, Ashby, Workday, Eightfold, iCIMS, and ADP Workforce Now endpoints, it retrieves active roles directly from configured career sites.
 
 ---
 
 ## ✨ Key Features
 
-- **Direct ATS Integration:** Connects directly to public career board APIs across 50+ enterprise and startup tech companies without relying on fragile web scraping.
+- **Direct ATS Integration:** Connects directly to public career board APIs across 50+ companies without relying on fragile web scraping.
 - **Concurrent Scraping Pipeline:** Uses Python's `ThreadPoolExecutor` to query dozens of company endpoints concurrently, reducing total scrape time by over 70%.
 - **Heuristic Seniority Classifier:** Categorizes incoming listings into 4 distinct experience tiers using pre-compiled regex tokenization:
   - 🎓 **Internships / Co-ops** (`intern`, `co-op`, `student`, `fellow`)
   - 🌱 **New Grads & Early Career** (`entry-level`, `associate`, `swe 1`, `junior`, `level 1`)
   - 💼 **Experienced** (mid-level software engineering roles)
   - 🚀 **Seniors & Leads** (`senior`, `staff`, `principal`, `lead`, `architect`)
+- **Resume-Targeted Categorization:** Groups searchable roles by the resume to use:
+  - 🔌 **Embedded** (embedded, firmware, and networking roles)
+  - 💻 **General** (software engineering, backend, and Python roles)
+  - 🧠 **AI/ML** (machine learning, AI, MLOps, and data engineering roles)
+  - Unmatched titles remain under *Uncategorized*, and categories can be filtered in the sidebar.
 - **Geographic & Keyword Filtering:** Normalizes locations across all 50 US states, major tech hubs, and remote positions while filtering out non-US regions.
 - **Real-Time Discord Alerts:** Sends rich embeds to Discord channels the moment a role matching your target criteria appears, complete with automatic HTTP 429 rate-limit backoff.
-- **Interactive Streamlit Web Dashboard:** A fast, responsive UI featuring real-time multi-criteria filtering, role badges, and dark-mode styling.
+- **Interactive Streamlit Web Dashboard:** A fast, responsive UI featuring real-time multi-criteria filtering, sorting by newest, oldest, company, or title, role badges, and dark-mode styling. Default role keywords include physician assistant and physician associate positions.
 - **Built-in Application Kanban Tracker:** Track your personal application funnel directly in the UI (`New` ➔ `Saved` ➔ `Applied` ➔ `Interview` ➔ `Rejected`) with per-job notes persisted locally in `job_pipeline.json`.
 - **Zero-Cost Serverless Automation:** Leverages GitHub Actions on a 4-hour cron schedule with a "Git-as-a-database" architecture to persist state and cache without external database hosting fees.
 
@@ -72,6 +77,7 @@ flowchart TD
         API4["Workday CXS API"]
         API5["Eightfold.ai API"]
         API6["iCIMS DOM Parser"]
+        API7["ADP Workforce Now API"]
 
         NORM["Data Normalizer\n& Stable ID Generator"]
         MATCH["Matching Engine\n(Regex / Boundaries / US Geo)"]
@@ -90,8 +96,8 @@ flowchart TD
     end
 
     C --> TP
-    TP --> API1 & API2 & API3 & API4 & API5 & API6
-    API1 & API2 & API3 & API4 & API5 & API6 --> NORM
+    TP --> API1 & API2 & API3 & API4 & API5 & API6 & API7
+    API1 & API2 & API3 & API4 & API5 & API6 & API7 --> NORM
     NORM --> MATCH
     MATCH --> DEDUP
     DEDUP -->|New Match| DISC
@@ -114,6 +120,7 @@ flowchart TD
 | **Workday** | Internal CXS Single-Page API | HTTP POST / JSON | Custom tenant routing, pagination |
 | **Eightfold.ai** | Career Apply v2 API | REST / JSON | Search queries, domain filtering |
 | **iCIMS** | Iframe Portal Search | SSR HTML / Regex | Tag stripping, ID regex extraction |
+| **ADP Workforce Now** | Public Career Center API | REST / JSON | Paginated job listings and requisition details |
 
 ---
 
@@ -259,6 +266,19 @@ New companies can be added dynamically in [`companies.json`](./companies.json) w
   "subdomain": "ngc",
   "base_url": "https://jobs.northropgrumman.com",
   "display_name": "Northrop Grumman"
+}
+```
+
+### ADP Workforce Now
+```json
+"health-system": {
+  "type": "adp",
+  "base_url": "https://workforcenow.adp.com",
+  "cid": "<tenant-client-id>",
+  "cc_id": "<career-center-id>",
+  "locale": "en_US",
+  "page_size": 20,
+  "display_name": "Health System"
 }
 ```
 
