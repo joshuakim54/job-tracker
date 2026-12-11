@@ -5,7 +5,8 @@ import re
 import shutil
 import argparse
 from html import unescape
-from urllib.parse import quote_plus, urlencode
+from html.parser import HTMLParser
+from urllib.parse import quote_plus, urlencode, urljoin
 import requests
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -348,6 +349,147 @@ def fetch_ashby_jobs(company_key, config):
     except Exception as e:
         print(f"[{display_name}] Ashby exception: {e}")
         return []
+
+
+class TalentBrewSearchParser(HTMLParser):
+    """Extract job cards and pagination details from TalentBrew search HTML."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.jobs = []
+        self._results_section_depth = 0
+        self._current_job = None
+        self._capture_title = False
+        self._capture_location = False
+        self._capture_total_pages = False
+        self._total_pages_parts = []
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        classes = attributes.get("class", "").split()
+
+        if tag == "section":
+            if self._results_section_depth:
+                self._results_section_depth += 1
+            elif attributes.get("id") == "search-results-list":
+                self._results_section_depth = 1
+
+        if "pagination-total-pages" in classes:
+            self._capture_total_pages = True
+
+        if self._results_section_depth and tag == "a" and attributes.get("data-job-id"):
+            self._current_job = {
+                "id": attributes["data-job-id"],
+                "path": attributes.get("href", ""),
+                "title_parts": [],
+                "location_parts": [],
+            }
+
+        if self._current_job:
+            if tag == "h3":
+                self._capture_title = True
+            elif tag == "span" and "job-location" in classes:
+                self._capture_location = True
+
+    def handle_data(self, data):
+        if self._capture_total_pages:
+            self._total_pages_parts.append(data)
+        if self._current_job:
+            if self._capture_title:
+                self._current_job["title_parts"].append(data)
+            if self._capture_location:
+                self._current_job["location_parts"].append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "h3":
+            self._capture_title = False
+        elif tag == "span":
+            self._capture_location = False
+            if self._capture_total_pages:
+                self._capture_total_pages = False
+        elif tag == "a" and self._current_job:
+            title = " ".join(" ".join(self._current_job["title_parts"]).split())
+            location = " ".join(" ".join(self._current_job["location_parts"]).split())
+            if title and self._current_job["id"] and self._current_job["path"]:
+                self.jobs.append({
+                    "id": self._current_job["id"],
+                    "title": title,
+                    "location": location or "Remote/Unspecified",
+                    "path": self._current_job["path"],
+                })
+            self._current_job = None
+            self._capture_title = False
+            self._capture_location = False
+        elif tag == "section" and self._results_section_depth:
+            self._results_section_depth -= 1
+
+    @property
+    def total_pages(self):
+        match = re.search(r"(\d+)\s*$", "".join(self._total_pages_parts).strip())
+        return int(match.group(1)) if match else None
+
+
+def fetch_talentbrew_jobs(company_key, config):
+    """Fetch public job postings from a TalentBrew search page."""
+    display_name = config.get("display_name", company_key.capitalize())
+    base_url = config.get("base_url", "https://careers.netapp.com").rstrip("/")
+    org_id = str(config["org_id"])
+    search_text = str(config.get("search_text", "")).strip()
+    max_pages = config.get("max_pages", 50)
+    if not isinstance(max_pages, int) or max_pages < 1:
+        print(f"[{display_name}] TalentBrew max_pages must be a positive integer")
+        return []
+
+    url = f"{base_url}/search-jobs"
+    headers = {
+        "Accept": "text/html",
+        "User-Agent": "Mozilla/5.0",
+    }
+    jobs = []
+    seen_ids = set()
+    total_pages = 1
+
+    for page_number in range(1, max_pages + 1):
+        params = {"orgIds": org_id, "p": page_number}
+        if search_text:
+            params["k"] = search_text
+
+        try:
+            response = requests.get(url, params=params, headers=headers, timeout=10)
+        except requests.RequestException as error:
+            print(f"[{display_name}] TalentBrew request failed: {error}")
+            return []
+
+        if response.status_code != 200:
+            print(f"[{display_name}] TalentBrew error: status {response.status_code}")
+            return []
+
+        parser = TalentBrewSearchParser()
+        parser.feed(response.text)
+        if page_number == 1:
+            total_pages = parser.total_pages or 1
+            if total_pages > max_pages:
+                print(f"[{display_name}] TalentBrew capped at {max_pages} of {total_pages} pages")
+
+        new_jobs_on_page = 0
+        for item in parser.jobs:
+            job_id = str(item["id"])
+            if job_id in seen_ids:
+                continue
+            seen_ids.add(job_id)
+            new_jobs_on_page += 1
+            jobs.append({
+                "id": f"talentbrew_{org_id}_{job_id}",
+                "company": display_name,
+                "title": item["title"],
+                "location": item["location"],
+                "url": urljoin(f"{base_url}/", item["path"]),
+            })
+
+        if not parser.jobs or not new_jobs_on_page or page_number >= min(total_pages, max_pages):
+            break
+
+    return jobs
 
 
 
@@ -825,6 +967,8 @@ def _fetch_company_jobs(company_key, config):
         jobs = fetch_lever_jobs(company_key, config)
     elif board_type == "ashby":
         jobs = fetch_ashby_jobs(company_key, config)
+    elif board_type == "talentbrew":
+        jobs = fetch_talentbrew_jobs(company_key, config)
     elif board_type == "icims":
         jobs = fetch_icims_jobs(company_key, config)
     elif board_type == "workday":

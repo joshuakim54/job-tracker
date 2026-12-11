@@ -457,7 +457,7 @@ with st.sidebar:
     st.header("Search filters")
     if st.button("Physician Associate", use_container_width=True, key="physician_associate_preset"):
         st.session_state.role_terms_input = "physician associate, physician assistant, PA-C"
-    if st.button("All Software Engineer", use_container_width=True, key="software_engineer_preset"):
+    if st.button("Software Engineer", use_container_width=True, key="software_engineer_preset"):
         st.session_state.role_terms_input = (
             "software engineer, software engineering, software development engineer, software developer, "
             "backend, frontend, full stack, fullstack, SDE, SWE, platform engineer, infrastructure engineer, systems engineer"

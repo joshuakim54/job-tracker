@@ -166,10 +166,9 @@
     "display_name": "IQVIA"
   },
   "netapp": {
-    "type": "workday",
-    "domain": "netapp.wd1.myworkdayjobs.com",
-    "tenant": "netapp",
-    "career_site": "External",
+    "type": "talentbrew",
+    "base_url": "https://careers.netapp.com",
+    "org_id": "27600",
     "display_name": "NetApp"
   },
   "fidelity": {
