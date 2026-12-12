@@ -8141,6 +8141,14 @@
     "title": "Software Engineer",
     "url": "https://www.coinbase.com/careers/positions/8400323?gh_jid=8400323"
   },
+  "gh_8400917": {
+    "cached_at": 1797060573.6080067,
+    "company": "Pinterest",
+    "location": "Chicago, IL, US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Content Team",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917"
+  },
   "gh_8402429": {
     "cached_at": 1796782912.745213,
     "company": "Pinterest",
@@ -8148,6 +8156,14 @@
     "source": "greenhouse",
     "title": "Sr. Software Engineer, Big Data, tvScientific",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429"
+  },
+  "gh_8402973": {
+    "cached_at": 1797060575.1718194,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Identity and Access Management",
+    "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973"
   },
   "gh_8406163": {
     "cached_at": 1795223440.1918626,
@@ -8608,6 +8624,14 @@
     "source": "greenhouse",
     "title": "Sr. Software Engineer (Messaging)",
     "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8469669"
+  },
+  "gh_8469702": {
+    "cached_at": 1797060574.4352875,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Account Authentication",
+    "url": "https://careers.roblox.com/jobs/8469702?gh_jid=8469702"
   },
   "gh_8469714": {
     "cached_at": 1796884690.6340916,
@@ -9936,6 +9960,30 @@
     "title": "Staff Backend Engineer, Unified Search and Query API",
     "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
   },
+  "gh_8983606002": {
+    "cached_at": 1797060572.8899195,
+    "company": "Brex",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Cloud Infrastructure",
+    "url": "https://www.brex.com/careers/8983606002?gh_jid=8983606002"
+  },
+  "gh_8983662002": {
+    "cached_at": 1797060571.3979456,
+    "company": "Brex",
+    "location": "San Francisco, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Cloud Infrastructure",
+    "url": "https://www.brex.com/careers/8983662002?gh_jid=8983662002"
+  },
+  "gh_8983663002": {
+    "cached_at": 1797060572.1755407,
+    "company": "Brex",
+    "location": "New York, New York, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Cloud Infrastructure",
+    "url": "https://www.brex.com/careers/8983663002?gh_jid=8983663002"
+  },
   "icims_sas_42184": {
     "cached_at": 1791918140.6977627,
     "company": "SAS",
@@ -10798,6 +10846,182 @@
     "source": "lever",
     "title": "Forward Deployed Software Engineer, New Grad - Intel, US Government",
     "url": "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382"
+  },
+  "talentbrew_27600_100652883488": {
+    "cached_at": 1797060582.0470428,
+    "company": "NetApp",
+    "location": "United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "Software Engineer",
+    "url": "https://careers.netapp.com/job/united-states/software-engineer/27600/100652883488"
+  },
+  "talentbrew_27600_101623321040": {
+    "cached_at": 1797060594.1644807,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; United States",
+    "source": "talentbrew",
+    "title": "Software Engineer, Customer Success",
+    "url": "https://careers.netapp.com/job/san-jose/software-engineer-customer-success/27600/101623321040"
+  },
+  "talentbrew_27600_101623321056": {
+    "cached_at": 1797060582.768398,
+    "company": "NetApp",
+    "location": "Remote - US San Jose, California, United States; United States",
+    "source": "talentbrew",
+    "title": "Sr. Software Engineer, Data Processing OSS",
+    "url": "https://careers.netapp.com/job/san-jose/sr-software-engineer-data-processing-oss/27600/101623321056"
+  },
+  "talentbrew_27600_102797212816": {
+    "cached_at": 1797060593.4528828,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "Mgr, Software Engineer- Distributed File Systems",
+    "url": "https://careers.netapp.com/job/morrisville/mgr-software-engineer-distributed-file-systems/27600/102797212816"
+  },
+  "talentbrew_27600_103264301600": {
+    "cached_at": 1797060591.8353028,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "Intern - Software Engineer (Cloud)",
+    "url": "https://careers.netapp.com/job/san-jose/intern-software-engineer-cloud/27600/103264301600"
+  },
+  "talentbrew_27600_103264301616": {
+    "cached_at": 1797060590.7810383,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "Intern - Software Engineer (Systems)",
+    "url": "https://careers.netapp.com/job/san-jose/intern-software-engineer-systems/27600/103264301616"
+  },
+  "talentbrew_27600_103479747680": {
+    "cached_at": 1797060590.0561502,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "NetApp Emerging Talent - Software Engineer (Systems)",
+    "url": "https://careers.netapp.com/job/san-jose/netapp-emerging-talent-software-engineer-systems/27600/103479747680"
+  },
+  "talentbrew_27600_103479747696": {
+    "cached_at": 1797060589.3135324,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "NetApp Emerging Talent - Software Engineer (Cloud)",
+    "url": "https://careers.netapp.com/job/san-jose/netapp-emerging-talent-software-engineer-cloud/27600/103479747696"
+  },
+  "talentbrew_27600_103479747744": {
+    "cached_at": 1797060588.5727108,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "NetApp Emerging Talent - Entry Level Software Engineer (Cloud)",
+    "url": "https://careers.netapp.com/job/san-jose/netapp-emerging-talent-entry-level-software-engineer-cloud/27600/103479747744"
+  },
+  "talentbrew_27600_103479747760": {
+    "cached_at": 1797060587.852404,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "NetApp Emerging Talent - Entry Level Software Engineer (Systems)",
+    "url": "https://careers.netapp.com/job/san-jose/netapp-emerging-talent-entry-level-software-engineer-systems/27600/103479747760"
+  },
+  "talentbrew_27600_103547520608": {
+    "cached_at": 1797060587.0264764,
+    "company": "NetApp",
+    "location": "Remote - US United States",
+    "source": "talentbrew",
+    "title": "Open Source Software Engineer",
+    "url": "https://careers.netapp.com/job/united-states/open-source-software-engineer/27600/103547520608"
+  },
+  "talentbrew_27600_103732773776": {
+    "cached_at": 1797060579.69055,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "Software Engineer",
+    "url": "https://careers.netapp.com/job/morrisville/software-engineer/27600/103732773776"
+  },
+  "talentbrew_27600_103737630512": {
+    "cached_at": 1797060586.2246525,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States; United States",
+    "source": "talentbrew",
+    "title": "Software Engineer",
+    "url": "https://careers.netapp.com/job/morrisville/software-engineer/27600/103737630512"
+  },
+  "talentbrew_27600_103737630544": {
+    "cached_at": 1797060584.2356417,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States",
+    "source": "talentbrew",
+    "title": "Performance Software Engineer",
+    "url": "https://careers.netapp.com/job/morrisville/performance-software-engineer/27600/103737630544"
+  },
+  "talentbrew_27600_103776087680": {
+    "cached_at": 1797060583.5101953,
+    "company": "NetApp",
+    "location": "Wichita, Kansas, United States",
+    "source": "talentbrew",
+    "title": "Software Engineer Intern",
+    "url": "https://careers.netapp.com/job/wichita/software-engineer-intern/27600/103776087680"
+  },
+  "talentbrew_27600_104330624112": {
+    "cached_at": 1797060578.932211,
+    "company": "NetApp",
+    "location": "San Jose, California, United States",
+    "source": "talentbrew",
+    "title": "Mgr, Software Engineer",
+    "url": "https://careers.netapp.com/job/san-jose/mgr-software-engineer/27600/104330624112"
+  },
+  "talentbrew_27600_104373079504": {
+    "cached_at": 1797060580.5899718,
+    "company": "NetApp",
+    "location": "Remote - US United States",
+    "source": "talentbrew",
+    "title": "Sr. Open Source Software Engineer - Apache Cassandra",
+    "url": "https://careers.netapp.com/job/united-states/sr-open-source-software-engineer-apache-cassandra/27600/104373079504"
+  },
+  "talentbrew_27600_92614166496": {
+    "cached_at": 1797060577.694908,
+    "company": "NetApp",
+    "location": "San Jose, California, United States; Boulder, Colorado, United States; Morrisville, North Carolina, United States; Bellevue, Washington, United States; Cranberry Township, Pennsylvania, United States",
+    "source": "talentbrew",
+    "title": "Software Engineer - Core Systems and Storage Roles (Multiple Individual Contributor Levels)",
+    "url": "https://careers.netapp.com/job/san-jose/software-engineer-core-systems-and-storage-roles-multiple-individual-contributor-levels/27600/92614166496"
+  },
+  "talentbrew_27600_97087384528": {
+    "cached_at": 1797060595.986577,
+    "company": "NetApp",
+    "location": "Remote - US United States",
+    "source": "talentbrew",
+    "title": "Sr. Open Source Software Engineer (Kafka)",
+    "url": "https://careers.netapp.com/job/united-states/sr-open-source-software-engineer-kafka/27600/97087384528"
+  },
+  "talentbrew_27600_97797214576": {
+    "cached_at": 1797060592.6864638,
+    "company": "NetApp",
+    "location": "San Jose, California, United States",
+    "source": "talentbrew",
+    "title": "Senior Network Systems Engineer",
+    "url": "https://careers.netapp.com/job/san-jose/senior-network-systems-engineer/27600/97797214576"
+  },
+  "talentbrew_27600_98077203344": {
+    "cached_at": 1797060576.8236501,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States; San Jose, California, United States; Waltham, Massachusetts, United States",
+    "source": "talentbrew",
+    "title": "Lead Software Engineer - Cloud & Software Defined Storage Solutions (C++)",
+    "url": "https://careers.netapp.com/job/morrisville/lead-software-engineer-cloud-and-software-defined-storage-solutions-c/27600/98077203344"
+  },
+  "talentbrew_27600_98077204592": {
+    "cached_at": 1797060581.3255022,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States; San Jose, California, United States; Waltham, Massachusetts, United States",
+    "source": "talentbrew",
+    "title": "Software Engineer - Cloud Engineering (C++)",
+    "url": "https://careers.netapp.com/job/morrisville/software-engineer-cloud-engineering-c/27600/98077204592"
   },
   "wd_visa__job_IN---Remote---IND_Staff-SW-Engineer--6---Golang-_REF088241W": {
     "cached_at": 1789478241.6903102,
