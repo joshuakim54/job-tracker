@@ -8325,6 +8325,14 @@
     "title": "Senior Salesforce Developer",
     "url": "https://instacart.careers/job/?gh_jid=8415368"
   },
+  "gh_8415561": {
+    "cached_at": 1797352289.475759,
+    "company": "Dropbox",
+    "location": "Remote - US: Select locations",
+    "source": "greenhouse",
+    "title": "Backend Product Software Engineer, Product Trust",
+    "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561"
+  },
   "gh_8415766": {
     "cached_at": 1795566383.3791175,
     "company": "Okta",
@@ -8462,6 +8470,14 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer, Cash & Stablecoin",
     "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712"
+  },
+  "gh_8438941": {
+    "cached_at": 1797352291.6368937,
+    "company": "Roblox",
+    "location": "San Mateo, CA, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Core Services",
+    "url": "https://careers.roblox.com/jobs/8438941?gh_jid=8438941"
   },
   "gh_8439829": {
     "cached_at": 1796273058.332753,
@@ -8707,6 +8723,22 @@
     "source": "greenhouse",
     "title": "Systems PhD - Software Engineer ",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002"
+  },
+  "gh_8486996": {
+    "cached_at": 1797352290.9153802,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Senior Machine Learning Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8486996"
+  },
+  "gh_8486997": {
+    "cached_at": 1797352290.2152653,
+    "company": "Reddit",
+    "location": "Remote - United States",
+    "source": "greenhouse",
+    "title": "Machine Learning Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997"
   },
   "gh_8490477002": {
     "cached_at": 1788302926.6886322,
@@ -11006,6 +11038,14 @@
     "source": "talentbrew",
     "title": "Sr. Open Source Software Engineer - Apache Cassandra",
     "url": "https://careers.netapp.com/job/united-states/sr-open-source-software-engineer-apache-cassandra/27600/104373079504"
+  },
+  "talentbrew_27600_104627155696": {
+    "cached_at": 1797352292.3832474,
+    "company": "NetApp",
+    "location": "Morrisville, North Carolina, United States; San Jose, California, United States",
+    "source": "talentbrew",
+    "title": "Software Engineer",
+    "url": "https://careers.netapp.com/job/morrisville/software-engineer/27600/104627155696"
   },
   "talentbrew_27600_92614166496": {
     "cached_at": 1797060577.694908,
