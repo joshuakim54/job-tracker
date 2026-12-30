@@ -95,6 +95,22 @@
     "title": "Platform Engineer II (Application Infrastructure)",
     "url": "https://jobs.ashbyhq.com/whoop/97fdb239-1cf3-47de-906a-96fddd2f361f"
   },
+  "ashby_98ad9beb-4f91-496c-bd16-ac0b2a8d5bb2": {
+    "cached_at": 1798592173.168667,
+    "company": "OpenAI",
+    "location": "US - Remote",
+    "source": "ashby",
+    "title": "Software Engineer, Infrastructure Security",
+    "url": "https://jobs.ashbyhq.com/openai/98ad9beb-4f91-496c-bd16-ac0b2a8d5bb2"
+  },
+  "ashby_98ae5c78-eab7-4879-b143-96b98e4d0dbb": {
+    "cached_at": 1798592167.0678532,
+    "company": "Supabase",
+    "location": "Remote, New York, NY, US",
+    "source": "ashby",
+    "title": "Developer Relations Engineer (New York, NY)",
+    "url": "https://jobs.ashbyhq.com/supabase/98ae5c78-eab7-4879-b143-96b98e4d0dbb"
+  },
   "ashby_9da0e8f1-9337-4544-af84-4978ca219624": {
     "cached_at": 1788645501.8579724,
     "company": "WHOOP",
@@ -102,6 +118,14 @@
     "source": "ashby",
     "title": "Software Engineer II (Full Stack, Platform)",
     "url": "https://jobs.ashbyhq.com/whoop/9da0e8f1-9337-4544-af84-4978ca219624"
+  },
+  "ashby_a1320bbf-bfae-49a8-a1b7-12eeccaf39ca": {
+    "cached_at": 1798592165.1070561,
+    "company": "Supabase",
+    "location": "Remote, San Francisco, CA, US",
+    "source": "ashby",
+    "title": "Developer Relations Engineer ",
+    "url": "https://jobs.ashbyhq.com/supabase/a1320bbf-bfae-49a8-a1b7-12eeccaf39ca"
   },
   "ashby_a78d74bf-35c7-4a66-8ec8-b1b7c35ce840": {
     "cached_at": 1788645494.7633386,
@@ -143,6 +167,14 @@
     "title": "Senior Platform Engineer (AI DevEx)",
     "url": "https://jobs.ashbyhq.com/whoop/b00d3789-60e4-4a26-af1c-0345188d5ec5"
   },
+  "ashby_b36dddf5-83e6-465a-8009-01c32e284c44": {
+    "cached_at": 1798592169.0491757,
+    "company": "Perplexity",
+    "location": "Remote (United States)",
+    "source": "ashby",
+    "title": "Member of Technical Staff (Software Engineer, Privacy)",
+    "url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44"
+  },
   "ashby_b4438111-572f-48d1-b6d2-aa42abfe20bb": {
     "cached_at": 1788645515.928527,
     "company": "WHOOP",
@@ -182,6 +214,14 @@
     "source": "ashby",
     "title": "Software Engineer I (Backend, Growth)",
     "url": "https://jobs.ashbyhq.com/whoop/d31312c2-236a-45f1-8da7-61a7ca8d1622"
+  },
+  "ashby_d4780eac-03ad-4dae-861f-99af22b4287e": {
+    "cached_at": 1798592171.128348,
+    "company": "OpenAI",
+    "location": "US - Remote",
+    "source": "ashby",
+    "title": "Software Engineer, Full Stack (People Innovation Labs)",
+    "url": "https://jobs.ashbyhq.com/openai/d4780eac-03ad-4dae-861f-99af22b4287e"
   },
   "ashby_dc4606a5-b412-4943-acdb-7333b05c8ffe": {
     "cached_at": 1788645516.6986222,
@@ -260,6 +300,22 @@
     "title": "Senior Software Engineer ",
     "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935"
   },
+  "gh_4164476007": {
+    "cached_at": 1798591405.414908,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4164476007?gh_jid=4164476007"
+  },
+  "gh_4263030007": {
+    "cached_at": 1798591421.1443312,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007"
+  },
   "gh_4302243005": {
     "company": "Scale AI",
     "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
@@ -282,12 +338,28 @@
     "title": "Software Engineer with Systems Depth",
     "url": "https://careers.datadoghq.com/detail/4452918/?gh_jid=4452918"
   },
+  "gh_4480975007": {
+    "cached_at": 1798591625.184011,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4480975007?gh_jid=4480975007"
+  },
   "gh_4481921005": {
     "company": "Scale AI",
     "location": "Austin, TX; Colorado Springs, CO; Honolulu, HI; St. Louis, MO; Washington, DC",
     "source": "greenhouse",
     "title": "Forward Deployed Software Engineer, Public Sector",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4481921005"
+  },
+  "gh_4497427007": {
+    "cached_at": 1798591443.1014092,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007"
   },
   "gh_4513122002": {
     "company": "Databricks",
@@ -359,6 +431,14 @@
     "title": "Security Software Engineer, Detection & Response Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/4595463008"
   },
+  "gh_4596297007": {
+    "cached_at": 1798591945.072159,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Connected Warfare",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4596297007?gh_jid=4596297007"
+  },
   "gh_4599148": {
     "company": "Datadog",
     "location": "Bordeaux, France; Paris, France",
@@ -373,12 +453,28 @@
     "title": "Senior Infrastructure Software Engineer, Enterprise AI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4599700005"
   },
+  "gh_4620033007": {
+    "cached_at": 1798591777.1638138,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Guidance, Navigation, & Controls - Tactical Reconnaissance and Strike Division",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4620033007?gh_jid=4620033007"
+  },
   "gh_4637484005": {
     "company": "Scale AI",
     "location": "San Francisco, CA; New York, NY",
     "source": "greenhouse",
     "title": " Senior Software Engineer,  Full-Stack \u2013 Scale GP",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4637484005"
+  },
+  "gh_4646426007": {
+    "cached_at": 1798591607.1211917,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4646426007?gh_jid=4646426007"
   },
   "gh_4649903005": {
     "company": "Scale AI",
@@ -387,12 +483,44 @@
     "title": "Staff Software Engineer, Data Platform",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4649903005"
   },
+  "gh_4653705007": {
+    "cached_at": 1798592147.0809867,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Mission Autonomy, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4653705007?gh_jid=4653705007"
+  },
   "gh_4654897005": {
     "company": "Scale AI",
     "location": "San Francisco, CA",
     "source": "greenhouse",
     "title": "Senior Software Engineer - Agentic Tooling & Productivity",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4654897005"
+  },
+  "gh_4657118007": {
+    "cached_at": 1798592111.2639983,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Advanced Effects, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4657118007?gh_jid=4657118007"
+  },
+  "gh_4657144007": {
+    "cached_at": 1798591663.0714955,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Open Architecture Systems Engineer, UCI Command & Control",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4657144007?gh_jid=4657144007"
+  },
+  "gh_4657146007": {
+    "cached_at": 1798591529.0486927,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Open Architecture Systems Engineer, UCI Command & Control",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4657146007?gh_jid=4657146007"
   },
   "gh_4665557005": {
     "company": "Scale AI",
@@ -401,12 +529,68 @@
     "title": "Infrastructure Software Engineer, Enterprise GenAI",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005"
   },
+  "gh_4672868007": {
+    "cached_at": 1798591497.0983233,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Vehicle Software, GenSWE",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4672868007?gh_jid=4672868007"
+  },
+  "gh_4672888007": {
+    "cached_at": 1798591489.1155174,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Vehicle Software, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4672888007?gh_jid=4672888007"
+  },
+  "gh_4672892007": {
+    "cached_at": 1798591569.0727258,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer, Vehicle Software",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4672892007?gh_jid=4672892007"
+  },
+  "gh_4672916007": {
+    "cached_at": 1798591487.2273452,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Vehicle Software, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4672916007?gh_jid=4672916007"
+  },
   "gh_4673771005": {
     "company": "Scale AI",
     "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
     "source": "greenhouse",
     "title": "Software Engineer, ARC Team",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673771005"
+  },
+  "gh_4673813007": {
+    "cached_at": 1798592009.071637,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Vehicle Software, V&V",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4673813007?gh_jid=4673813007"
+  },
+  "gh_4673932007": {
+    "cached_at": 1798591463.18235,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Air Vehicle Autonomy, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4673932007?gh_jid=4673932007"
+  },
+  "gh_4673939007": {
+    "cached_at": 1798591559.6009986,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer, Air Vehicle Autonomy",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4673939007?gh_jid=4673939007"
   },
   "gh_4674911005": {
     "company": "Scale AI",
@@ -471,6 +655,14 @@
     "title": "Team Lead, ARC Software Engineering Team",
     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4717701005"
   },
+  "gh_4717989007": {
+    "cached_at": 1798592029.2001133,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Mission Systems Engineer, Air Dominance & Strike, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4717989007?gh_jid=4717989007"
+  },
   "gh_4720422005": {
     "company": "Scale AI",
     "location": "Austin, TX; Colorado Springs, CO; Honolulu, HI; St. Louis, MO; Washington, DC",
@@ -492,6 +684,30 @@
     "title": "Senior Software Engineer - Frontend",
     "url": "https://careers.datadoghq.com/detail/4732393/?gh_jid=4732393"
   },
+  "gh_4734570007": {
+    "cached_at": 1798591493.0899985,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Vehicle Software, Computer Vision",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4734570007?gh_jid=4734570007"
+  },
+  "gh_4767772007": {
+    "cached_at": 1798591441.1830287,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007"
+  },
+  "gh_4767773007": {
+    "cached_at": 1798591629.070936,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4767773007?gh_jid=4767773007"
+  },
   "gh_4778843008": {
     "company": "Anthropic",
     "location": "San Francisco, CA",
@@ -506,6 +722,30 @@
     "title": "Senior Software Engineer - Backend",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=4799387002"
   },
+  "gh_4800373007": {
+    "cached_at": 1798591465.1100116,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Air Vehicle Autonomy, GenSWE",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4800373007?gh_jid=4800373007"
+  },
+  "gh_4801617007": {
+    "cached_at": 1798592131.074788,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineering Lead, Air Vehicle Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4801617007?gh_jid=4801617007"
+  },
+  "gh_4836302007": {
+    "cached_at": 1798591949.0726726,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Full Stack",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4836302007?gh_jid=4836302007"
+  },
   "gh_4843547": {
     "cached_at": 1788548280.3164861,
     "company": "Pinterest",
@@ -514,12 +754,60 @@
     "title": "Software Engineer II, Fullstack",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=4843547"
   },
+  "gh_4843948007": {
+    "cached_at": 1798592099.116995,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4843948007?gh_jid=4843948007"
+  },
+  "gh_4843950007": {
+    "cached_at": 1798592115.1838188,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4843950007?gh_jid=4843950007"
+  },
+  "gh_4843951007": {
+    "cached_at": 1798591855.1645708,
+    "company": "Anduril Industries",
+    "location": "Huntsville, Alabama, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4843951007?gh_jid=4843951007"
+  },
+  "gh_4872454007": {
+    "cached_at": 1798591668.3232095,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Orbital Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4872454007?gh_jid=4872454007"
+  },
+  "gh_4872480007": {
+    "cached_at": 1798591531.058872,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Orbital Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4872480007?gh_jid=4872480007"
+  },
   "gh_4899511008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff Software Engineer, Android",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/4899511008"
+  },
+  "gh_4912619007": {
+    "cached_at": 1798591859.1203496,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Air Vehicle Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4912619007?gh_jid=4912619007"
   },
   "gh_4916795": {
     "cached_at": 1788548278.6771634,
@@ -529,6 +817,14 @@
     "title": "Software Engineer II, Android",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=4916795"
   },
+  "gh_4922336007": {
+    "cached_at": 1798592151.1295285,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4922336007?gh_jid=4922336007"
+  },
   "gh_4926242008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -536,12 +832,172 @@
     "title": "Software Engineer, ML Networking",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/4926242008"
   },
+  "gh_4926639007": {
+    "cached_at": 1798591649.1067076,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Vehicle Software, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4926639007?gh_jid=4926639007"
+  },
+  "gh_4926644007": {
+    "cached_at": 1798591651.092757,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Vehicle Software, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4926644007?gh_jid=4926644007"
+  },
+  "gh_4926663007": {
+    "cached_at": 1798591653.0768478,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Vehicle Software, GenSWE",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4926663007?gh_jid=4926663007"
+  },
+  "gh_4926677007": {
+    "cached_at": 1798591701.1718392,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Vehicle Software",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4926677007?gh_jid=4926677007"
+  },
+  "gh_4926678007": {
+    "cached_at": 1798591833.2588642,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Vehicle Software, V&V",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4926678007?gh_jid=4926678007"
+  },
+  "gh_4926796007": {
+    "cached_at": 1798591765.122306,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Full Stack",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4926796007?gh_jid=4926796007"
+  },
+  "gh_4927598007": {
+    "cached_at": 1798591693.4159956,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Sentry Tower",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4927598007?gh_jid=4927598007"
+  },
+  "gh_4929997007": {
+    "cached_at": 1798592103.1630542,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4929997007?gh_jid=4929997007"
+  },
+  "gh_4931248007": {
+    "cached_at": 1798592101.0741394,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4931248007?gh_jid=4931248007"
+  },
+  "gh_4932828007": {
+    "cached_at": 1798591931.0664585,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Anvil",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4932828007?gh_jid=4932828007"
+  },
+  "gh_4932882007": {
+    "cached_at": 1798591799.5795436,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Robotics ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4932882007?gh_jid=4932882007"
+  },
+  "gh_4932886007": {
+    "cached_at": 1798591741.0599158,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Bolt",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4932886007?gh_jid=4932886007"
+  },
+  "gh_4932891007": {
+    "cached_at": 1798591951.1308138,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Ghost",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4932891007?gh_jid=4932891007"
+  },
+  "gh_4933722007": {
+    "cached_at": 1798592065.0820415,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Ghost",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4933722007?gh_jid=4933722007"
+  },
+  "gh_4939543007": {
+    "cached_at": 1798591919.1474044,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Active Clearance, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4939543007?gh_jid=4939543007"
+  },
+  "gh_4939556007": {
+    "cached_at": 1798591723.0922475,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Active Clearance, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4939556007?gh_jid=4939556007"
+  },
+  "gh_4946496007": {
+    "cached_at": 1798592035.1163611,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Robotics Software Engineer, Air Vehicle Autonomy",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4946496007?gh_jid=4946496007"
+  },
+  "gh_4946549007": {
+    "cached_at": 1798592051.1896112,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Active Clearance, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4946549007?gh_jid=4946549007"
+  },
   "gh_4951844008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Safeguards",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/4951844008"
+  },
+  "gh_4961005007": {
+    "cached_at": 1798591921.1363604,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer (Active Clearance), Intelligence Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4961005007?gh_jid=4961005007"
+  },
+  "gh_4968127007": {
+    "cached_at": 1798591557.1079273,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007"
   },
   "gh_4970314008": {
     "company": "Anthropic",
@@ -557,6 +1013,22 @@
     "title": "Software Engineer, Research Tools",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/4981828008"
   },
+  "gh_4993677007": {
+    "cached_at": 1798591749.085998,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Dart",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4993677007?gh_jid=4993677007"
+  },
+  "gh_4997521007": {
+    "cached_at": 1798591390.0618386,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Curriculum Developer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4997521007?gh_jid=4997521007"
+  },
   "gh_5026097008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -564,12 +1036,84 @@
     "title": "Staff Software Engineer, Product ",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5026097008"
   },
+  "gh_5035788007": {
+    "cached_at": 1798591407.0860388,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike - Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5035788007?gh_jid=5035788007"
+  },
+  "gh_5035820007": {
+    "cached_at": 1798591609.1334846,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Flight Software Engineer, Embedded C/C++, Air Dominance & Strike - Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5035820007?gh_jid=5035820007"
+  },
+  "gh_5036672007": {
+    "cached_at": 1798591763.1133478,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Full Stack",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5036672007?gh_jid=5036672007"
+  },
+  "gh_5040234007": {
+    "cached_at": 1798591675.14616,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Radar DSP Systems Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5040234007?gh_jid=5040234007"
+  },
+  "gh_5042157007": {
+    "cached_at": 1798592125.3460505,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Electro Optical, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5042157007?gh_jid=5042157007"
+  },
+  "gh_5043205007": {
+    "cached_at": 1798592107.1478193,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5043205007?gh_jid=5043205007"
+  },
+  "gh_5047469007": {
+    "cached_at": 1798591563.1326044,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer, Maneuver Dominance ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5047469007?gh_jid=5047469007"
+  },
   "gh_5048461002": {
     "company": "Databricks",
     "location": "San Francisco, California",
     "source": "greenhouse",
     "title": "Senior Software Engineer - Database Engine Internals",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=5048461002"
+  },
+  "gh_5050511007": {
+    "cached_at": 1798591511.0696778,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5050511007?gh_jid=5050511007"
+  },
+  "gh_5062357007": {
+    "cached_at": 1798591967.117234,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Modeling & Simulation",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5062357007?gh_jid=5062357007"
   },
   "gh_5063007008": {
     "company": "Anthropic",
@@ -585,6 +1129,78 @@
     "title": "Staff+ Software Engineer, Claude App Infrastructure",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5065894008"
   },
+  "gh_5071581007": {
+    "cached_at": 1798591913.1696029,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Vehicle Software Engineer, Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5071581007?gh_jid=5071581007"
+  },
+  "gh_5074293007": {
+    "cached_at": 1798591703.234688,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, V&V",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5074293007?gh_jid=5074293007"
+  },
+  "gh_5075607007": {
+    "cached_at": 1798591851.0732672,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Advanced Effects, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5075607007?gh_jid=5075607007"
+  },
+  "gh_5078772007": {
+    "cached_at": 1798591555.1278105,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007"
+  },
+  "gh_5080387007": {
+    "cached_at": 1798591459.1785102,
+    "company": "Anduril Industries",
+    "location": "Ashville, Ohio, United States",
+    "source": "greenhouse",
+    "title": "Manufacturing Software Engineer, Secure Communications",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5080387007?gh_jid=5080387007"
+  },
+  "gh_5083184007": {
+    "cached_at": 1798591899.0670512,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5083184007?gh_jid=5083184007"
+  },
+  "gh_5088314007": {
+    "cached_at": 1798591769.093699,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Full Stack), Intelligence Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5088314007?gh_jid=5088314007"
+  },
+  "gh_5089044007": {
+    "cached_at": 1798591431.205052,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Full Stack Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5089044007?gh_jid=5089044007"
+  },
+  "gh_5096506007": {
+    "cached_at": 1798591565.1370234,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer, Sensor Integration ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5096506007?gh_jid=5096506007"
+  },
   "gh_5097186008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY",
@@ -599,6 +1215,22 @@
     "title": "Model Performance Software Engineer, Claude Code",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5098025008"
   },
+  "gh_5102166007": {
+    "cached_at": 1798591403.0735626,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Flight Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5102166007?gh_jid=5102166007"
+  },
+  "gh_5102918007": {
+    "cached_at": 1798591685.2616937,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Behaviors,  Maneuver Dominance ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5102918007?gh_jid=5102918007"
+  },
   "gh_5110511008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -606,12 +1238,36 @@
     "title": "Staff+ Software Engineer, Developer Productivity",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5110511008"
   },
+  "gh_5111994007": {
+    "cached_at": 1798592157.1156185,
+    "company": "Anduril Industries",
+    "location": "Foothill Ranch, California, United States",
+    "source": "greenhouse",
+    "title": "Tracking Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5111994007?gh_jid=5111994007"
+  },
+  "gh_5113194007": {
+    "cached_at": 1798592033.1090078,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Power Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5113194007?gh_jid=5113194007"
+  },
   "gh_5113224008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff Software Engineer, AI Reliability",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5113224008"
+  },
+  "gh_5113527007": {
+    "cached_at": 1798591561.1868696,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer, Maneuver Dominance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5113527007?gh_jid=5113527007"
   },
   "gh_5114768008": {
     "company": "Anthropic",
@@ -627,12 +1283,92 @@
     "title": "Staff Software Engineer, People Products",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119468008"
   },
+  "gh_5121947007": {
+    "cached_at": 1798591911.1585906,
+    "company": "Anduril Industries",
+    "location": "Foothill Ranch, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Tracking Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5121947007?gh_jid=5121947007"
+  },
   "gh_5123039008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Account Abuse",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5123039008"
+  },
+  "gh_5124926007": {
+    "cached_at": 1798591791.089136,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Perception",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5124926007?gh_jid=5124926007"
+  },
+  "gh_5127000007": {
+    "cached_at": 1798591505.1306882,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5127000007?gh_jid=5127000007"
+  },
+  "gh_5131034007": {
+    "cached_at": 1798591962.6833813,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5131034007?gh_jid=5131034007"
+  },
+  "gh_5131822007": {
+    "cached_at": 1798591382.3392045,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "AD&S, Air Vehicle Software Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5131822007?gh_jid=5131822007"
+  },
+  "gh_5131841007": {
+    "cached_at": 1798592073.2359195,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Air Vehicle Software",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5131841007?gh_jid=5131841007"
+  },
+  "gh_5131979007": {
+    "cached_at": 1798591383.0135243,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Air Vehicle Systems Engineer, Hardware Verification, Integration & Validation",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5131979007?gh_jid=5131979007"
+  },
+  "gh_5134065007": {
+    "cached_at": 1798591503.0979655,
+    "company": "Anduril Industries",
+    "location": "Quonset, Rhode Island, United States",
+    "source": "greenhouse",
+    "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5134065007?gh_jid=5134065007"
+  },
+  "gh_5134069007": {
+    "cached_at": 1798591507.1744351,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5134069007?gh_jid=5134069007"
+  },
+  "gh_5134169007": {
+    "cached_at": 1798591925.2248495,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007"
   },
   "gh_5134895008": {
     "company": "Anthropic",
@@ -641,6 +1377,38 @@
     "title": "Senior Staff Software Engineer, API",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5134895008"
   },
+  "gh_5136534007": {
+    "cached_at": 1798591771.3498569,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Full Stack), Secure Communications",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136534007?gh_jid=5136534007"
+  },
+  "gh_5143734007": {
+    "cached_at": 1798591439.1245368,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007"
+  },
+  "gh_5143736007": {
+    "cached_at": 1798591623.21002,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5143736007?gh_jid=5143736007"
+  },
+  "gh_5145121007": {
+    "cached_at": 1798591385.7834678,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Chief Software Engineer, Space Ground Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5145121007?gh_jid=5145121007"
+  },
   "gh_5146298008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -648,12 +1416,244 @@
     "title": "Staff Software Engineer, Billing Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5146298008"
   },
+  "gh_5147014007": {
+    "cached_at": 1798592021.0559082,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Fuel Systems Engineer, Omen",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5147014007?gh_jid=5147014007"
+  },
+  "gh_5147775007": {
+    "cached_at": 1798591425.2868335,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Frontend Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5147775007?gh_jid=5147775007"
+  },
+  "gh_5148079007": {
+    "cached_at": 1798591379.2528234,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "2027 Software Engineer Intern",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007"
+  },
+  "gh_5151191007": {
+    "cached_at": 1798592105.113906,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5151191007?gh_jid=5151191007"
+  },
+  "gh_5151649007": {
+    "cached_at": 1798591727.4913466,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5151649007?gh_jid=5151649007"
+  },
+  "gh_5151652007": {
+    "cached_at": 1798591927.2164981,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5151652007?gh_jid=5151652007"
+  },
+  "gh_5151653007": {
+    "cached_at": 1798592053.211235,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5151653007?gh_jid=5151653007"
+  },
+  "gh_5152227007": {
+    "cached_at": 1798591795.0787,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer (Python), Intelligence Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5152227007?gh_jid=5152227007"
+  },
+  "gh_5155536007": {
+    "cached_at": 1798591419.1411881,
+    "company": "Anduril Industries",
+    "location": "Honolulu, Hawaii, United States",
+    "source": "greenhouse",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007"
+  },
   "gh_5157847008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5157847008"
+  },
+  "gh_5159212007": {
+    "cached_at": 1798591885.5666885,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Mission Autonomy, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5159212007?gh_jid=5159212007"
+  },
+  "gh_5161501007": {
+    "cached_at": 1798591781.0578122,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Manufacturing Test",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5161501007?gh_jid=5161501007"
+  },
+  "gh_5161512007": {
+    "cached_at": 1798591957.1462643,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Manufacturing Test",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5161512007?gh_jid=5161512007"
+  },
+  "gh_5162263007": {
+    "cached_at": 1798591377.891317,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "2027 Early Career Software Engineer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007"
+  },
+  "gh_5165250007": {
+    "cached_at": 1798591971.0957298,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Perception",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5165250007?gh_jid=5165250007"
+  },
+  "gh_5165489007": {
+    "cached_at": 1798591891.2610002,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Payload Module Lead",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5165489007?gh_jid=5165489007"
+  },
+  "gh_5168961007": {
+    "cached_at": 1798591733.0594094,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, ArsenalOS",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5168961007?gh_jid=5168961007"
+  },
+  "gh_5171114007": {
+    "cached_at": 1798592005.0706964,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Undersea Dominance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5171114007?gh_jid=5171114007"
+  },
+  "gh_5172098007": {
+    "cached_at": 1798591825.1118376,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Undersea Dominance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5172098007?gh_jid=5172098007"
+  },
+  "gh_5172280007": {
+    "cached_at": 1798592023.04402,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Full-Stack Software Engineer (Arsenal 2)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5172280007?gh_jid=5172280007"
+  },
+  "gh_5173074007": {
+    "cached_at": 1798591527.0875933,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Open Architecture Systems Engineer, Mission Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173074007?gh_jid=5173074007"
+  },
+  "gh_5173087007": {
+    "cached_at": 1798591661.182494,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Open Architecture Systems Engineer, Mission Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173087007?gh_jid=5173087007"
+  },
+  "gh_5173109007": {
+    "cached_at": 1798591525.1184776,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Open Architecture Systems Engineer, Ground Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173109007?gh_jid=5173109007"
+  },
+  "gh_5173117007": {
+    "cached_at": 1798591659.0728445,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Open Architecture Systems Engineer, Ground Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173117007?gh_jid=5173117007"
+  },
+  "gh_5173148007": {
+    "cached_at": 1798592071.1490042,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Advanced Effects, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173148007?gh_jid=5173148007"
+  },
+  "gh_5173154007": {
+    "cached_at": 1798592119.0725546,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Air Vehicle Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173154007?gh_jid=5173154007"
+  },
+  "gh_5173156007": {
+    "cached_at": 1798592075.719042,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Air Vehicle Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5173156007?gh_jid=5173156007"
+  },
+  "gh_5174099007": {
+    "cached_at": 1798591589.0705843,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Discovery Engineer, Radar Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174099007?gh_jid=5174099007"
+  },
+  "gh_5174422007": {
+    "cached_at": 1798591857.1018362,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Air Vehicle Software",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174422007?gh_jid=5174422007"
+  },
+  "gh_5174717007": {
+    "cached_at": 1798591923.217352,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Agent Platform",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174717007?gh_jid=5174717007"
   },
   "gh_5174743008": {
     "company": "Anthropic",
@@ -676,12 +1676,108 @@
     "title": "Staff+ Software Engineer, Backend",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5174755008"
   },
+  "gh_5176536007": {
+    "cached_at": 1798592047.0754862,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176536007?gh_jid=5176536007"
+  },
+  "gh_5176538007": {
+    "cached_at": 1798592043.0685606,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176538007?gh_jid=5176538007"
+  },
+  "gh_5176751007": {
+    "cached_at": 1798591491.0835872,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Vehicle Software, Communications",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176751007?gh_jid=5176751007"
+  },
+  "gh_5176752007": {
+    "cached_at": 1798591495.1052697,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Vehicle Software, Consensus",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176752007?gh_jid=5176752007"
+  },
+  "gh_5178470007": {
+    "cached_at": 1798591393.0671284,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Embedded Software Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5178470007?gh_jid=5178470007"
+  },
+  "gh_5179761007": {
+    "cached_at": 1798591986.0464938,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Satellite Command and Control",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5179761007?gh_jid=5179761007"
+  },
+  "gh_5181436007": {
+    "cached_at": 1798591549.1138566,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "RF Mission Systems Engineer, Air Dominance & Strike, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5181436007?gh_jid=5181436007"
+  },
+  "gh_5182060007": {
+    "cached_at": 1798591877.1479905,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5182060007?gh_jid=5182060007"
+  },
+  "gh_5182108007": {
+    "cached_at": 1798591811.1606424,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Satellite Command and Control",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5182108007?gh_jid=5182108007"
+  },
+  "gh_5183145007": {
+    "cached_at": 1798591551.1929574,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Robotic Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183145007?gh_jid=5183145007"
+  },
+  "gh_5184560007": {
+    "cached_at": 1798591729.0837908,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Air Defense, Integrations",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5184560007?gh_jid=5184560007"
+  },
   "gh_5186067008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY",
     "source": "greenhouse",
     "title": "Full-Stack Software Engineer, Reinforcement Learning",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5186067008"
+  },
+  "gh_5186859007": {
+    "cached_at": 1798591433.1993067,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Fullstack Software Engineer, ArsenalOS",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5186859007?gh_jid=5186859007"
   },
   "gh_5191226008": {
     "company": "Anthropic",
@@ -690,12 +1786,124 @@
     "title": "Software Engineer, Research Data Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5191226008"
   },
+  "gh_5191860007": {
+    "cached_at": 1798591713.0723772,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Developer in Test, Air Defense ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5191860007?gh_jid=5191860007"
+  },
+  "gh_5191941007": {
+    "cached_at": 1798592045.205412,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5191941007?gh_jid=5191941007"
+  },
+  "gh_5192828007": {
+    "cached_at": 1798592013.2088664,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff CAD Platform Engineer (NX / Teamcenter)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5192828007?gh_jid=5192828007"
+  },
+  "gh_5193789007": {
+    "cached_at": 1798591605.3214374,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Flight Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5193789007?gh_jid=5193789007"
+  },
+  "gh_5195642007": {
+    "cached_at": 1798591965.1109993,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - ML Infrastructure",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5195642007?gh_jid=5195642007"
+  },
+  "gh_5196757007": {
+    "cached_at": 1798591567.0723634,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer - Undersea Dominance ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5196757007?gh_jid=5196757007"
+  },
+  "gh_5197127007": {
+    "cached_at": 1798591437.1120925,
+    "company": "Anduril Industries",
+    "location": "Chantilly, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007"
+  },
+  "gh_5197128007": {
+    "cached_at": 1798591627.0888228,
+    "company": "Anduril Industries",
+    "location": "Chantilly, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5197128007?gh_jid=5197128007"
+  },
   "gh_5197529008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY",
     "source": "greenhouse",
     "title": "Data Scientist, Developer Productivity",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5197529008"
+  },
+  "gh_5197698007": {
+    "cached_at": 1798591757.514909,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Eagle Eye",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5197698007?gh_jid=5197698007"
+  },
+  "gh_5197967007": {
+    "cached_at": 1798591883.0934927,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5197967007?gh_jid=5197967007"
+  },
+  "gh_5197968007": {
+    "cached_at": 1798592083.216225,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5197968007?gh_jid=5197968007"
+  },
+  "gh_5199990007": {
+    "cached_at": 1798591445.0894125,
+    "company": "Anduril Industries",
+    "location": "Chantilly, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Ground Software Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5199990007?gh_jid=5199990007"
+  },
+  "gh_5200318007": {
+    "cached_at": 1798591699.167125,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Thunder",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5200318007?gh_jid=5200318007"
+  },
+  "gh_5201685007": {
+    "cached_at": 1798591579.0898073,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Air Vehicle Systems Engineer, Hardware Verification, Integration & Validation",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5201685007?gh_jid=5201685007"
   },
   "gh_5203868008": {
     "company": "Anthropic",
@@ -704,12 +1912,36 @@
     "title": "Staff+ Software Engineer, Node Infra",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5203868008"
   },
+  "gh_5204136007": {
+    "cached_at": 1798591839.0838845,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, World Model ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5204136007?gh_jid=5204136007"
+  },
   "gh_5205704008": {
     "company": "Anthropic",
     "location": "Remote-Friendly, United States; San Francisco, CA | New York City, NY | Washington, DC",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Public Sector",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5205704008"
+  },
+  "gh_5205934007": {
+    "cached_at": 1798591785.1434062,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Maritime Integrated Solutions",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5205934007?gh_jid=5205934007"
+  },
+  "gh_5206527007": {
+    "cached_at": 1798591391.4575343,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Embedded Software Engineer, Anti-Tamper",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5206527007?gh_jid=5206527007"
   },
   "gh_5206978008": {
     "company": "Anthropic",
@@ -718,12 +1950,244 @@
     "title": "Staff+ Infrastructure Engineer, Cluster Infrastructure",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5206978008"
   },
+  "gh_5208801007": {
+    "cached_at": 1798591953.1497633,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, GNC",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5208801007?gh_jid=5208801007"
+  },
+  "gh_5209037007": {
+    "cached_at": 1798591817.1212409,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Systems Architecture \u2014 Battlespace Awareness",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209037007?gh_jid=5209037007"
+  },
+  "gh_5209525007": {
+    "cached_at": 1798592133.3030045,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineering Lead, Thunder",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209525007?gh_jid=5209525007"
+  },
+  "gh_5209995007": {
+    "cached_at": 1798591719.2287743,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209995007?gh_jid=5209995007"
+  },
+  "gh_5209998007": {
+    "cached_at": 1798592049.1120136,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209998007?gh_jid=5209998007"
+  },
+  "gh_5209999007": {
+    "cached_at": 1798592041.2236257,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209999007?gh_jid=5209999007"
+  },
+  "gh_5210182007": {
+    "cached_at": 1798591887.1367462,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer - Mission Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210182007?gh_jid=5210182007"
+  },
+  "gh_5210607007": {
+    "cached_at": 1798591873.0986404,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Launched Effects ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210607007?gh_jid=5210607007"
+  },
+  "gh_5211164007": {
+    "cached_at": 1798591449.1250665,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Infra Software Engineer, Agentic Runtime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5211164007?gh_jid=5211164007"
+  },
   "gh_5211241008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Kubernetes Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5211241008"
+  },
+  "gh_5213224007": {
+    "cached_at": 1798591803.0873072,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Robotics Tracking and Fusion",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5213224007?gh_jid=5213224007"
+  },
+  "gh_5214858007": {
+    "cached_at": 1798591461.3915107,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5214858007?gh_jid=5214858007"
+  },
+  "gh_5214985007": {
+    "cached_at": 1798592139.2290478,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Launched Effects",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5214985007?gh_jid=5214985007"
+  },
+  "gh_5215086007": {
+    "cached_at": 1798591783.1585815,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Maritime Enabling Technology",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215086007?gh_jid=5215086007"
+  },
+  "gh_5215583007": {
+    "cached_at": 1798591695.2872515,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Sentry Tower (Compute Platform Integration)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215583007?gh_jid=5215583007"
+  },
+  "gh_5215609007": {
+    "cached_at": 1798591483.0890322,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Senior",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5215609007?gh_jid=5215609007"
+  },
+  "gh_5216136007": {
+    "cached_at": 1798591973.3182325,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Platform Overlay & Networking",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5216136007?gh_jid=5216136007"
+  },
+  "gh_5218813007": {
+    "cached_at": 1798591841.1099422,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Systems Engineer, Launched Effects ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5218813007?gh_jid=5218813007"
+  },
+  "gh_5218845007": {
+    "cached_at": 1798592067.621332,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Vehicle Software, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5218845007?gh_jid=5218845007"
+  },
+  "gh_5219858007": {
+    "cached_at": 1798591827.0853386,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Undersea Recon & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5219858007?gh_jid=5219858007"
+  },
+  "gh_5220095007": {
+    "cached_at": 1798591963.4504325,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Maritime Integrated Solutions",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5220095007?gh_jid=5220095007"
+  },
+  "gh_5220217007": {
+    "cached_at": 1798591453.0912597,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Lead Quality Systems Engineer - Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5220217007?gh_jid=5220217007"
+  },
+  "gh_5220647007": {
+    "cached_at": 1798591601.0539107,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Energy Systems Engineer, Maritime Enabling Technology",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5220647007?gh_jid=5220647007"
+  },
+  "gh_5223625007": {
+    "cached_at": 1798592097.0663145,
+    "company": "Anduril Industries",
+    "location": "Huntsville, Alabama, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5223625007?gh_jid=5223625007"
+  },
+  "gh_5225303007": {
+    "cached_at": 1798591983.1485667,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Satellite Command and Control",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007"
+  },
+  "gh_5225306007": {
+    "cached_at": 1798591809.0999212,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Satellite Command and Control",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225306007?gh_jid=5225306007"
+  },
+  "gh_5226471007": {
+    "cached_at": 1798591485.125901,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226471007?gh_jid=5226471007"
+  },
+  "gh_5226472007": {
+    "cached_at": 1798592011.118902,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Sr. Mission Software Engineer - Undersea Reconnaissance & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226472007?gh_jid=5226472007"
+  },
+  "gh_5228694007": {
+    "cached_at": 1798591869.0785928,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer (Integration & Test), Intelligence Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228694007?gh_jid=5228694007"
+  },
+  "gh_5228868007": {
+    "cached_at": 1798591377.23496,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "2027 Early Career Flight Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007"
   },
   "gh_5229345008": {
     "company": "Anthropic",
@@ -732,12 +2196,212 @@
     "title": "Staff Software Engineer, Claude Design",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5229345008"
   },
+  "gh_5229430007": {
+    "cached_at": 1798591779.2202942,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Manufacturing",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5229430007?gh_jid=5229430007"
+  },
+  "gh_5229957007": {
+    "cached_at": 1798591681.2699282,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5229957007?gh_jid=5229957007"
+  },
+  "gh_5231054007": {
+    "cached_at": 1798591753.1247523,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Distributed Simulation ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5231054007?gh_jid=5231054007"
+  },
   "gh_5231496008": {
     "company": "Anthropic",
     "location": "San Francisco, CA",
     "source": "greenhouse",
     "title": "Staff + Sr. Software Engineer, Cloud Inference",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231496008"
+  },
+  "gh_5232215007": {
+    "cached_at": 1798592135.189892,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer (Integration & Test), Intelligence Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5232215007?gh_jid=5232215007"
+  },
+  "gh_5232222007": {
+    "cached_at": 1798591871.425368,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Intelligence Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5232222007?gh_jid=5232222007"
+  },
+  "gh_5232496007": {
+    "cached_at": 1798592137.1905067,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Intelligence Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5232496007?gh_jid=5232496007"
+  },
+  "gh_5233962007": {
+    "cached_at": 1798592123.0673096,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, C2 Networking, Edge Compute and Communications, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5233962007?gh_jid=5233962007"
+  },
+  "gh_5233972007": {
+    "cached_at": 1798592121.2520406,
+    "company": "Anduril Industries",
+    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, C2 Integration, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5233972007?gh_jid=5233972007"
+  },
+  "gh_5233989007": {
+    "cached_at": 1798591390.7808528,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Electrical Integration Systems Engineer, Edge Compute and Communications, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5233989007?gh_jid=5233989007"
+  },
+  "gh_5235471007": {
+    "cached_at": 1798591689.141715,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Navigation/Localization",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235471007?gh_jid=5235471007"
+  },
+  "gh_5235478007": {
+    "cached_at": 1798592039.1965303,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Robotics Software Engineer - Mission Autonomy",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235478007?gh_jid=5235478007"
+  },
+  "gh_5235529007": {
+    "cached_at": 1798592087.0685322,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer - Payload Lead ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235529007?gh_jid=5235529007"
+  },
+  "gh_5235560007": {
+    "cached_at": 1798591889.1035922,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer - Payload Module Lead",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235560007?gh_jid=5235560007"
+  },
+  "gh_5235779007": {
+    "cached_at": 1798591705.0995135,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Salesforce Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235779007?gh_jid=5235779007"
+  },
+  "gh_5236044007": {
+    "cached_at": 1798591707.159903,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Salesforce Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236044007?gh_jid=5236044007"
+  },
+  "gh_5236123007": {
+    "cached_at": 1798591861.1030445,
+    "company": "Anduril Industries",
+    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, C2 Integration, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236123007?gh_jid=5236123007"
+  },
+  "gh_5236127007": {
+    "cached_at": 1798592077.1175156,
+    "company": "Anduril Industries",
+    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, C2 Integration, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236127007?gh_jid=5236127007"
+  },
+  "gh_5236143007": {
+    "cached_at": 1798591863.9545977,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, C2 Networking, Edge Compute and Communications, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236143007?gh_jid=5236143007"
+  },
+  "gh_5236144007": {
+    "cached_at": 1798592079.2494805,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, C2 Networking, Edge Compute and Communications, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236144007?gh_jid=5236144007"
+  },
+  "gh_5236153007": {
+    "cached_at": 1798591591.098888,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Electrical Integration Systems Engineer, Edge Compute and Communications, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236153007?gh_jid=5236153007"
+  },
+  "gh_5236154007": {
+    "cached_at": 1798592015.0822952,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Electrical Integration Systems Engineer, Edge Compute and Communications, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236154007?gh_jid=5236154007"
+  },
+  "gh_5236389007": {
+    "cached_at": 1798591409.1848974,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Fluids Systems Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236389007?gh_jid=5236389007"
+  },
+  "gh_5236498007": {
+    "cached_at": 1798591801.0626223,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Robotics Tracking and Fusion",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236498007?gh_jid=5236498007"
+  },
+  "gh_5236563007": {
+    "cached_at": 1798592163.1039145,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Winter 2027 Software Engineer Co-op",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007"
+  },
+  "gh_5237929007": {
+    "cached_at": 1798591853.28922,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, AI Containerized Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5237929007?gh_jid=5237929007"
   },
   "gh_5238296008": {
     "company": "Anthropic",
@@ -746,12 +2410,196 @@
     "title": "Staff + Sr. Software Engineer, Cloud Inference Launch Engineering",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5238296008"
   },
+  "gh_5238869007": {
+    "cached_at": 1798591897.136847,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Sensor",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5238869007?gh_jid=5238869007"
+  },
+  "gh_5238875007": {
+    "cached_at": 1798591895.0924666,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5238875007?gh_jid=5238875007"
+  },
+  "gh_5239144007": {
+    "cached_at": 1798591677.1273448,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior RF Mission Systems Engineer, Air Dominance & Strike, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239144007?gh_jid=5239144007"
+  },
+  "gh_5239515007": {
+    "cached_at": 1798592007.0882714,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Underseas Recon & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239515007?gh_jid=5239515007"
+  },
+  "gh_5241519007": {
+    "cached_at": 1798591751.1955688,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer,  Discovery",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5241519007?gh_jid=5241519007"
+  },
+  "gh_5241683007": {
+    "cached_at": 1798591587.086618,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Cyber Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5241683007?gh_jid=5241683007"
+  },
+  "gh_5241848007": {
+    "cached_at": 1798592129.1859555,
+    "company": "Anduril Industries",
+    "location": "Huntsville, Alabama, United States; Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineering Integration and Test Lead, IBCS-M",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5241848007?gh_jid=5241848007"
+  },
+  "gh_5242181007": {
+    "cached_at": 1798591457.1853955,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Lead Systems Engineer, Mission Autonomy, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5242181007?gh_jid=5242181007"
+  },
+  "gh_5242250007": {
+    "cached_at": 1798592143.0642128,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5242250007?gh_jid=5242250007"
+  },
+  "gh_5242647007": {
+    "cached_at": 1798591687.0671093,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Embedded Product Security",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5242647007?gh_jid=5242647007"
+  },
+  "gh_5242751007": {
+    "cached_at": 1798592113.0779965,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5242751007?gh_jid=5242751007"
+  },
+  "gh_5242787007": {
+    "cached_at": 1798592117.1097126,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Air Defense ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5242787007?gh_jid=5242787007"
+  },
+  "gh_5242907007": {
+    "cached_at": 1798591947.2875655,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": " Software Engineer, Discovery",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5242907007?gh_jid=5242907007"
+  },
+  "gh_5243954007": {
+    "cached_at": 1798591697.0869613,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Sentry Tower (SITL/HITL)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243954007?gh_jid=5243954007"
+  },
+  "gh_5244194007": {
+    "cached_at": 1798591999.1275756,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Surface Dominance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5244194007?gh_jid=5244194007"
+  },
+  "gh_5244366007": {
+    "cached_at": 1798591997.2256,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Strategic Defense (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5244366007?gh_jid=5244366007"
+  },
   "gh_5245851008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff + Senior Software Engineer, Inference",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5245851008"
+  },
+  "gh_5246665007": {
+    "cached_at": 1798591775.169746,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Greenfield Product ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246665007?gh_jid=5246665007"
+  },
+  "gh_5246672007": {
+    "cached_at": 1798592061.120621,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Frontend Platform",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246672007?gh_jid=5246672007"
+  },
+  "gh_5247821007": {
+    "cached_at": 1798591611.083194,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Forward Deployed Software Engineer, Strategic Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5247821007?gh_jid=5247821007"
+  },
+  "gh_5247868007": {
+    "cached_at": 1798591815.2294583,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Strategic Defense (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5247868007?gh_jid=5247868007"
+  },
+  "gh_5249099007": {
+    "cached_at": 1798591845.0849724,
+    "company": "Anduril Industries",
+    "location": "Boulder, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5249099007?gh_jid=5249099007"
+  },
+  "gh_5249183007": {
+    "cached_at": 1798592057.1211994,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Discovery",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5249183007?gh_jid=5249183007"
+  },
+  "gh_5249750007": {
+    "cached_at": 1798591473.1555953,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Mission Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5249750007?gh_jid=5249750007"
   },
   "gh_5250091008": {
     "company": "Anthropic",
@@ -760,12 +2608,116 @@
     "title": "Staff+ Software Engineer, GRC Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250091008"
   },
+  "gh_5250392007": {
+    "cached_at": 1798591645.1789129,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Mission Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5250392007?gh_jid=5250392007"
+  },
+  "gh_5251195007": {
+    "cached_at": 1798591881.099197,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer - Maritime Enabling Technology",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251195007?gh_jid=5251195007"
+  },
   "gh_5251671008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Safeguards Evals ",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5251671008"
+  },
+  "gh_5252059007": {
+    "cached_at": 1798592017.092861,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5252059007?gh_jid=5252059007"
+  },
+  "gh_5252062007": {
+    "cached_at": 1798592019.0625079,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Flight Software Engineer, Embedded C/C++, Air Dominance & Strike - Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5252062007?gh_jid=5252062007"
+  },
+  "gh_5252895007": {
+    "cached_at": 1798591831.6046438,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Vehicle Management Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5252895007?gh_jid=5252895007"
+  },
+  "gh_5254033007": {
+    "cached_at": 1798591595.186093,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Embedded Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5254033007?gh_jid=5254033007"
+  },
+  "gh_5254035007": {
+    "cached_at": 1798591603.085506,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Flight Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5254035007?gh_jid=5254035007"
+  },
+  "gh_5256493007": {
+    "cached_at": 1798591519.168948,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "NX Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256493007?gh_jid=5256493007"
+  },
+  "gh_5256500007": {
+    "cached_at": 1798591517.664153,
+    "company": "Anduril Industries",
+    "location": "Mountain View, California, United States",
+    "source": "greenhouse",
+    "title": "NX Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256500007?gh_jid=5256500007"
+  },
+  "gh_5256503007": {
+    "cached_at": 1798591516.9721122,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "NX Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256503007?gh_jid=5256503007"
+  },
+  "gh_5256509007": {
+    "cached_at": 1798591513.2392735,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "NX Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256509007?gh_jid=5256509007"
+  },
+  "gh_5256510007": {
+    "cached_at": 1798591523.1974223,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "NX Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256510007?gh_jid=5256510007"
+  },
+  "gh_5256511007": {
+    "cached_at": 1798591521.167768,
+    "company": "Anduril Industries",
+    "location": "Bellevue, Washington, United States; Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "NX Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5256511007?gh_jid=5256511007"
   },
   "gh_5257650008": {
     "company": "Anthropic",
@@ -774,12 +2726,436 @@
     "title": "Staff+ Software Engineer, Inference Velocity",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008"
   },
+  "gh_5257690007": {
+    "cached_at": 1798591380.7304392,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "2027 Systems Engineer Intern",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007"
+  },
+  "gh_5258836007": {
+    "cached_at": 1798591879.2668636,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5258836007?gh_jid=5258836007"
+  },
+  "gh_5258924007": {
+    "cached_at": 1798591655.119003,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Systems Engineer, Electronic Warfare, Air Dominance & Strike, Active Clearance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5258924007?gh_jid=5258924007"
+  },
+  "gh_5259377007": {
+    "cached_at": 1798591847.1581995,
+    "company": "Anduril Industries",
+    "location": "Huntsville, Alabama, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259377007?gh_jid=5259377007"
+  },
+  "gh_5260387007": {
+    "cached_at": 1798591475.1021419,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Mission Systems, Cyber Security",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5260387007?gh_jid=5260387007"
+  },
+  "gh_5260431007": {
+    "cached_at": 1798591477.096601,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Mission Systems, Deployment and Infrastructure",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5260431007?gh_jid=5260431007"
+  },
+  "gh_5260436007": {
+    "cached_at": 1798591479.631215,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Mission Systems, Networking",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5260436007?gh_jid=5260436007"
+  },
+  "gh_5260733007": {
+    "cached_at": 1798591995.1969478,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Strategic Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5260733007?gh_jid=5260733007"
+  },
+  "gh_5261122007": {
+    "cached_at": 1798591813.087208,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Strategic Defense ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261122007?gh_jid=5261122007"
+  },
+  "gh_5262340007": {
+    "cached_at": 1798591378.5594094,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States; Boulder, Colorado, United States; Costa Mesa, California, United States; Foothill Ranch, California, United States; Huntsville, Alabama, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "2027 Early Career Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007"
+  },
+  "gh_5262987007": {
+    "cached_at": 1798591613.2563753,
+    "company": "Anduril Industries",
+    "location": "Arlington, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Front End Software Engineer, React",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262987007?gh_jid=5262987007"
+  },
+  "gh_5267122007": {
+    "cached_at": 1798591387.9161704,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Classified Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267122007?gh_jid=5267122007"
+  },
+  "gh_5267493007": {
+    "cached_at": 1798591669.1599329,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior PLM Software Engineer, Manufacturing Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267493007?gh_jid=5267493007"
+  },
+  "gh_5267673007": {
+    "cached_at": 1798591793.4658024,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Platform",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267673007?gh_jid=5267673007"
+  },
+  "gh_5267677007": {
+    "cached_at": 1798591715.1512034,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267677007?gh_jid=5267677007"
+  },
+  "gh_5267767007": {
+    "cached_at": 1798592161.3089588,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Vehicle Battery Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267767007?gh_jid=5267767007"
+  },
+  "gh_5267904007": {
+    "cached_at": 1798591829.1904306,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Vehicle Management Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267904007?gh_jid=5267904007"
+  },
+  "gh_5267908007": {
+    "cached_at": 1798591725.1292098,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Actuation and Control Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267908007?gh_jid=5267908007"
+  },
+  "gh_5267923007": {
+    "cached_at": 1798591787.0803638,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Mission Perception",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5267923007?gh_jid=5267923007"
+  },
+  "gh_5269017007": {
+    "cached_at": 1798591387.2379043,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Classified Cloud & Platform Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269017007?gh_jid=5269017007"
+  },
+  "gh_5269031007": {
+    "cached_at": 1798591969.0830677,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Payload Integrations",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269031007?gh_jid=5269031007"
+  },
+  "gh_5269559007": {
+    "cached_at": 1798591455.12976,
+    "company": "Anduril Industries",
+    "location": "Quonset, Rhode Island, United States",
+    "source": "greenhouse",
+    "title": "Lead Quality Systems Engineer - Maritime",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269559007?gh_jid=5269559007"
+  },
   "gh_5270442008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Identity & Access Controls",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5270442008"
+  },
+  "gh_5271092007": {
+    "cached_at": 1798591435.1052196,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Full Stack Software Engineer - Core Infrastructure",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271092007?gh_jid=5271092007"
+  },
+  "gh_5271233007": {
+    "cached_at": 1798591386.482603,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Classified Cloud & Platform Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007"
+  },
+  "gh_5272035007": {
+    "cached_at": 1798592145.0946176,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States; Huntsville, Alabama, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer - Missile Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272035007?gh_jid=5272035007"
+  },
+  "gh_5272037007": {
+    "cached_at": 1798592141.108093,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States; Huntsville, Alabama, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer - Machine Learning",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5272037007?gh_jid=5272037007"
+  },
+  "gh_5274004007": {
+    "cached_at": 1798591909.1430688,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior TeamCenter PLM Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274004007?gh_jid=5274004007"
+  },
+  "gh_5275020007": {
+    "cached_at": 1798592093.0989633,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States; Huntsville, Alabama, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Strategic Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275020007?gh_jid=5275020007"
+  },
+  "gh_5275839007": {
+    "cached_at": 1798591379.9475024,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "2027 Software Engineer Intern - Connected Warfare",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007"
+  },
+  "gh_5275848007": {
+    "cached_at": 1798591376.5389857,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "2027 Business Systems Engineer Intern - AES",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007"
+  },
+  "gh_5278217007": {
+    "cached_at": 1798591961.9042633,
+    "company": "Anduril Industries",
+    "location": "Ashville, Ohio, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Manufacturing Test ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278217007?gh_jid=5278217007"
+  },
+  "gh_5278381007": {
+    "cached_at": 1798591447.08657,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "HPC Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278381007?gh_jid=5278381007"
+  },
+  "gh_5279843007": {
+    "cached_at": 1798591875.2272148,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Maneuver Dominance",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279843007?gh_jid=5279843007"
+  },
+  "gh_5279960007": {
+    "cached_at": 1798592159.2465565,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Training Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279960007?gh_jid=5279960007"
+  },
+  "gh_5279976007": {
+    "cached_at": 1798591759.0545352,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279976007?gh_jid=5279976007"
+  },
+  "gh_5279977007": {
+    "cached_at": 1798592059.123061,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279977007?gh_jid=5279977007"
+  },
+  "gh_5280983007": {
+    "cached_at": 1798591849.0720713,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280983007?gh_jid=5280983007"
+  },
+  "gh_5280985007": {
+    "cached_at": 1798591843.2101307,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280985007?gh_jid=5280985007"
+  },
+  "gh_5281199007": {
+    "cached_at": 1798592037.2176707,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Robotics Software Engineer, CUAS, Omen",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281199007?gh_jid=5281199007"
+  },
+  "gh_5281210007": {
+    "cached_at": 1798591739.1243384,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Battlespace Awareness ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281210007?gh_jid=5281210007"
+  },
+  "gh_5281211007": {
+    "cached_at": 1798591737.089312,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Battlespace Awareness ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281211007?gh_jid=5281211007"
+  },
+  "gh_5281214007": {
+    "cached_at": 1798591939.9906416,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Battlespace Awareness ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281214007?gh_jid=5281214007"
+  },
+  "gh_5281215007": {
+    "cached_at": 1798591935.0922751,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Battlespace Awareness ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007"
+  },
+  "gh_5282155007": {
+    "cached_at": 1798591451.1290195,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Infrastructure Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5282155007?gh_jid=5282155007"
+  },
+  "gh_5283027007": {
+    "cached_at": 1798592091.1359453,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States; Huntsville, Alabama, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Strategic Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283027007?gh_jid=5283027007"
+  },
+  "gh_5283150007": {
+    "cached_at": 1798591823.1976032,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, TeamCenter PLM",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283150007?gh_jid=5283150007"
+  },
+  "gh_5283460007": {
+    "cached_at": 1798591413.0747259,
+    "company": "Anduril Industries",
+    "location": "Colorado Springs, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007"
+  },
+  "gh_5283478007": {
+    "cached_at": 1798591585.0642934,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Battery Systems Engineer, Maritime Enabling Technology",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283478007?gh_jid=5283478007"
+  },
+  "gh_5283576007": {
+    "cached_at": 1798591619.1333814,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Full-Stack Software Engineer (Arsenal 2)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283576007?gh_jid=5283576007"
+  },
+  "gh_5283589007": {
+    "cached_at": 1798591583.0633287,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Backend Software Engineer (Arsenal 2)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283589007?gh_jid=5283589007"
+  },
+  "gh_5283718007": {
+    "cached_at": 1798591767.0977087,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Full-Stack (Arsenal 2)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283718007?gh_jid=5283718007"
+  },
+  "gh_5283722007": {
+    "cached_at": 1798592063.0534544,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Full-Stack (Arsenal 2)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283722007?gh_jid=5283722007"
+  },
+  "gh_5283822007": {
+    "cached_at": 1798591389.3349986,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Curriculum Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283822007?gh_jid=5283822007"
   },
   "gh_5285557008": {
     "company": "Anthropic",
@@ -788,12 +3164,36 @@
     "title": "Staff + Senior Software Engineer, Inference Deployment",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285557008"
   },
+  "gh_5286149007": {
+    "cached_at": 1798591423.0850897,
+    "company": "Anduril Industries",
+    "location": "Tacoma, Washington, United States",
+    "source": "greenhouse",
+    "title": "Forward Deployed Software Engineer, JBLM (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5286149007?gh_jid=5286149007"
+  },
+  "gh_5287086007": {
+    "cached_at": 1798591943.1017833,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer - Command and Control A600",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007"
+  },
   "gh_5287327008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Salesforce Developer, Partnerships",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5287327008"
+  },
+  "gh_5287840007": {
+    "cached_at": 1798591388.593469,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Curriculum Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5287840007?gh_jid=5287840007"
   },
   "gh_5288742008": {
     "company": "Anthropic",
@@ -809,6 +3209,38 @@
     "title": "Staff+ Software Engineer, Enterprise Knowledge Work",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5289450008"
   },
+  "gh_5290158007": {
+    "cached_at": 1798591385.0672705,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Battery Systems Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5290158007?gh_jid=5290158007"
+  },
+  "gh_5290223007": {
+    "cached_at": 1798591989.503941,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Sentry Software (Allied Customer Deployment)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5290223007?gh_jid=5290223007"
+  },
+  "gh_5290228007": {
+    "cached_at": 1798591991.0736923,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Sentry Software (Ground Based Air Defense)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5290228007?gh_jid=5290228007"
+  },
+  "gh_5290232007": {
+    "cached_at": 1798591993.068582,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Sentry Software (Manufacturing)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5290232007?gh_jid=5290232007"
+  },
   "gh_5290360008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | Seattle, WA",
@@ -822,6 +3254,62 @@
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Experimentation",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5290468008"
+  },
+  "gh_5291271007": {
+    "cached_at": 1798592149.4709237,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Quality",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5291271007?gh_jid=5291271007"
+  },
+  "gh_5294106007": {
+    "cached_at": 1798591789.0956864,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Mission Planning",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5294106007?gh_jid=5294106007"
+  },
+  "gh_5295246007": {
+    "cached_at": 1798591533.096606,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Platform Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295246007?gh_jid=5295246007"
+  },
+  "gh_5295936007": {
+    "cached_at": 1798591535.1056266,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Platform Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295936007?gh_jid=5295936007"
+  },
+  "gh_5298566007": {
+    "cached_at": 1798592085.063963,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer (Network), Secure Comms",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5298566007?gh_jid=5298566007"
+  },
+  "gh_5300647007": {
+    "cached_at": 1798591375.816294,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "2027 Business Systems Engineer Intern",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007"
+  },
+  "gh_5300687007": {
+    "cached_at": 1798591384.4025967,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Avionics Systems Engineer, Space ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300687007?gh_jid=5300687007"
   },
   "gh_5301737008": {
     "company": "Anthropic",
@@ -837,12 +3325,116 @@
     "title": "Staff+ Software Engineer, Databases",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5301750008"
   },
+  "gh_5302016007": {
+    "cached_at": 1798591621.0545099,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Full Stack Software Engineer, Intelligence Systems ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302016007?gh_jid=5302016007"
+  },
+  "gh_5302915007": {
+    "cached_at": 1798591893.1417546,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Payloads",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302915007?gh_jid=5302915007"
+  },
+  "gh_5303349007": {
+    "cached_at": 1798591395.1449668,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Embedded Software Engineer, Manufacturing ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007"
+  },
+  "gh_5303479007": {
+    "cached_at": 1798591499.3487556,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Systems Engineer, Early Career",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007"
+  },
+  "gh_5303550007": {
+    "cached_at": 1798591547.103787,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "RF Integration Systems Engineer, Early Career",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007"
+  },
+  "gh_5303553007": {
+    "cached_at": 1798591545.195426,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Radar Systems Engineer, Early Career",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007"
+  },
+  "gh_5303884007": {
+    "cached_at": 1798591397.2491677,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "EMC Systems Engineer, Air Dominance and Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303884007?gh_jid=5303884007"
+  },
+  "gh_5303901007": {
+    "cached_at": 1798591599.062874,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior EMC Systems Engineer, Air Dominance and Strike",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303901007?gh_jid=5303901007"
+  },
+  "gh_5304081007": {
+    "cached_at": 1798591415.2562342,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007"
+  },
+  "gh_5304312007": {
+    "cached_at": 1798592089.1326442,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, Secure Comms",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304312007?gh_jid=5304312007"
+  },
   "gh_5304425008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY",
     "source": "greenhouse",
     "title": "Staff Software Engineer, Labs: Applied AI",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5304425008"
+  },
+  "gh_5304453007": {
+    "cached_at": 1798591867.2067895,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304453007?gh_jid=5304453007"
+  },
+  "gh_5304454007": {
+    "cached_at": 1798592081.1237845,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Systems Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304454007?gh_jid=5304454007"
+  },
+  "gh_5304457007": {
+    "cached_at": 1798592127.0850961,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, EW",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304457007?gh_jid=5304457007"
   },
   "gh_5305402008": {
     "company": "Anthropic",
@@ -851,6 +3443,46 @@
     "title": "Staff Software Engineer, Web Platform",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5305402008"
   },
+  "gh_5309020007": {
+    "cached_at": 1798591401.0660024,
+    "company": "Anduril Industries",
+    "location": "Atlanta, Georgia, United States",
+    "source": "greenhouse",
+    "title": "Flight Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007"
+  },
+  "gh_5309777007": {
+    "cached_at": 1798591901.0850172,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Space Imaging",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309777007?gh_jid=5309777007"
+  },
+  "gh_5309779007": {
+    "cached_at": 1798592153.1157396,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Space Imaging",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007"
+  },
+  "gh_5309782007": {
+    "cached_at": 1798591903.1492274,
+    "company": "Anduril Industries",
+    "location": "Boulder, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Space Imaging",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309782007?gh_jid=5309782007"
+  },
+  "gh_5309791007": {
+    "cached_at": 1798592155.0850132,
+    "company": "Anduril Industries",
+    "location": "Boulder, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Space Imaging",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007"
+  },
   "gh_5310731008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -858,12 +3490,692 @@
     "title": "Staff+ Software Engineer, Capacity Engineering",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008"
   },
+  "gh_5311770007": {
+    "cached_at": 1798591381.4199123,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Actuation and Fluid Power Systems Engineer, Aircraft",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007"
+  },
+  "gh_5311771007": {
+    "cached_at": 1798591577.0402853,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Actuation and Fluid Power Systems Engineer, Aircraft",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311771007?gh_jid=5311771007"
+  },
+  "gh_5311791007": {
+    "cached_at": 1798591429.0776162,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Fuel Systems Engineer, Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007"
+  },
+  "gh_5311792007": {
+    "cached_at": 1798591617.0925336,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Fuel Systems Engineer, Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007"
+  },
+  "gh_5311800007": {
+    "cached_at": 1798591427.298478,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Fuel Systems Engineer, Aircraft",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007"
+  },
+  "gh_5311801007": {
+    "cached_at": 1798591615.2050095,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Fuel Systems Engineer, Aircraft",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007"
+  },
+  "gh_5311807007": {
+    "cached_at": 1798592109.1795778,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States",
+    "source": "greenhouse",
+    "title": "Systems Engineer, Advanced Concepts",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311807007?gh_jid=5311807007"
+  },
+  "gh_5311846007": {
+    "cached_at": 1798591417.1943383,
+    "company": "Anduril Industries",
+    "location": "Anchorage, Alaska, United States",
+    "source": "greenhouse",
+    "title": "Forward Deployed Software Engineer, Connected Warfare (Active Clearance)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007"
+  },
+  "gh_5311861007": {
+    "cached_at": 1798591509.538738,
+    "company": "Anduril Industries",
+    "location": "Boston, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Multinational Digital Infrastructure - Full Stack SW Eng. (US)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007"
+  },
+  "gh_5312030007": {
+    "cached_at": 1798591469.0962138,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Intelligence Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007"
+  },
+  "gh_5312905007": {
+    "cached_at": 1798591835.0782437,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Video",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007"
+  },
+  "gh_5313358007": {
+    "cached_at": 1798592031.0672817,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Mission Systems Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313358007?gh_jid=5313358007"
+  },
+  "gh_5313361007": {
+    "cached_at": 1798591657.4024,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Systems Software Engineer, Clearance Eligible",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313361007?gh_jid=5313361007"
+  },
+  "gh_5313377007": {
+    "cached_at": 1798591501.0847657,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Systems Software Engineer, Clearance Eligible",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007"
+  },
+  "gh_5313723007": {
+    "cached_at": 1798591597.064225,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Senior Embedded Software Engineer, Secure Communications",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313723007?gh_jid=5313723007"
+  },
+  "gh_5314308007": {
+    "cached_at": 1798592055.3904328,
+    "company": "Anduril Industries",
+    "location": "Santa Ana, California, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer (Arsenal 2)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314308007?gh_jid=5314308007"
+  },
+  "gh_5314636007": {
+    "cached_at": 1798591761.0710933,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer - Fleet Management",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314636007?gh_jid=5314636007"
+  },
+  "gh_5315120007": {
+    "cached_at": 1798591865.9744806,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, Enabling Technology ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315120007?gh_jid=5315120007"
+  },
+  "gh_5316118007": {
+    "cached_at": 1798591755.079602,
+    "company": "Anduril Industries",
+    "location": "Quincy, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Dive-LD",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316118007?gh_jid=5316118007"
+  },
+  "gh_5316192007": {
+    "cached_at": 1798591837.317926,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Video",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007"
+  },
+  "gh_5317205007": {
+    "cached_at": 1798591411.0858262,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Fluids Systems Engineer, Space Emerging Talent",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007"
+  },
+  "gh_5317622007": {
+    "cached_at": 1798591541.0816178,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Quality Enterprise Systems Engineer, Global Quality Data",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317622007?gh_jid=5317622007"
+  },
+  "gh_5318712007": {
+    "cached_at": 1798592095.1314182,
+    "company": "Anduril Industries",
+    "location": "Irvine, California, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Surge Team Lead, Air Defense Systems Engineering",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318712007?gh_jid=5318712007"
+  },
+  "gh_5321469007": {
+    "cached_at": 1798591905.0728133,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, UK Air Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5321469007?gh_jid=5321469007"
+  },
+  "gh_5322036007": {
+    "cached_at": 1798591571.1579773,
+    "company": "Anduril Industries",
+    "location": "Reston, Virginia, United States",
+    "source": "greenhouse",
+    "title": "Rust Software Engineer, Secure Communications",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007"
+  },
+  "gh_5323447007": {
+    "cached_at": 1798591683.1077569,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Air Vehicle Autonomy",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323447007?gh_jid=5323447007"
+  },
+  "gh_5323472007": {
+    "cached_at": 1798591639.1788228,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Air Vehicle Autonomy, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323472007?gh_jid=5323472007"
+  },
+  "gh_5323475007": {
+    "cached_at": 1798592025.1086192,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Mission Software Engineer, Air Vehicle Autonomy, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323475007?gh_jid=5323475007"
+  },
+  "gh_5323480007": {
+    "cached_at": 1798591641.5149937,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Air Vehicle Autonomy, GenSWE",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323480007?gh_jid=5323480007"
+  },
+  "gh_5323481007": {
+    "cached_at": 1798592027.0814826,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Staff Mission Software Engineer, Air Vehicle Autonomy, GenSWE",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323481007?gh_jid=5323481007"
+  },
+  "gh_5323616007": {
+    "cached_at": 1798591797.1273098,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007"
+  },
+  "gh_5323632007": {
+    "cached_at": 1798591975.2171023,
+    "company": "Anduril Industries",
+    "location": "Washington, District of Columbia, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Robotics Tracking and Fusion",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007"
+  },
+  "gh_5323641007": {
+    "cached_at": 1798591977.087427,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Robotics Tracking and Fusion",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007"
+  },
+  "gh_5323741007": {
+    "cached_at": 1798591955.075406,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, GNC Modeling",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323741007?gh_jid=5323741007"
+  },
+  "gh_5323745007": {
+    "cached_at": 1798591553.238075,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Robotics Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007"
+  },
+  "gh_5323791007": {
+    "cached_at": 1798591807.1100812,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Rust ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323791007?gh_jid=5323791007"
+  },
+  "gh_5323792007": {
+    "cached_at": 1798591805.5930088,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Rust ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323792007?gh_jid=5323792007"
+  },
+  "gh_5324105007": {
+    "cached_at": 1798591981.0815387,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Rust ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007"
+  },
+  "gh_5324107007": {
+    "cached_at": 1798591979.0863128,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Rust ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007"
+  },
   "gh_5325909008": {
     "company": "Anthropic",
     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
     "source": "greenhouse",
     "title": "Staff+ Software Engineer, Financial Fraud",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5325909008"
+  },
+  "gh_5326065007": {
+    "cached_at": 1798591471.0945997,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007"
+  },
+  "gh_5326074007": {
+    "cached_at": 1798591467.1373382,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007"
+  },
+  "gh_5326088007": {
+    "cached_at": 1798591481.6475883,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Mission Software Engineer, Robotics ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007"
+  },
+  "gh_5326317007": {
+    "cached_at": 1798592069.2222543,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, World Model ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326317007?gh_jid=5326317007"
+  },
+  "gh_5327905007": {
+    "cached_at": 1798591915.053022,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327905007?gh_jid=5327905007"
+  },
+  "gh_5329083007": {
+    "cached_at": 1798591635.6838746,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Missiles Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329083007?gh_jid=5329083007"
+  },
+  "gh_5329092007": {
+    "cached_at": 1798591643.0930037,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Missiles",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329092007?gh_jid=5329092007"
+  },
+  "gh_5329100007": {
+    "cached_at": 1798591647.0945504,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer, Robotics ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329100007?gh_jid=5329100007"
+  },
+  "gh_5329101007": {
+    "cached_at": 1798591821.3328557,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Tasking",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329101007?gh_jid=5329101007"
+  },
+  "gh_5329850007": {
+    "cached_at": 1798591537.1162794,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Production Software Engineer, DevOps",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007"
+  },
+  "gh_5330400007": {
+    "cached_at": 1798591721.0770524,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330400007?gh_jid=5330400007"
+  },
+  "gh_5330567007": {
+    "cached_at": 1798591717.107454,
+    "company": "Anduril Industries",
+    "location": "Seattle, Washington, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330567007?gh_jid=5330567007"
+  },
+  "gh_5333307007": {
+    "cached_at": 1798591907.0991488,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Systems Engineer, USAF",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5333307007?gh_jid=5333307007"
+  },
+  "gh_5333446007": {
+    "cached_at": 1798591917.1084473,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer ",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007"
+  },
+  "gh_5333808007": {
+    "cached_at": 1798591631.0565712,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Infrastructure Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5333808007?gh_jid=5333808007"
+  },
+  "gh_5333837007": {
+    "cached_at": 1798591633.1114986,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Linux Infrastructure Engineer, Space",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5333837007?gh_jid=5333837007"
+  },
+  "gh_5334658007": {
+    "cached_at": 1798591691.060485,
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, California, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer, Payloads",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334658007?gh_jid=5334658007"
+  },
+  "gh_5334979007": {
+    "cached_at": 1798591929.2526946,
+    "company": "Anduril Industries",
+    "location": "Huntsville, Alabama, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Air & Missile Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5334979007?gh_jid=5334979007"
+  },
+  "gh_5335012007": {
+    "cached_at": 1798591581.2052364,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Algorithm Developer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335012007?gh_jid=5335012007"
+  },
+  "gh_5335020007": {
+    "cached_at": 1798591819.2828088,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Target Tracking",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335020007?gh_jid=5335020007"
+  },
+  "gh_5335021007": {
+    "cached_at": 1798591745.0778694,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335021007?gh_jid=5335021007"
+  },
+  "gh_5335023007": {
+    "cached_at": 1798591735.1179245,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Battlespace Awareness",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335023007?gh_jid=5335023007"
+  },
+  "gh_5335024007": {
+    "cached_at": 1798591711.0675716,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Scientific Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335024007?gh_jid=5335024007"
+  },
+  "gh_5335034007": {
+    "cached_at": 1798591383.719222,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Algorithm Developer, Tracking Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335034007?gh_jid=5335034007"
+  },
+  "gh_5335044007": {
+    "cached_at": 1798591575.0795443,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Scientific Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335044007?gh_jid=5335044007"
+  },
+  "gh_5335050007": {
+    "cached_at": 1798591941.3982646,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335050007?gh_jid=5335050007"
+  },
+  "gh_5335051007": {
+    "cached_at": 1798592001.2016418,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Target Tracking",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335051007?gh_jid=5335051007"
+  },
+  "gh_5335053007": {
+    "cached_at": 1798592003.2232487,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Tracking",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335053007?gh_jid=5335053007"
+  },
+  "gh_5335058007": {
+    "cached_at": 1798591573.1023557,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Scientific Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335058007?gh_jid=5335058007"
+  },
+  "gh_5335065007": {
+    "cached_at": 1798591933.2434378,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Battlespace Awareness",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335065007?gh_jid=5335065007"
+  },
+  "gh_5335070007": {
+    "cached_at": 1798591940.653868,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335070007?gh_jid=5335070007"
+  },
+  "gh_5335073007": {
+    "cached_at": 1798591987.4200892,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Software Engineer, Sensor Fusion",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335073007?gh_jid=5335073007"
+  },
+  "gh_5335091007": {
+    "cached_at": 1798591773.0508204,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, GNC Modeling",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335091007?gh_jid=5335091007"
+  },
+  "gh_5335093007": {
+    "cached_at": 1798591679.0873883,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Robotics Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335093007?gh_jid=5335093007"
+  },
+  "gh_5335110007": {
+    "cached_at": 1798591709.3678963,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Scientific Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335110007?gh_jid=5335110007"
+  },
+  "gh_5335111007": {
+    "cached_at": 1798591731.1301403,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Air & Missile Defense",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335111007?gh_jid=5335111007"
+  },
+  "gh_5335114007": {
+    "cached_at": 1798591747.1017964,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335114007?gh_jid=5335114007"
+  },
+  "gh_5335115007": {
+    "cached_at": 1798591743.461364,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, C++",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5335115007?gh_jid=5335115007"
+  },
+  "gh_5336116007": {
+    "cached_at": 1798591638.5168371,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Mission Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5336116007?gh_jid=5336116007"
+  },
+  "gh_5336139007": {
+    "cached_at": 1798591669.9409323,
+    "company": "Anduril Industries",
+    "location": "Waltham, Massachusetts, United States",
+    "source": "greenhouse",
+    "title": "Senior Production Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5336139007?gh_jid=5336139007"
+  },
+  "gh_5338885007": {
+    "cached_at": 1798591539.357045,
+    "company": "Anduril Industries",
+    "location": "Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Production Software Engineer, Radar Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338885007?gh_jid=5338885007"
+  },
+  "gh_5338886007": {
+    "cached_at": 1798591671.3625534,
+    "company": "Anduril Industries",
+    "location": "Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Production Software Engineer, Radar Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338886007?gh_jid=5338886007"
+  },
+  "gh_5338895007": {
+    "cached_at": 1798591543.159045,
+    "company": "Anduril Industries",
+    "location": "Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Quality Systems Engineer, Radar Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338895007?gh_jid=5338895007"
+  },
+  "gh_5338897007": {
+    "cached_at": 1798591673.104904,
+    "company": "Anduril Industries",
+    "location": "Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Quality Systems Engineer, Radar Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338897007?gh_jid=5338897007"
+  },
+  "gh_5340366007": {
+    "cached_at": 1798591593.1109793,
+    "company": "Anduril Industries",
+    "location": "Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Senior Embedded Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340366007?gh_jid=5340366007"
+  },
+  "gh_5340368007": {
+    "cached_at": 1798591399.0725842,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Field Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007"
   },
   "gh_5342935008": {
     "company": "Anthropic",
@@ -2484,6 +5796,14 @@
     "title": "Software Engineer II, Big Data, tvScientific",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7782546"
   },
+  "gh_7782805": {
+    "cached_at": 1798591375.1709952,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer (L4) Data Platform",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/7782805"
+  },
   "gh_7785812003": {
     "cached_at": 1788548368.5428162,
     "company": "Affirm",
@@ -3346,6 +6666,14 @@
     "source": "greenhouse",
     "title": "Sr. Staff Software Engineer - Unity Catalog Data Governance",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7993609002"
+  },
+  "gh_7993959": {
+    "cached_at": 1798591369.4042594,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Senior / Staff Applied Research Software Engineer - Emerging Tech",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/7993959"
   },
   "gh_7994759002": {
     "company": "Databricks",
@@ -4210,6 +7538,14 @@
     "source": "greenhouse",
     "title": "Senior Staff Software Engineer, Payments",
     "url": "https://www.coinbase.com/careers/positions/8056068?gh_jid=8056068"
+  },
+  "gh_8056276": {
+    "cached_at": 1798591368.7018976,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Senior Software Engineer, Identity",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8056276"
   },
   "gh_8056362": {
     "cached_at": 1788548562.8913512,
@@ -5143,6 +8479,14 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer, Passport & Commerce (Backend)",
     "url": "https://careers.airbnb.com/positions/8130817?gh_jid=8130817"
+  },
+  "gh_8131089": {
+    "cached_at": 1798591372.374166,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Software Engineer, (P2)",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089"
   },
   "gh_8131228": {
     "cached_at": 1788548273.8039067,
@@ -6238,6 +9582,14 @@
     "title": "Staff Software Engineer (TS/SCI)",
     "url": "https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784"
   },
+  "gh_8210911": {
+    "cached_at": 1798591365.4730062,
+    "company": "Pure Storage",
+    "location": "Remote, California",
+    "source": "greenhouse",
+    "title": "Senior Pre-Sales Systems Engineer, SLED (San Diego)",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210911"
+  },
   "gh_8211271": {
     "cached_at": 1790117300.9210935,
     "company": "Roblox",
@@ -6884,6 +10236,14 @@
     "title": "Senior Software Engineer II, Ads Data Solutions Engineering",
     "url": "https://instacart.careers/job/?gh_jid=8246054"
   },
+  "gh_8247182": {
+    "cached_at": 1798591370.8915405,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Software Engineer (L2) Messaging Channels Team ",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182"
+  },
   "gh_8247303": {
     "cached_at": 1790916283.6312497,
     "company": "Airbnb",
@@ -7139,6 +10499,14 @@
     "source": "greenhouse",
     "title": "Sr. Staff Software Engineer, Browser (New Products)",
     "url": "https://job-boards.greenhouse.io/mozilla/jobs/8265116"
+  },
+  "gh_8265207": {
+    "cached_at": 1798591362.4577296,
+    "company": "Pure Storage",
+    "location": "Boston, Massachusetts",
+    "source": "greenhouse",
+    "title": "Senior Pre-Sales Systems Engineer, Enterprise - Massachusetts",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8265207"
   },
   "gh_8265736": {
     "cached_at": 1791934729.7455862,
@@ -7601,6 +10969,14 @@
     "title": "Senior Software Engineer, Ads Measurement",
     "url": "https://careers.roblox.com/jobs/8315904?gh_jid=8315904"
   },
+  "gh_8316067": {
+    "cached_at": 1798591360.0918746,
+    "company": "Pure Storage",
+    "location": "New York, New York; Newark, New Jersey; Remote, Connecticut",
+    "source": "greenhouse",
+    "title": "Pre-Sales Systems Engineer, Commercial - CT/NY",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8316067"
+  },
   "gh_8318506": {
     "cached_at": 1796782909.5924218,
     "company": "Stripe",
@@ -7697,6 +11073,14 @@
     "title": "Software Engineer, Payments",
     "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157"
   },
+  "gh_8334312": {
+    "cached_at": 1798591363.1509418,
+    "company": "Pure Storage",
+    "location": "Remote, Indiana; Remote, Michigan",
+    "source": "greenhouse",
+    "title": "Senior Pre-Sales Systems Engineer, Higher Education (IN/MI)",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8334312"
+  },
   "gh_8334372": {
     "cached_at": 1793671469.495444,
     "company": "Airbnb",
@@ -7704,6 +11088,14 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer, Tech Foundations",
     "url": "https://careers.airbnb.com/positions/8334372?gh_jid=8334372"
+  },
+  "gh_8334904": {
+    "cached_at": 1798591363.967866,
+    "company": "Pure Storage",
+    "location": "Remote, Texas",
+    "source": "greenhouse",
+    "title": "Senior Pre-Sales Systems Engineer, Higher Education (Texas)",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8334904"
   },
   "gh_8334926": {
     "cached_at": 1793307368.9510846,
@@ -8078,6 +11470,22 @@
     "title": "Senior Software Engineer Guest & Host",
     "url": "https://careers.airbnb.com/positions/8393912?gh_jid=8393912"
   },
+  "gh_8393931": {
+    "cached_at": 1798591373.0823295,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Staff, Fullstack Software Engineer (P4)",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8393931"
+  },
+  "gh_8393948": {
+    "cached_at": 1798591356.8492506,
+    "company": "Pure Storage",
+    "location": "Chicago, Illinois; Lehi, Utah; Raleigh, North Carolina",
+    "source": "greenhouse",
+    "title": "Associate Systems Engineer",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8393948"
+  },
   "gh_8394812": {
     "cached_at": 1796884694.3841438,
     "company": "Roblox",
@@ -8125,6 +11533,14 @@
     "source": "greenhouse",
     "title": "Staff Software Engineer in Test",
     "url": "https://www.okta.com/company/careers/opportunity/8396710?gh_jid=8396710"
+  },
+  "gh_8396809": {
+    "cached_at": 1798591367.084373,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Developer Evangelist",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8396809"
   },
   "gh_8397699": {
     "cached_at": 1795052783.553832,
@@ -8188,6 +11604,22 @@
     "source": "greenhouse",
     "title": "Software Engineer",
     "url": "https://www.coinbase.com/careers/positions/8400323?gh_jid=8400323"
+  },
+  "gh_8400397": {
+    "cached_at": 1798591367.8374736,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Senior Platform Engineer - Agentic Engineering",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400397"
+  },
+  "gh_8400404": {
+    "cached_at": 1798591373.7324414,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Staff Platform Engineer - Agentic Engineering",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8400404"
   },
   "gh_8400917": {
     "cached_at": 1797060573.6080067,
@@ -8357,6 +11789,14 @@
     "title": " Senior Software Engineer (Institutional, Financing)",
     "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791"
   },
+  "gh_8415053": {
+    "cached_at": 1798591361.5826204,
+    "company": "Pure Storage",
+    "location": "Remote, Virginia",
+    "source": "greenhouse",
+    "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8415053"
+  },
   "gh_8415139": {
     "cached_at": 1796273056.4369342,
     "company": "Reddit",
@@ -8364,6 +11804,14 @@
     "source": "greenhouse",
     "title": "Full-Stack Software Engineer, Signals",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+  },
+  "gh_8415181": {
+    "cached_at": 1798591359.4303625,
+    "company": "Pure Storage",
+    "location": "Atlanta, Georgia; Memphis, Tennessee; Remote, Alabama",
+    "source": "greenhouse",
+    "title": "Pre-Sales Systems Engineer, Commercial - AL/TN/GA",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8415181"
   },
   "gh_8415368": {
     "cached_at": 1796184515.6323118,
@@ -8465,6 +11913,14 @@
     "title": "Senior Developer Support Engineer, Object Storage",
     "url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025"
   },
+  "gh_8430097": {
+    "cached_at": 1798591357.5674226,
+    "company": "Pure Storage",
+    "location": "Denver, Colorado; New York, New York; Remote, United States",
+    "source": "greenhouse",
+    "title": "Consulting Pre-Sales Systems Engineer, Strategics - Comcast",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8430097"
+  },
   "gh_8430182002": {
     "company": "Brex",
     "location": "San Francisco, California, United States",
@@ -8559,6 +12015,14 @@
     "title": "Senior Software Engineer, Core Services",
     "url": "https://careers.roblox.com/jobs/8438941?gh_jid=8438941"
   },
+  "gh_8439624": {
+    "cached_at": 1798591360.811538,
+    "company": "Pure Storage",
+    "location": "Minneapolis, Minnesota; Remote, Iowa",
+    "source": "greenhouse",
+    "title": "Pre-Sales Systems Engineer, Commercial - MN/IA",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8439624"
+  },
   "gh_8439829": {
     "cached_at": 1796273058.332753,
     "company": "Instacart",
@@ -8647,6 +12111,14 @@
     "title": "Senior Software Engineer, Data Platform Orchestration",
     "url": "https://careers.roblox.com/jobs/8445237?gh_jid=8445237"
   },
+  "gh_8447760": {
+    "cached_at": 1798591374.509599,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Backend",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760"
+  },
   "gh_8447898": {
     "cached_at": 1796423037.9833353,
     "company": "Roblox",
@@ -8654,6 +12126,14 @@
     "source": "greenhouse",
     "title": "Senior Software Engineer - Compute",
     "url": "https://careers.roblox.com/jobs/8447898?gh_jid=8447898"
+  },
+  "gh_8448058": {
+    "cached_at": 1798591366.3839848,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Architect, Software Engineering",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8448058"
   },
   "gh_8448132": {
     "cached_at": 1796998589.5969462,
@@ -8838,6 +12318,22 @@
     "title": "Software Engineer, Creator Content",
     "url": "https://careers.roblox.com/jobs/8475761?gh_jid=8475761"
   },
+  "gh_8476924": {
+    "cached_at": 1798591370.0894637,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Software Engineer (L2)",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924"
+  },
+  "gh_8476928": {
+    "cached_at": 1798591371.5749679,
+    "company": "Twilio",
+    "location": "Remote - US",
+    "source": "greenhouse",
+    "title": "Software Engineer (L3)",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928"
+  },
   "gh_8477668": {
     "cached_at": 1797286004.1811583,
     "company": "Instacart",
@@ -8913,6 +12409,14 @@
     "source": "greenhouse",
     "title": "Sr Software Engineer, Infrastructure",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002"
+  },
+  "gh_8496198": {
+    "cached_at": 1798591364.7977655,
+    "company": "Pure Storage",
+    "location": "Remote, Colorado",
+    "source": "greenhouse",
+    "title": "Senior Pre-Sales Systems Engineer, Higher EDU (Rockies)",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8496198"
   },
   "gh_8499086": {
     "cached_at": 1797549983.1493838,
