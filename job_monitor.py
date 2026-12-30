@@ -320,7 +320,12 @@ def fetch_ashby_jobs(company_key, config):
     url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
     headers = {"User-Agent": "Mozilla/5.0"}
     try:
-        res = requests.get(url, headers=headers, timeout=10)
+        res = requests.get(
+            url,
+            params={"includeCompensation": "true"},
+            headers=headers,
+            timeout=10,
+        )
         if res.status_code != 200:
             print(f"[{display_name}] Ashby error: status {res.status_code}")
             return []
@@ -344,6 +349,11 @@ def fetch_ashby_jobs(company_key, config):
                 "title": item.get("title", "Unknown Title"),
                 "location": location,
                 "url": job_url,
+                "description": item.get("descriptionPlain", ""),
+                "is_remote": item.get("isRemote"),
+                "workplace_type": item.get("workplaceType"),
+                "compensation": item.get("compensation")
+                or item.get("compensationTierSummary"),
             })
         return jobs
     except Exception as e:
@@ -492,7 +502,284 @@ def fetch_talentbrew_jobs(company_key, config):
     return jobs
 
 
+def fetch_smartrecruiters_jobs(company_key, config):
+    """Fetch public jobs and their descriptions from SmartRecruiters."""
+    slug = config["slug"]
+    display_name = config.get("display_name", company_key.capitalize())
+    base_url = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings"
+    headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
+    jobs = []
 
+    try:
+        response = requests.get(
+            base_url,
+            params={"limit": 100, "offset": 0},
+            headers=headers,
+            timeout=10,
+        )
+        if response.status_code != 200:
+            print(f"[{display_name}] SmartRecruiters error: status {response.status_code}")
+            return []
+
+        data = response.json()
+        postings = data.get("content", []) if isinstance(data, dict) else []
+        for item in postings:
+            if not isinstance(item, dict):
+                continue
+            posting_id = item.get("id")
+            if not posting_id:
+                continue
+            detail_response = requests.get(
+                f"{base_url}/{posting_id}",
+                headers=headers,
+                timeout=10,
+            )
+            if detail_response.status_code != 200:
+                print(
+                    f"[{display_name}] SmartRecruiters detail error for "
+                    f"{posting_id}: status {detail_response.status_code}"
+                )
+                continue
+
+            detail = detail_response.json()
+            if not isinstance(detail, dict):
+                print(f"[{display_name}] SmartRecruiters returned invalid detail for {posting_id}")
+                continue
+            location_data = item.get("location") or {}
+            if isinstance(location_data, dict):
+                location = ", ".join(
+                    str(value).strip()
+                    for value in (
+                        location_data.get("city"),
+                        location_data.get("region"),
+                        location_data.get("country"),
+                    )
+                    if value
+                )
+            else:
+                location = str(location_data).strip()
+            job_ad = detail.get("jobAd", {})
+            sections = job_ad.get("sections", {}) if isinstance(job_ad, dict) else {}
+            description_sections = [
+                section.get("text", "")
+                for section in sections.values()
+                if isinstance(section, dict) and section.get("text")
+            ] if isinstance(sections, dict) else []
+            jobs.append({
+                "id": f"smartrecruiters_{posting_id}",
+                "company": display_name,
+                "title": item.get("name", detail.get("name", "Unknown Title")),
+                "location": location or "Remote/Unspecified",
+                "url": item.get("ref") or f"https://jobs.smartrecruiters.com/{slug}/{posting_id}",
+                "description": "\n\n".join(description_sections),
+            })
+        return jobs
+    except requests.RequestException as e:
+        print(f"[{display_name}] SmartRecruiters request failed: {e}")
+        return []
+    except ValueError as e:
+        print(f"[{display_name}] SmartRecruiters returned invalid JSON: {e}")
+        return []
+
+
+def fetch_workable_jobs(company_key, config):
+    """Fetch public jobs, including descriptions, from Workable."""
+    slug = config["slug"]
+    display_name = config.get("display_name", company_key.capitalize())
+    url = f"https://apply.workable.com/api/v1/widget/accounts/{slug}"
+    try:
+        response = requests.get(
+            url,
+            params={"details": "true"},
+            headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"},
+            timeout=10,
+        )
+        if response.status_code != 200:
+            print(f"[{display_name}] Workable error: status {response.status_code}")
+            return []
+
+        data = response.json()
+        postings = data.get("jobs", []) if isinstance(data, dict) else []
+        jobs = []
+        for item in postings:
+            if not isinstance(item, dict):
+                continue
+            job_id = item.get("shortcode") or item.get("id")
+            if not job_id:
+                continue
+            location_data = item.get("location") or {}
+            if isinstance(location_data, dict):
+                location = ", ".join(
+                    str(value).strip()
+                    for value in (
+                        location_data.get("city"),
+                        location_data.get("region"),
+                        location_data.get("country"),
+                    )
+                    if value
+                )
+            else:
+                location = str(location_data).strip()
+            if not location:
+                location = ", ".join(
+                    str(item[key]).strip()
+                    for key in ("city", "state", "country")
+                    if item.get(key)
+                )
+            jobs.append({
+                "id": f"workable_{job_id}",
+                "company": display_name,
+                "title": item.get("title", "Unknown Title"),
+                "location": location or "Remote/Unspecified",
+                "url": item.get("url") or item.get("application_url")
+                or f"https://apply.workable.com/{slug}/j/{job_id}/",
+                "description": item.get("description", ""),
+            })
+        return jobs
+    except requests.RequestException as e:
+        print(f"[{display_name}] Workable request failed: {e}")
+        return []
+    except ValueError as e:
+        print(f"[{display_name}] Workable returned invalid JSON: {e}")
+        return []
+
+
+def fetch_rippling_jobs(company_key, config):
+    """Fetch paginated public jobs and details from Rippling."""
+    slug = config["slug"]
+    display_name = config.get("display_name", company_key.capitalize())
+    board_url = f"https://ats.rippling.com/api/v2/board/{slug}/jobs"
+    headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
+    jobs = []
+    page = 0
+
+    try:
+        while True:
+            response = requests.get(
+                board_url,
+                params={"page": page},
+                headers=headers,
+                timeout=10,
+            )
+            if response.status_code != 200:
+                print(f"[{display_name}] Rippling error: status {response.status_code}")
+                return []
+            data = response.json()
+            postings = (
+                data.get("jobs", data.get("data", []))
+                if isinstance(data, dict)
+                else []
+            )
+            if not postings:
+                break
+
+            for item in postings:
+                if not isinstance(item, dict):
+                    continue
+                posting_id = item.get("id")
+                if not posting_id:
+                    continue
+                detail_response = requests.get(
+                    f"{board_url}/{posting_id}",
+                    headers=headers,
+                    timeout=10,
+                )
+                if detail_response.status_code != 200:
+                    print(
+                        f"[{display_name}] Rippling detail error for "
+                        f"{posting_id}: status {detail_response.status_code}"
+                    )
+                    continue
+                detail = detail_response.json()
+                if not isinstance(detail, dict):
+                    print(f"[{display_name}] Rippling returned invalid detail for {posting_id}")
+                    continue
+                location = item.get("location") or detail.get("location")
+                if isinstance(location, dict):
+                    location = ", ".join(
+                        str(value).strip()
+                        for value in (
+                            location.get("city"),
+                            location.get("region"),
+                            location.get("country"),
+                        )
+                        if value
+                    )
+                jobs.append({
+                    "id": f"rippling_{posting_id}",
+                    "company": display_name,
+                    "title": item.get("title") or detail.get("title", "Unknown Title"),
+                    "location": location or "Remote/Unspecified",
+                    "url": item.get("url") or item.get("jobUrl")
+                    or detail.get("url") or detail.get("jobUrl")
+                    or f"https://ats.rippling.com/{slug}/jobs/{posting_id}",
+                    "description": detail.get("description", ""),
+                })
+
+            if len(postings) < 20:
+                break
+            page += 1
+        return jobs
+    except requests.RequestException as e:
+        print(f"[{display_name}] Rippling request failed: {e}")
+        return []
+    except ValueError as e:
+        print(f"[{display_name}] Rippling returned invalid JSON: {e}")
+        return []
+
+
+def fetch_recruitee_jobs(company_key, config):
+    """Fetch public jobs from Recruitee."""
+    slug = config["slug"]
+    display_name = config.get("display_name", company_key.capitalize())
+    url = f"https://{slug}.recruitee.com/api/offers/"
+    try:
+        response = requests.get(
+            url,
+            headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"},
+            timeout=10,
+        )
+        if response.status_code != 200:
+            print(f"[{display_name}] Recruitee error: status {response.status_code}")
+            return []
+
+        data = response.json()
+        postings = data.get("offers", []) if isinstance(data, dict) else []
+        jobs = []
+        for item in postings:
+            if not isinstance(item, dict):
+                continue
+            posting_id = item.get("id")
+            if not posting_id:
+                continue
+            location = item.get("location") or item.get("city")
+            if isinstance(location, dict):
+                location = ", ".join(
+                    str(value).strip()
+                    for value in (
+                        location.get("city"),
+                        location.get("region"),
+                        location.get("country"),
+                    )
+                    if value
+                )
+            jobs.append({
+                "id": f"recruitee_{posting_id}",
+                "company": display_name,
+                "title": item.get("title", "Unknown Title"),
+                "location": location or "Remote/Unspecified",
+                "url": item.get("careers_url")
+                or f"https://{slug}.recruitee.com/o/{item.get('slug', posting_id)}",
+                "description": item.get("description", ""),
+                "requirements": item.get("requirements", ""),
+            })
+        return jobs
+    except requests.RequestException as e:
+        print(f"[{display_name}] Recruitee request failed: {e}")
+        return []
+    except ValueError as e:
+        print(f"[{display_name}] Recruitee returned invalid JSON: {e}")
+        return []
 def fetch_icims_jobs(company_key, config):
     """Fetch public jobs from an iCIMS search page."""
     display_name = config.get("display_name", company_key.capitalize())
@@ -969,6 +1256,14 @@ def _fetch_company_jobs(company_key, config):
         jobs = fetch_ashby_jobs(company_key, config)
     elif board_type == "talentbrew":
         jobs = fetch_talentbrew_jobs(company_key, config)
+    elif board_type == "smartrecruiters":
+        jobs = fetch_smartrecruiters_jobs(company_key, config)
+    elif board_type == "workable":
+        jobs = fetch_workable_jobs(company_key, config)
+    elif board_type == "rippling":
+        jobs = fetch_rippling_jobs(company_key, config)
+    elif board_type == "recruitee":
+        jobs = fetch_recruitee_jobs(company_key, config)
     elif board_type == "icims":
         jobs = fetch_icims_jobs(company_key, config)
     elif board_type == "workday":

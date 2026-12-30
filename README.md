@@ -34,7 +34,7 @@ Traditional job aggregator platforms (LinkedIn, Indeed, ZipRecruiter) introduce 
 - **Aggregation Latency:** Third-party aggregators index roles hours or days after they go live on official company career portals.
 - **Anti-Scraping Defenses & Paywalls:** Aggregators obfuscate source URLs, inject sponsored spam, and block automated scrapers.
 
-**Jobby Finda solves this at the root:** It queries the **Applicant Tracking System (ATS) APIs** used by companies directly. By interfacing with Greenhouse, Lever, Ashby, Workday, Eightfold, iCIMS, and ADP Workforce Now endpoints, it retrieves active roles directly from configured career sites.
+**Jobby Finda solves this at the root:** It queries the **Applicant Tracking System (ATS) APIs** used by companies directly. By interfacing with Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Rippling, Recruitee, Workday, Eightfold, iCIMS, and ADP Workforce Now endpoints, it retrieves active roles directly from configured career sites.
 
 ---
 
@@ -74,10 +74,14 @@ flowchart TD
         API1["Greenhouse API"]
         API2["Lever API"]
         API3["Ashby API"]
-        API4["Workday CXS API"]
-        API5["Eightfold.ai API"]
-        API6["iCIMS DOM Parser"]
-        API7["ADP Workforce Now API"]
+        API4["SmartRecruiters API"]
+        API5["Workable API"]
+        API6["Rippling API"]
+        API7["Recruitee API"]
+        API8["Workday CXS API"]
+        API9["Eightfold.ai API"]
+        API10["iCIMS DOM Parser"]
+        API11["ADP Workforce Now API"]
 
         NORM["Data Normalizer\n& Stable ID Generator"]
         MATCH["Matching Engine\n(Regex / Boundaries / US Geo)"]
@@ -96,8 +100,8 @@ flowchart TD
     end
 
     C --> TP
-    TP --> API1 & API2 & API3 & API4 & API5 & API6 & API7
-    API1 & API2 & API3 & API4 & API5 & API6 & API7 --> NORM
+    TP --> API1 & API2 & API3 & API4 & API5 & API6 & API7 & API8 & API9 & API10 & API11
+    API1 & API2 & API3 & API4 & API5 & API6 & API7 & API8 & API9 & API10 & API11 --> NORM
     NORM --> MATCH
     MATCH --> DEDUP
     DEDUP -->|New Match| DISC
@@ -116,7 +120,11 @@ flowchart TD
 | :--- | :--- | :--- | :--- |
 | **Greenhouse** | Official Public Board API | REST / JSON | Full listing, location, job URLs |
 | **Lever** | Official Postings API | REST / JSON | Hosted URLs, category tags |
-| **Ashby** | Job Board API | REST / JSON | Structured addresses, postal fallback |
+| **Ashby** | Job Board API | REST / JSON | Structured addresses, remote/workplace fields, published compensation |
+| **SmartRecruiters** | Public Postings API | REST / JSON | Board listings, full posting descriptions |
+| **Workable** | Public Widget API | REST / JSON | Full HTML descriptions |
+| **Rippling** | Public Board API | REST / JSON | 20-job pagination, posting details |
+| **Recruitee** | Public Offers API | REST / JSON | Full descriptions and requirements |
 | **Workday** | Internal CXS Single-Page API | HTTP POST / JSON | Custom tenant routing, pagination |
 | **Eightfold.ai** | Career Apply v2 API | REST / JSON | Search queries, domain filtering |
 | **iCIMS** | Iframe Portal Search | SSR HTML / Regex | Tag stripping, ID regex extraction |
@@ -244,6 +252,42 @@ New companies can be added dynamically in [`companies.json`](./companies.json) w
   "type": "ashby",
   "slug": "ramp",
   "display_name": "Ramp"
+}
+```
+
+### SmartRecruiters
+```json
+"example": {
+  "type": "smartrecruiters",
+  "slug": "ExactCompanySlug",
+  "display_name": "Example"
+}
+```
+
+### Workable
+```json
+"example": {
+  "type": "workable",
+  "slug": "example",
+  "display_name": "Example"
+}
+```
+
+### Rippling
+```json
+"example": {
+  "type": "rippling",
+  "slug": "example",
+  "display_name": "Example"
+}
+```
+
+### Recruitee
+```json
+"example": {
+  "type": "recruitee",
+  "slug": "example",
+  "display_name": "Example"
 }
 ```
 

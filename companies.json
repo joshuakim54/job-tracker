@@ -321,10 +321,70 @@
     "slug": "roblox",
     "display_name": "Roblox"
   },
+  "twilio": {
+    "type": "greenhouse",
+    "slug": "twilio",
+    "display_name": "Twilio"
+  },
+  "purestorage": {
+    "type": "greenhouse",
+    "slug": "purestorage",
+    "display_name": "Pure Storage"
+  },
+  "anduril": {
+    "type": "greenhouse",
+    "slug": "andurilindustries",
+    "display_name": "Anduril Industries"
+  },
   "whoop": {
     "type": "ashby",
     "slug": "whoop",
     "display_name": "WHOOP"
+  },
+  "openai": {
+    "type": "ashby",
+    "slug": "openai",
+    "display_name": "OpenAI"
+  },
+  "linear": {
+    "type": "ashby",
+    "slug": "linear",
+    "display_name": "Linear"
+  },
+  "notion": {
+    "type": "ashby",
+    "slug": "notion",
+    "display_name": "Notion"
+  },
+  "ramp": {
+    "type": "ashby",
+    "slug": "ramp",
+    "display_name": "Ramp"
+  },
+  "perplexity": {
+    "type": "ashby",
+    "slug": "perplexity",
+    "display_name": "Perplexity"
+  },
+  "supabase": {
+    "type": "ashby",
+    "slug": "supabase",
+    "display_name": "Supabase"
+  },
+  "vercel": {
+    "type": "ashby",
+    "slug": "vercel",
+    "display_name": "Vercel"
+  },
+  "replit": {
+    "type": "ashby",
+    "slug": "replit",
+    "display_name": "Replit"
+  },
+  "plaid": {
+    "type": "lever",
+    "slug": "plaid",
+    "display_name": "Plaid"
   },
   "hudsonregionalhealth": {
     "type": "adp",
