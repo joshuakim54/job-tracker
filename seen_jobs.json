@@ -4177,6 +4177,22 @@
     "title": "Field Software Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007"
   },
+  "gh_5340400007": {
+    "cached_at": 1798600752.258117,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340400007?gh_jid=5340400007"
+  },
+  "gh_5340401007": {
+    "cached_at": 1798600753.008568,
+    "company": "Anduril Industries",
+    "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+    "source": "greenhouse",
+    "title": "Staff Software Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340401007?gh_jid=5340401007"
+  },
   "gh_5342935008": {
     "company": "Anthropic",
     "location": "San Francisco, CA",
@@ -15633,6 +15649,14 @@
     "source": "workday",
     "title": "Staff SW Engineer",
     "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Staff-SW-Engineer_REF089232W"
+  },
+  "wd_visa__job_US---Foster-City-CA_Staff-Software-Engineer_REF092044W-1": {
+    "cached_at": 1798600751.5031033,
+    "company": "Visa",
+    "location": "US - Foster City, CA",
+    "source": "workday",
+    "title": "Staff Software Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/US---Foster-City-CA/Staff-Software-Engineer_REF092044W-1"
   },
   "wd_visa__job_US---Foster-City-CA_XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Foster-City_REF088591W-1": {
     "cached_at": 1789650651.7700682,
